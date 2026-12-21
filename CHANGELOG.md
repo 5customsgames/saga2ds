@@ -1,5 +1,17 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 13 (MUESE2, world_011, world_006, world_008) — 2026-12-21
+- Traduction complète de 4 fichiers `DMST` (**+745 entrées**) :
+  - `data/msg/MUESE2.mst` (**168 / 168** — Thalie & Repsira),
+  - `data/msg/world_011.mst` (**181 / 181** — Odin & Palais du Valhalla),
+  - `data/msg/world_006.mst` (**197 / 197** — Lin, Père & Ninja),
+  - `data/msg/world_008.mst` (**199 / 199** — Course de dragons d’Apollon).
+- Total actif : **10 475 chaînes françaises** (**`10 423`** structurées = **`41,84 %`** + `46` ARM9 + `6` OV1) sur **451 fichiers** reconstruits.
+- Audit : **`450` fichiers complets**, **`21` fichiers `DMST` restants**, **`0` résidu japonais**.
+- Tests : `10 / 10 OK` (`0,205s`).
+- ROM `work/build/saga2_fr_alpha13.nds` (`126 879 432` B, SHA-256 : `D0E1BB9FA1A334DBCFC342A89E65783B2C8D6EE0C459C9F5E766AE845C8F9440`).
+- Patch `patches/saga2_fr_alpha13.xdelta` (`161 499` B, vérifié bit-à-bit).
+
 ## Alpha 12 (SUBEVENT12, world_014, tutorial, world_002) — 2026-12-21
 - Traduction complète de 4 fichiers `DMST` (**+442 entrées**) :
   - `data/msg/SUBEVENT12.mst` (**58 / 58**),

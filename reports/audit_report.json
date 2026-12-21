@@ -1,8 +1,8 @@
 {
   "buckets": {
     "dmst": {
-      "translated": 1022,
-      "untranslated": 11339
+      "translated": 1767,
+      "untranslated": 10594
     },
     "msb": {
       "translated": 477
@@ -30,12 +30,6 @@
       "file": "data/msg/MUESE1.mst",
       "translated": 0,
       "remaining": 786
-    },
-    {
-      "bucket": "dmst",
-      "file": "data/msg/MUESE2.mst",
-      "translated": 0,
-      "remaining": 168
     },
     {
       "bucket": "dmst",
@@ -135,33 +129,15 @@
     },
     {
       "bucket": "dmst",
-      "file": "data/msg/world_006.mst",
-      "translated": 0,
-      "remaining": 197
-    },
-    {
-      "bucket": "dmst",
       "file": "data/msg/world_007.mst",
       "translated": 0,
       "remaining": 411
     },
     {
       "bucket": "dmst",
-      "file": "data/msg/world_008.mst",
-      "translated": 0,
-      "remaining": 199
-    },
-    {
-      "bucket": "dmst",
       "file": "data/msg/world_009.mst",
       "translated": 0,
       "remaining": 437
-    },
-    {
-      "bucket": "dmst",
-      "file": "data/msg/world_011.mst",
-      "translated": 0,
-      "remaining": 181
     },
     {
       "bucket": "dmst",
@@ -191,6 +167,11 @@
       "bucket": "dmst",
       "file": "data/msg/LDS_msg.mst",
       "translated": 34
+    },
+    {
+      "bucket": "dmst",
+      "file": "data/msg/MUESE2.mst",
+      "translated": 168
     },
     {
       "bucket": "dmst",
@@ -234,8 +215,23 @@
     },
     {
       "bucket": "dmst",
+      "file": "data/msg/world_006.mst",
+      "translated": 197
+    },
+    {
+      "bucket": "dmst",
+      "file": "data/msg/world_008.mst",
+      "translated": 199
+    },
+    {
+      "bucket": "dmst",
       "file": "data/msg/world_010.mst",
       "translated": 39
+    },
+    {
+      "bucket": "dmst",
+      "file": "data/msg/world_011.mst",
+      "translated": 181
     },
     {
       "bucket": "dmst",
@@ -2408,7 +2404,7 @@
       "translated": 6
     }
   ],
-  "completed_files_count": 446,
-  "untranslated_files_count": 25,
+  "completed_files_count": 450,
+  "untranslated_files_count": 21,
   "residual_jp_in_fr_count": 0
 }
