@@ -27,6 +27,7 @@ TITLE_FILES = (
     "op_newgame2.NCGR", "op_newgame2.NSCR",
     "op_loadgame.NCGR", "op_loadgame.NSCR",
     "op_dictionary.NCGR", "op_dictionary.NSCR",
+    "touch.NCGR",
 )
 
 
