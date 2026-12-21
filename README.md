@@ -7,11 +7,11 @@ Projet de localisation française professionnelle, outillée et reproductible de
 
 ## État actuel
 
-- **Version courante** : `Alpha 06 (lot 1)` — **2 173 chaînes françaises actives** (`2 121` structurées + `46` ARM9 + `6` OV1) + clavier latin `overlay_0004.bin` + 3 polices françaises `NFTR`.
+- **Version courante** : `Alpha 06 (lot 2)` — **2 467 chaînes françaises actives** (`2 415` structurées = `9,69 %` + `46` ARM9 + `6` OV1) + clavier latin `overlay_0004.bin` + 3 polices françaises `NFTR`.
 - **Textes structurés extraits** : **25 606 slots** (**24 910 non vides** en japonais) avec **650 / 650 fichiers** vérifiés bit-à-bit en aller-retour (`round-trip`).
 - **Tests automatisés** : `10 / 10 OK` (`tests/test_roundtrip.py`).
 - **Test en émulateur** : **validé** sur le dialogue d'ouverture (`iwa_min.NFTR`). Reste à valider `system.NFTR`, `btl88.NFTR` et le clavier `overlay_0004.bin`.
-- **Patch `xdelta3`** : `patches/saga2_fr_alpha06_lot1.xdelta` (`54 978` B, vérifié bit-à-bit).
+- **Patch `xdelta3`** : `patches/saga2_fr_alpha06_lot2.xdelta` (`59 259` B, vérifié bit-à-bit).
 
 ## Arborescence
 

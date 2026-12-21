@@ -20530,12 +20530,12 @@
       "pointer_address": "0x000008",
       "ja": "秘宝",
       "en": "Relics",
-      "fr": "",
+      "fr": "Reliques",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0000:1",
@@ -20544,12 +20544,12 @@
       "pointer_address": "0x000008",
       "ja": "古き神々の遺産。",
       "en": "Legacy of the Ancient Gods.",
-      "fr": "",
+      "fr": "Héritage des Dieux anciens.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0001:0",
@@ -20558,12 +20558,12 @@
       "pointer_address": "0x00000C",
       "ja": "秘宝",
       "en": "Relics",
-      "fr": "",
+      "fr": "Reliques",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0001:1",
@@ -20572,12 +20572,12 @@
       "pointer_address": "0x00000C",
       "ja": "７７個集めると女神の像に。",
       "en": "Assembling 77 makes a statue of a goddess.",
-      "fr": "",
+      "fr": "En réunir 77 forme une statue de Déesse.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0002:0",
@@ -20586,12 +20586,12 @@
       "pointer_address": "0x000010",
       "ja": "秘宝",
       "en": "Relics",
-      "fr": "",
+      "fr": "Reliques",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0002:1",
@@ -20600,12 +20600,12 @@
       "pointer_address": "0x000010",
       "ja": "それぞれパワーを持っている。",
       "en": "They possess different powers.",
-      "fr": "",
+      "fr": "Chacune renferme un pouvoir différent.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0003:0",
@@ -20614,12 +20614,12 @@
       "pointer_address": "0x000014",
       "ja": "秘宝",
       "en": "Relics",
-      "fr": "",
+      "fr": "Reliques",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0003:1",
@@ -20628,14 +20628,14 @@
       "pointer_address": "0x000014",
       "ja": "精霊の鏡は同じ世界にある秘宝の数を\\n教えてくれる力がある。",
       "en": "The Spirit Mirror has the power to show the number\\nof Relics in the current part of the world.",
-      "fr": "",
+      "fr": "Le Miroir des Esprits révèle le nombre\\nde Reliques dans le monde actuel.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0004:0",
@@ -20644,12 +20644,12 @@
       "pointer_address": "0x000018",
       "ja": "秘宝",
       "en": "Relics",
-      "fr": "",
+      "fr": "Reliques",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0004:1",
@@ -20658,12 +20658,12 @@
       "pointer_address": "0x000018",
       "ja": "天使の翼を使うとテレポートできる。",
       "en": "The Angel Wings allow teleportation to \\npreviously visited areas.",
-      "fr": "",
+      "fr": "Les Ailes d’Ange téléportent vers\\nles lieux déjà visités.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0005:0",
@@ -20672,12 +20672,12 @@
       "pointer_address": "0x00001C",
       "ja": "秘宝",
       "en": "Relics",
-      "fr": "",
+      "fr": "Reliques",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0005:1",
@@ -20686,14 +20686,14 @@
       "pointer_address": "0x00001C",
       "ja": "秘宝のパワーを使いすぎると、\\n世界のバランスがくずれてしまう。",
       "en": "Abuse of the Relics' power interferes with the\\nbalance of the world, to the point of collapse.",
-      "fr": "",
+      "fr": "Abuser du pouvoir des Reliques\\ndéstabilise l’équilibre du monde.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0006:0",
@@ -20702,12 +20702,12 @@
       "pointer_address": "0x000020",
       "ja": "秘宝",
       "en": "Relics",
-      "fr": "",
+      "fr": "Reliques",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0006:1",
@@ -20716,14 +20716,14 @@
       "pointer_address": "0x000020",
       "ja": "秘宝をねらっているやつは、\\nアシュラの他にもいっぱいいる。",
       "en": "Ashura isn't the only powerful being \\nseeking the Relics.",
-      "fr": "",
+      "fr": "Ashura n’est pas le seul être puissant\\nà convoiter les Reliques.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0007:0",
@@ -20732,12 +20732,12 @@
       "pointer_address": "0x000024",
       "ja": "秘宝",
       "en": "Relics",
-      "fr": "",
+      "fr": "Reliques",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0007:1",
@@ -20746,14 +20746,14 @@
       "pointer_address": "0x000024",
       "ja": "集めた秘宝７６個は、\\nすべてアポロンにうばわれてしまった。",
       "en": "Apollo snatched away all 76 Relics we collected.",
-      "fr": "",
+      "fr": "Apollon a volé les 76 Reliques\\nque nous avions réunies.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0008:0",
@@ -20762,12 +20762,12 @@
       "pointer_address": "0x000028",
       "ja": "秘宝",
       "en": "Relics",
-      "fr": "",
+      "fr": "Reliques",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0008:1",
@@ -20776,12 +20776,12 @@
       "pointer_address": "0x000028",
       "ja": "女神の像が７７個に分かれているというのはウソ。",
       "en": "Guardians lied about the goddess statue \\nbeing split into 77 pieces.",
-      "fr": "",
+      "fr": "Les Gardiens ont menti sur la statue\\ndivisée en 77 morceaux.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0009:0",
@@ -20790,12 +20790,12 @@
       "pointer_address": "0x00002C",
       "ja": "秘宝",
       "en": "Relics",
-      "fr": "",
+      "fr": "Reliques",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0009:1",
@@ -20804,12 +20804,12 @@
       "pointer_address": "0x00002C",
       "ja": "秘宝は７８個ある。",
       "en": "There are 78 Relics.",
-      "fr": "",
+      "fr": "Il existe en réalité 78 Reliques.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0010:0",
@@ -20818,12 +20818,12 @@
       "pointer_address": "0x000030",
       "ja": "秘宝",
       "en": "Relics",
-      "fr": "",
+      "fr": "Reliques",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0010:1",
@@ -20832,12 +20832,12 @@
       "pointer_address": "0x000030",
       "ja": "最後の１個は、最後のダンジョンの中。",
       "en": "The final Relic is in the Final Dungeon.",
-      "fr": "",
+      "fr": "La dernière est dans le Donjon final.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0011:0",
@@ -20846,12 +20846,12 @@
       "pointer_address": "0x000034",
       "ja": "父親のこと",
       "en": "Father",
-      "fr": "",
+      "fr": "Mon père",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0011:1",
@@ -20860,12 +20860,12 @@
       "pointer_address": "0x000034",
       "ja": "父は秘宝を守ろうとしている。",
       "en": "Father is trying to protect the Relics.",
-      "fr": "",
+      "fr": "Père cherche à protéger les Reliques.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0012:0",
@@ -20874,12 +20874,12 @@
       "pointer_address": "0x000038",
       "ja": "父親のこと",
       "en": "Father",
-      "fr": "",
+      "fr": "Mon père",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0012:1",
@@ -20888,12 +20888,12 @@
       "pointer_address": "0x000038",
       "ja": "カイの所に立ちよったらしい。",
       "en": "It seems he stopped by Kai's place.",
-      "fr": "",
+      "fr": "Il serait passé voir Kai.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0013:0",
@@ -20902,12 +20902,12 @@
       "pointer_address": "0x00003C",
       "ja": "父親のこと",
       "en": "Father",
-      "fr": "",
+      "fr": "Mon père",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0013:1",
@@ -20916,14 +20916,14 @@
       "pointer_address": "0x00003C",
       "ja": "巨人の世界で再会したが、\\n秘宝を守るためまだ帰れない。",
       "en": "Reunited in Giants' World, \\nhe had to continue his journey \\nin order to protect the Relics.",
-      "fr": "",
+      "fr": "Retrouvé dans le Monde des Géants,\\nil doit repartir protéger les Reliques.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0014:0",
@@ -20932,12 +20932,12 @@
       "pointer_address": "0x000040",
       "ja": "父親のこと",
       "en": "Father",
-      "fr": "",
+      "fr": "Mon père",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0014:1",
@@ -20946,12 +20946,12 @@
       "pointer_address": "0x000040",
       "ja": "父はリンの父親だった！？",
       "en": "Dad was Lin's father too!?",
-      "fr": "",
+      "fr": "Papa était aussi le père de Lin ?!",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0015:0",
@@ -20960,12 +20960,12 @@
       "pointer_address": "0x000044",
       "ja": "父親のこと",
       "en": "Father",
-      "fr": "",
+      "fr": "Mon père",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0015:1",
@@ -20974,12 +20974,12 @@
       "pointer_address": "0x000044",
       "ja": "ガーディアンの幹部で大佐と呼ばれている。",
       "en": "He's a Colonel of the Guardians.",
-      "fr": "",
+      "fr": "C’est un Colonel des Gardiens.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0016:0",
@@ -20988,12 +20988,12 @@
       "pointer_address": "0x000048",
       "ja": "父親のこと",
       "en": "Father",
-      "fr": "",
+      "fr": "Mon père",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0016:1",
@@ -21002,12 +21002,12 @@
       "pointer_address": "0x000048",
       "ja": "秘宝集めのプロ。",
       "en": "Professional Relic Hunter.",
-      "fr": "",
+      "fr": "Un chasseur de Reliques hors pair.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0017:0",
@@ -21016,12 +21016,12 @@
       "pointer_address": "0x00004C",
       "ja": "父親のこと",
       "en": "Father",
-      "fr": "",
+      "fr": "Mon père",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0017:1",
@@ -21030,14 +21030,14 @@
       "pointer_address": "0x00004C",
       "ja": "今までも聖杯やせいひつや\\n４つのクリスタルなんかを守ってきた。",
       "en": "Up to now, he's come to protect precious artifacts \\nsuch as a grail, an ark, and 4 crystals.",
-      "fr": "",
+      "fr": "Il a protégé un graal, une arche\\net quatre cristaux par le passé.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0018:0",
@@ -21046,12 +21046,12 @@
       "pointer_address": "0x000050",
       "ja": "父親のこと",
       "en": "Father",
-      "fr": "",
+      "fr": "Mon père",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0018:1",
@@ -21060,14 +21060,14 @@
       "pointer_address": "0x000050",
       "ja": "リンの父は行方不明で\\n父親代わりになっていただけ。",
       "en": "He was just a substitute father for Lin's dad,\\nwho was missing.",
-      "fr": "",
+      "fr": "Il remplaçait simplement le vrai père\\nde Lin, porté disparu.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0019:0",
@@ -21076,12 +21076,12 @@
       "pointer_address": "0x000054",
       "ja": "父親のこと",
       "en": "Father",
-      "fr": "",
+      "fr": "Mon père",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0019:1",
@@ -21090,12 +21090,12 @@
       "pointer_address": "0x000054",
       "ja": "リンを助けようとして死んだ……",
       "en": "He died trying to save Lin...",
-      "fr": "",
+      "fr": "Il est mort en tentant de sauver Lin…",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0020:0",
@@ -21104,12 +21104,12 @@
       "pointer_address": "0x000058",
       "ja": "父親のこと",
       "en": "Father",
-      "fr": "",
+      "fr": "Mon père",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0020:1",
@@ -21118,12 +21118,12 @@
       "pointer_address": "0x000058",
       "ja": "父は生きていた！",
       "en": "Father was alive!",
-      "fr": "",
+      "fr": "Papa est vivant !",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0021:0",
@@ -21132,12 +21132,12 @@
       "pointer_address": "0x00005C",
       "ja": "天の柱",
       "en": "Sky Pillars",
-      "fr": "",
+      "fr": "Piliers célestes",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0021:1",
@@ -21146,14 +21146,14 @@
       "pointer_address": "0x00005C",
       "ja": "北の山おくに\\n天の柱と呼ばれる巨大な柱が立っている。",
       "en": "In the northern mountains stands a giant pillar.\\nIt's called a Sky Pillar.",
-      "fr": "",
+      "fr": "Au nord des montagnes se dresse\\nun pilier géant : un Pilier céleste.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0022:0",
@@ -21162,12 +21162,12 @@
       "pointer_address": "0x000060",
       "ja": "天の柱",
       "en": "Sky Pillars",
-      "fr": "",
+      "fr": "Piliers célestes",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0022:1",
@@ -21176,12 +21176,12 @@
       "pointer_address": "0x000060",
       "ja": "天の柱は天界を支えている。",
       "en": "The Sky Pillars hold up the Celestial World.",
-      "fr": "",
+      "fr": "Les Piliers célestes soutiennent\\nle monde céleste.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0023:0",
@@ -21190,12 +21190,12 @@
       "pointer_address": "0x000064",
       "ja": "天の柱",
       "en": "Sky Pillars",
-      "fr": "",
+      "fr": "Piliers célestes",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0023:1",
@@ -21204,12 +21204,12 @@
       "pointer_address": "0x000064",
       "ja": "天の柱がアシュラの世界への道になっている。",
       "en": "The Sky Pillar is the way to Ashura's World.",
-      "fr": "",
+      "fr": "Le Pilier céleste mène au Monde d’Ashura.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0024:0",
@@ -21218,12 +21218,12 @@
       "pointer_address": "0x000068",
       "ja": "天の柱",
       "en": "Sky Pillars",
-      "fr": "",
+      "fr": "Piliers célestes",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0024:1",
@@ -21232,14 +21232,14 @@
       "pointer_address": "0x000068",
       "ja": "各世界の天の柱が不安定になっている。\\n世界がバラバラになってしまうかも。",
       "en": "Sky Pillars in each area are becoming unstable. \\nThe world could completely collapse.",
-      "fr": "",
+      "fr": "Les Piliers célestes deviennent instables.\\nLe monde risque de se disloquer.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0025:0",
@@ -21248,12 +21248,12 @@
       "pointer_address": "0x00006C",
       "ja": "天の柱",
       "en": "Sky Pillars",
-      "fr": "",
+      "fr": "Piliers célestes",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0025:1",
@@ -21262,12 +21262,12 @@
       "pointer_address": "0x00006C",
       "ja": "最終防衛システムが作動したようだ。",
       "en": "It seems the Last Defense System was operational.",
-      "fr": "",
+      "fr": "Le Système de défense final s’est activé.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0026:0",
@@ -21276,12 +21276,12 @@
       "pointer_address": "0x000070",
       "ja": "その他",
       "en": "Other",
-      "fr": "",
+      "fr": "Divers",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0026:1",
@@ -21290,12 +21290,12 @@
       "pointer_address": "0x000070",
       "ja": "この世界の他にも数多くの世界がある。",
       "en": "There are many parts to the world, \\nother than this one.",
-      "fr": "",
+      "fr": "Il existe bien d’autres mondes\\nau-delà de celui-ci.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0027:0",
@@ -21304,12 +21304,12 @@
       "pointer_address": "0x000074",
       "ja": "最初の世界",
       "en": "Starting World",
-      "fr": "",
+      "fr": "Monde initial",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0027:1",
@@ -21318,14 +21318,14 @@
       "pointer_address": "0x000074",
       "ja": "北の洞窟を\\nぬければ外の世界。",
       "en": "The rest of the world awaits \\noutside of the North Cave.",
-      "fr": "",
+      "fr": "Le reste du monde attend\\nau-delà de la Grotte du Nord.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0028:0",
@@ -21334,12 +21334,12 @@
       "pointer_address": "0x000078",
       "ja": "最初の世界",
       "en": "Starting World",
-      "fr": "",
+      "fr": "Monde initial",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0028:1",
@@ -21348,12 +21348,12 @@
       "pointer_address": "0x000078",
       "ja": "旅立ちの町から西へ行けばイシスの神殿。",
       "en": "The Temple of Isis is West from Outset Town.",
-      "fr": "",
+      "fr": "Le Temple d’Isis est à l’ouest\\nde la Ville du Départ.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0029:0",
@@ -21362,12 +21362,12 @@
       "pointer_address": "0x00007C",
       "ja": "最初の世界",
       "en": "Starting World",
-      "fr": "",
+      "fr": "Monde initial",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0029:1",
@@ -21376,14 +21376,14 @@
       "pointer_address": "0x00007C",
       "ja": "神殿にはカイという\\nかわいい神官がいる。",
       "en": "There's a cute priestess called Kai, \\ninside the temple of Isis.",
-      "fr": "",
+      "fr": "Une charmante prêtresse nommée Kai\\nvit au Temple d’Isis.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0030:0",
@@ -21392,12 +21392,12 @@
       "pointer_address": "0x000080",
       "ja": "最初の世界",
       "en": "Starting World",
-      "fr": "",
+      "fr": "Monde initial",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0030:1",
@@ -21406,12 +21406,12 @@
       "pointer_address": "0x000080",
       "ja": "カイには回復の魔力がある。",
       "en": "The magical power of healing\\nresides deep within Kai's body.",
-      "fr": "",
+      "fr": "Kai possède le pouvoir magique\\nde guérison.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0031:0",
@@ -21420,12 +21420,12 @@
       "pointer_address": "0x000084",
       "ja": "最初の世界",
       "en": "Starting World",
-      "fr": "",
+      "fr": "Monde initial",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0031:1",
@@ -21434,12 +21434,12 @@
       "pointer_address": "0x000084",
       "ja": "古き神々の遺跡に秘宝がある。",
       "en": "There are Relics in the Ruins of the Ancient Gods.",
-      "fr": "",
+      "fr": "Des Reliques se trouvent dans les\\nRuines des Dieux anciens.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0032:0",
@@ -21448,12 +21448,12 @@
       "pointer_address": "0x000088",
       "ja": "最初の世界",
       "en": "Starting World",
-      "fr": "",
+      "fr": "Monde initial",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0032:1",
@@ -21462,12 +21462,12 @@
       "pointer_address": "0x000088",
       "ja": "南の森に秘宝を持っていけば遺跡の場所がわかる。",
       "en": "If you take a Relic to the southern forest, \\nthe location of the ruins will uncovered.",
-      "fr": "",
+      "fr": "Apportez une Relique dans la forêt du sud\\npour révéler l’emplacement des ruines.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0033:0",
@@ -21476,12 +21476,12 @@
       "pointer_address": "0x00008C",
       "ja": "最初の世界",
       "en": "Starting World",
-      "fr": "",
+      "fr": "Monde initial",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0033:1",
@@ -21490,12 +21490,12 @@
       "pointer_address": "0x00008C",
       "ja": "秘宝を守りにきたガーディアン。",
       "en": "Guardians came to protect the Relics.",
-      "fr": "",
+      "fr": "Les Gardiens veillaient sur les Reliques.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0034:0",
@@ -21504,12 +21504,12 @@
       "pointer_address": "0x000090",
       "ja": "最初の世界",
       "en": "Starting World",
-      "fr": "",
+      "fr": "Monde initial",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0034:1",
@@ -21518,14 +21518,14 @@
       "pointer_address": "0x000090",
       "ja": "ガーディアン達は、\\nアシュラの手下に秘宝をうばわれてしまった。",
       "en": "Ashura's minions snatched away the \\nRelics the Guardians were protecting.",
-      "fr": "",
+      "fr": "Les sbires d’Ashura ont volé\\nles Reliques des Gardiens.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0035:0",
@@ -21534,12 +21534,12 @@
       "pointer_address": "0x000094",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0035:1",
@@ -21548,14 +21548,14 @@
       "pointer_address": "0x000094",
       "ja": "１ぴきのゴブリンが、秘宝の力で\\n頭３つ腕４本のかいぶつに。",
       "en": "With the power of Relics, \\na goblin became a monster with 3 heads and 4 arms.",
-      "fr": "",
+      "fr": "Un simple gobelin est devenu un monstre\\nà 3 têtes et 4 bras grâce aux Reliques.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0036:0",
@@ -21564,12 +21564,12 @@
       "pointer_address": "0x000098",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0036:1",
@@ -21578,14 +21578,14 @@
       "pointer_address": "0x000098",
       "ja": "外でおそってくるやつらは\\n魔王アシュラの手下。",
       "en": "The attackers outside are Ashura's minions.",
-      "fr": "",
+      "fr": "Les assaillants sont les sbires\\ndu seigneur démon Ashura.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0037:0",
@@ -21594,12 +21594,12 @@
       "pointer_address": "0x00009C",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0037:1",
@@ -21608,12 +21608,12 @@
       "pointer_address": "0x00009C",
       "ja": "アシュラの手下どもは秘宝を探しにきた。",
       "en": "Ashura's minions came in search of Relics.",
-      "fr": "",
+      "fr": "Ils cherchent eux aussi les Reliques.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0038:0",
@@ -21622,12 +21622,12 @@
       "pointer_address": "0x0000A0",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0038:1",
@@ -21636,14 +21636,14 @@
       "pointer_address": "0x0000A0",
       "ja": "最強の秘宝を手に入れ、\\n他の世界も征服して唯一の神に。",
       "en": "He wants to obtain the strongest Relics, \\nand conquer other worlds, becoming the only god.",
-      "fr": "",
+      "fr": "Il veut conquérir tous les mondes\\net devenir le dieu unique.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0039:0",
@@ -21652,12 +21652,12 @@
       "pointer_address": "0x0000A4",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0039:1",
@@ -21666,12 +21666,12 @@
       "pointer_address": "0x0000A4",
       "ja": "北の谷にアシュラの基地。",
       "en": "Ashura's base is in the northern valley.",
-      "fr": "",
+      "fr": "La base d’Ashura est dans la vallée du nord.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0040:0",
@@ -21680,12 +21680,12 @@
       "pointer_address": "0x0000A8",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0040:1",
@@ -21694,12 +21694,12 @@
       "pointer_address": "0x0000A8",
       "ja": "基地にはふつうのやつは入れない。",
       "en": "Ordinary people can't enter the base.",
-      "fr": "",
+      "fr": "Les gens ordinaires ne peuvent y entrer.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0041:0",
@@ -21708,12 +21708,12 @@
       "pointer_address": "0x0000AC",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0041:1",
@@ -21722,12 +21722,12 @@
       "pointer_address": "0x0000AC",
       "ja": "基地のおかげで天の柱へは行けなくなった。",
       "en": "The way to the Sky Pillar is blocked by Ashura's base.",
-      "fr": "",
+      "fr": "La base bloque l’accès au Pilier céleste.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0042:0",
@@ -21736,12 +21736,12 @@
       "pointer_address": "0x0000B0",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0042:1",
@@ -21750,12 +21750,12 @@
       "pointer_address": "0x0000B0",
       "ja": "秘宝はすでにアシュラのもとへ。",
       "en": "Relics have already been sent to Ashura.",
-      "fr": "",
+      "fr": "Les Reliques ont déjà été envoyées\\nà Ashura.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0043:0",
@@ -21764,12 +21764,12 @@
       "pointer_address": "0x0000B4",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0043:1",
@@ -21778,14 +21778,14 @@
       "pointer_address": "0x0000B4",
       "ja": "アシュラは手に入れた秘宝で\\nさらに強力になってまたおそってくる。",
       "en": "With his newly acquired Relics, \\nAshura will become even more powerful \\nand attack again!",
-      "fr": "",
+      "fr": "Fort de ces Reliques, Ashura va\\nrevenir plus puissant que jamais.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0044:0",
@@ -21794,12 +21794,12 @@
       "pointer_address": "0x0000B8",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0044:1",
@@ -21808,12 +21808,12 @@
       "pointer_address": "0x0000B8",
       "ja": "スパイが塔にしのびこんだが、つかまった。",
       "en": "A spy snuck into Ashura's tower, \\nbut was apprehended.",
-      "fr": "",
+      "fr": "Un espion s’est infiltré dans la tour,\\nmais a été capturé.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0045:0",
@@ -21822,12 +21822,12 @@
       "pointer_address": "0x0000BC",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0045:1",
@@ -21836,12 +21836,12 @@
       "pointer_address": "0x0000BC",
       "ja": "ムチを持ったきざな男…父か？",
       "en": "A self-righteous man carrying a whip... Father?",
-      "fr": "",
+      "fr": "Un homme arrogant au fouet… papa ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0046:0",
@@ -21850,12 +21850,12 @@
       "pointer_address": "0x0000C0",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0046:1",
@@ -21864,12 +21864,12 @@
       "pointer_address": "0x0000C0",
       "ja": "塔はいつも砂あらしにかくされている。",
       "en": "The tower is always hidden in a sandstorm.",
-      "fr": "",
+      "fr": "La tour est cachée dans une tempête de sable.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0047:0",
@@ -21878,12 +21878,12 @@
       "pointer_address": "0x0000C4",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0047:1",
@@ -21892,12 +21892,12 @@
       "pointer_address": "0x0000C4",
       "ja": "西にある？ ",
       "en": "Is it to the west?",
-      "fr": "",
+      "fr": "À l’ouest ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0048:0",
@@ -21906,12 +21906,12 @@
       "pointer_address": "0x0000C8",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0048:1",
@@ -21920,12 +21920,12 @@
       "pointer_address": "0x0000C8",
       "ja": "東にある？ ",
       "en": "Is it to the east?",
-      "fr": "",
+      "fr": "À l’est ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0049:0",
@@ -21934,12 +21934,12 @@
       "pointer_address": "0x0000CC",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0049:1",
@@ -21948,12 +21948,12 @@
       "pointer_address": "0x0000CC",
       "ja": "南にある？ ",
       "en": "Is it to the south?",
-      "fr": "",
+      "fr": "Au sud ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0050:0",
@@ -21962,12 +21962,12 @@
       "pointer_address": "0x0000D0",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0050:1",
@@ -21976,14 +21976,14 @@
       "pointer_address": "0x0000D0",
       "ja": "町の西のサボテンからサボテンをたどっていくと\\n最後のサボテンの近くに塔。",
       "en": "Following the cactuses, \\nstarting with the one just to the left of town, \\nthe tower is near the last cactus.",
-      "fr": "",
+      "fr": "Suivez les cactus depuis l’ouest de la ville :\\nla tour se trouve près du dernier.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0051:0",
@@ -21992,12 +21992,12 @@
       "pointer_address": "0x0000D4",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0051:1",
@@ -22006,14 +22006,14 @@
       "pointer_address": "0x0000D4",
       "ja": "カイの魔力は生まれた時から\\n体内に宿していた秘宝の力。",
       "en": "Kai gets her magic from the Relics she's \\nhad inside her body since she was born.",
-      "fr": "",
+      "fr": "La magie de Kai vient des Reliques\\nqu’elle porte en elle depuis sa naissance.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0052:0",
@@ -22022,12 +22022,12 @@
       "pointer_address": "0x0000D8",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0052:1",
@@ -22036,12 +22036,12 @@
       "pointer_address": "0x0000D8",
       "ja": "カイの体内の秘宝をねらっている。",
       "en": "Ashura even sought the Relics in Kai's body.",
-      "fr": "",
+      "fr": "Ashura convoite même les Reliques\\nenfermées dans le corps de Kai.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0053:0",
@@ -22050,12 +22050,12 @@
       "pointer_address": "0x0000DC",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0053:1",
@@ -22064,14 +22064,14 @@
       "pointer_address": "0x0000DC",
       "ja": "部下達がミクロ化して、\\nカイの体内に入りこんだ。",
       "en": "Ashura's minions micronized and \\nwent inside Kai's body.",
-      "fr": "",
+      "fr": "Ses sbires se sont miniaturisés pour\\nentrer dans le corps de Kai.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0054:0",
@@ -22080,12 +22080,12 @@
       "pointer_address": "0x0000E0",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0054:1",
@@ -22094,12 +22094,12 @@
       "pointer_address": "0x0000E0",
       "ja": "カイの体の中に魔物達が。",
       "en": "Monsters went into Kai's body.",
-      "fr": "",
+      "fr": "Des monstres rôdent à l’intérieur de Kai.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0055:0",
@@ -22108,12 +22108,12 @@
       "pointer_address": "0x0000E4",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0055:1",
@@ -22122,12 +22122,12 @@
       "pointer_address": "0x0000E4",
       "ja": "秘宝をとりださないと命があぶない。",
       "en": "Her life is endangered if the Relics aren't removed.",
-      "fr": "",
+      "fr": "Sa vie est en danger tant que\\nles Reliques ne sont pas retirées.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0056:0",
@@ -22136,12 +22136,12 @@
       "pointer_address": "0x0000E8",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0056:1",
@@ -22150,12 +22150,12 @@
       "pointer_address": "0x0000E8",
       "ja": "体の中に入るには、ミクロ化するしかない。",
       "en": "The only way into her body is to micronize.",
-      "fr": "",
+      "fr": "Le seul moyen d’entrer est de se miniaturiser.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0057:0",
@@ -22164,12 +22164,12 @@
       "pointer_address": "0x0000EC",
       "ja": "アシュラ",
       "en": "Ashura",
-      "fr": "",
+      "fr": "Ashura",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0057:1",
@@ -22178,12 +22178,12 @@
       "pointer_address": "0x0000EC",
       "ja": "巨人族がミクロ化の方法を知っている。",
       "en": "The Giants' Clan knew a way to micronize.",
-      "fr": "",
+      "fr": "La tribu des Géants connaît le secret\\nde la miniaturisation.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0058:0",
@@ -22192,12 +22192,12 @@
       "pointer_address": "0x0000F0",
       "ja": "巨人の町",
       "en": "Giants' Town",
-      "fr": "",
+      "fr": "Ville des Géants",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0058:1",
@@ -22206,12 +22206,12 @@
       "pointer_address": "0x0000F0",
       "ja": "砂漠の世界のとなりは巨人族の世界。",
       "en": "After Desert World is the world of the Giants.",
-      "fr": "",
+      "fr": "Après le Monde du Désert s’étend\\nle Monde des Géants.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0059:0",
@@ -22220,12 +22220,12 @@
       "pointer_address": "0x0000F4",
       "ja": "巨人の町",
       "en": "Giants' Town",
-      "fr": "",
+      "fr": "Ville des Géants",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0059:1",
@@ -22234,14 +22234,14 @@
       "pointer_address": "0x0000F4",
       "ja": "巨人達はふつうの人間になりたくなって\\nみんなで小さくなり、どこかへいっちまった。",
       "en": "The Giants all wanted to become ordinary, \\nlike humans, so they shrunk and went away.",
-      "fr": "",
+      "fr": "Les Géants ont rétréci pour devenir\\ncomme des humains et ont disparu.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0060:0",
@@ -22250,12 +22250,12 @@
       "pointer_address": "0x0000F8",
       "ja": "巨人の町",
       "en": "Giants' Town",
-      "fr": "",
+      "fr": "Ville des Géants",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0060:1",
@@ -22264,12 +22264,12 @@
       "pointer_address": "0x0000F8",
       "ja": "今はもういないらしい。",
       "en": "Now there's no sign of them.",
-      "fr": "",
+      "fr": "Il n’y a plus aucun signe d’eux.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0061:0",
@@ -22278,12 +22278,12 @@
       "pointer_address": "0x0000FC",
       "ja": "巨人の町",
       "en": "Giants' Town",
-      "fr": "",
+      "fr": "Ville des Géants",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0061:1",
@@ -22292,12 +22292,12 @@
       "pointer_address": "0x0000FC",
       "ja": "昔の巨人の町並みはまだ残っている。",
       "en": "The streets of the former giants remain.",
-      "fr": "",
+      "fr": "Les rues de l’ancienne cité existent encore.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0062:0",
@@ -22306,12 +22306,12 @@
       "pointer_address": "0x000100",
       "ja": "巨人の町",
       "en": "Giants' Town",
-      "fr": "",
+      "fr": "Ville des Géants",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0062:1",
@@ -22320,14 +22320,14 @@
       "pointer_address": "0x000100",
       "ja": "巨人グッズを売る店がある。\\nなにか知っているかもしれない。",
       "en": "There's a store that sells Giant goods. \\nPerhaps they know something.",
-      "fr": "",
+      "fr": "Une boutique vend des objets de Géants.\\nIls sauront peut-être quelque chose.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0063:0",
@@ -22336,12 +22336,12 @@
       "pointer_address": "0x000104",
       "ja": "巨人の町",
       "en": "Giants' Town",
-      "fr": "",
+      "fr": "Ville des Géants",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0063:1",
@@ -22350,12 +22350,12 @@
       "pointer_address": "0x000104",
       "ja": "ジョニーが道を知っている。",
       "en": "Johnny knows the way.",
-      "fr": "",
+      "fr": "Johnny connaît le chemin.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0064:0",
@@ -22364,12 +22364,12 @@
       "pointer_address": "0x000108",
       "ja": "巨人の町",
       "en": "Giants' Town",
-      "fr": "",
+      "fr": "Ville des Géants",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0064:1",
@@ -22378,12 +22378,12 @@
       "pointer_address": "0x000108",
       "ja": "ジョニーは昔巨人だったらしい。",
       "en": "It seems Johnny used to be a giant.",
-      "fr": "",
+      "fr": "Johnny aurait jadis été un Géant.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0065:0",
@@ -22392,12 +22392,12 @@
       "pointer_address": "0x00010C",
       "ja": "巨人の町",
       "en": "Giants' Town",
-      "fr": "",
+      "fr": "Ville des Géants",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0065:1",
@@ -22406,14 +22406,14 @@
       "pointer_address": "0x00010C",
       "ja": "巨人の町の東の方にある階段で、\\nいっかしょだけ破壊できる所がある。",
       "en": "There's a spot in the stairs to the east of \\nGiant's Town that can be destroyed.",
-      "fr": "",
+      "fr": "À l’est de la ville, une marche\\nd’escalier peut être détruite.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0066:0",
@@ -22422,12 +22422,12 @@
       "pointer_address": "0x000110",
       "ja": "巨人の町",
       "en": "Giants' Town",
-      "fr": "",
+      "fr": "Ville des Géants",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0066:1",
@@ -22436,12 +22436,12 @@
       "pointer_address": "0x000110",
       "ja": "巨人の家の中にはねずみの穴がある。",
       "en": "Inside a Giants' house is a mouse hole.",
-      "fr": "",
+      "fr": "Une maison de Géant abrite un trou de souris.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0067:0",
@@ -22450,12 +22450,12 @@
       "pointer_address": "0x000114",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0067:1",
@@ -22464,12 +22464,12 @@
       "pointer_address": "0x000114",
       "ja": "新しき神アポロン。",
       "en": "Apollo, a new god.",
-      "fr": "",
+      "fr": "Apollon, un dieu nouveau.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0068:0",
@@ -22478,12 +22478,12 @@
       "pointer_address": "0x000118",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0068:1",
@@ -22492,14 +22492,14 @@
       "pointer_address": "0x000118",
       "ja": "一つは、\\n土の中を風が吹く所。",
       "en": "One place is where wind blows within earth.",
-      "fr": "",
+      "fr": "« Là où le vent souffle sous la terre. »",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0069:0",
@@ -22508,12 +22508,12 @@
       "pointer_address": "0x00011C",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0069:1",
@@ -22522,14 +22522,14 @@
       "pointer_address": "0x00011C",
       "ja": "山の洞窟には、\\n山の神様が住んでいなさる。",
       "en": "The 'Mountain God' lives in the Mountain Cave.",
-      "fr": "",
+      "fr": "Le Dieu de la montagne vit\\ndans la Caverne montagneuse.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0070:0",
@@ -22538,12 +22538,12 @@
       "pointer_address": "0x000120",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0070:1",
@@ -22552,14 +22552,14 @@
       "pointer_address": "0x000120",
       "ja": "風の強い日には洞窟のおくで\\n神様がうたっていなさる。",
       "en": "The 'Mountain God' sings in the cave, on windy days.",
-      "fr": "",
+      "fr": "Les jours de grand vent, il chante\\nau fond de la caverne.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0071:0",
@@ -22568,12 +22568,12 @@
       "pointer_address": "0x000124",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0071:1",
@@ -22582,12 +22582,12 @@
       "pointer_address": "0x000124",
       "ja": "風が洞窟を通りぬける音。",
       "en": "The sound of wind going through the cave.",
-      "fr": "",
+      "fr": "Le chant du vent dans la roche.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0072:0",
@@ -22596,12 +22596,12 @@
       "pointer_address": "0x000128",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0072:1",
@@ -22610,14 +22610,14 @@
       "pointer_address": "0x000128",
       "ja": "一つは、\\n水の中で炎が燃えている所。",
       "en": "One place is where flame burns within water.",
-      "fr": "",
+      "fr": "« Là où la flamme brûle sous l’eau. »",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0073:0",
@@ -22626,12 +22626,12 @@
       "pointer_address": "0x00012C",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0073:1",
@@ -22640,14 +22640,14 @@
       "pointer_address": "0x00012C",
       "ja": "岬のおきには竜神様が住んでいて、\\n船で通るとその毒の息で死んじまう。",
       "en": "The 'Dragon God' lives in the sea by the peninsula, \\nand those passing by on ships die \\nfrom its poisonous breath.",
-      "fr": "",
+      "fr": "Le Dieu dragon vit au large du cap ;\\nson souffle toxique coule les navires.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0074:0",
@@ -22656,12 +22656,12 @@
       "pointer_address": "0x000130",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0074:1",
@@ -22670,12 +22670,12 @@
       "pointer_address": "0x000130",
       "ja": "ときどき海が赤く光る。",
       "en": "Sometimes the sea glows red.",
-      "fr": "",
+      "fr": "Parfois, la mer s’illumine de rouge.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0075:0",
@@ -22684,12 +22684,12 @@
       "pointer_address": "0x000134",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0075:1",
@@ -22698,12 +22698,12 @@
       "pointer_address": "0x000134",
       "ja": "海底火山か？ ",
       "en": "An undersea volcano?",
-      "fr": "",
+      "fr": "Un volcan sous-marin ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0076:0",
@@ -22712,12 +22712,12 @@
       "pointer_address": "0x000138",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0076:1",
@@ -22726,12 +22726,12 @@
       "pointer_address": "0x000138",
       "ja": "人魚に恋した男の伝説。",
       "en": "The legend of a man who loved a mermaid.",
-      "fr": "",
+      "fr": "La légende d’un homme épris d’une sirène.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0077:0",
@@ -22740,12 +22740,12 @@
       "pointer_address": "0x00013C",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0077:1",
@@ -22754,12 +22754,12 @@
       "pointer_address": "0x00013C",
       "ja": "この町の南の岬から海に入っていった。",
       "en": "He entered the sea from a peninsula to the south.",
-      "fr": "",
+      "fr": "Il est entré dans la mer par le cap du sud.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0078:0",
@@ -22768,12 +22768,12 @@
       "pointer_address": "0x000140",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0078:1",
@@ -22782,14 +22782,14 @@
       "pointer_address": "0x000140",
       "ja": "一つは、\\n明るい闇がある所。",
       "en": "One place is where darkness falls within light.",
-      "fr": "",
+      "fr": "« Là où l’ombre naît de la lumière. »",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0079:0",
@@ -22798,12 +22798,12 @@
       "pointer_address": "0x000144",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0079:1",
@@ -22812,12 +22812,12 @@
       "pointer_address": "0x000144",
       "ja": "真っ白なダンジョン。",
       "en": "A pure white dungeon.",
-      "fr": "",
+      "fr": "Un donjon d’un blanc éblouissant.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0080:0",
@@ -22826,12 +22826,12 @@
       "pointer_address": "0x000148",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0080:1",
@@ -22840,14 +22840,14 @@
       "pointer_address": "0x000148",
       "ja": "明るすぎて何も見えない洞窟。\\n真の姿を見る目が必要。",
       "en": "A cave where there's too much light \\nand nothing can be seen. \\nA true seeing eye is needed.",
-      "fr": "",
+      "fr": "Une grotte si lumineuse qu’on y est aveuglé.\\nIl faut un œil qui voit la vérité.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0081:0",
@@ -22856,12 +22856,12 @@
       "pointer_address": "0x00014C",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0081:1",
@@ -22870,12 +22870,12 @@
       "pointer_address": "0x00014C",
       "ja": "リンが洞窟から帰ってこない。",
       "en": "Lin hasn't returned from the cave.",
-      "fr": "",
+      "fr": "Lin n’est pas revenue de la caverne.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0082:0",
@@ -22884,12 +22884,12 @@
       "pointer_address": "0x000150",
       "ja": "アポロンの世界",
       "en": "Apollo's World",
-      "fr": "",
+      "fr": "Monde d’Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0082:1",
@@ -22898,12 +22898,12 @@
       "pointer_address": "0x000150",
       "ja": "リンの親父さんは行方不明。",
       "en": "Lin's father is missing.",
-      "fr": "",
+      "fr": "Le père de Lin est porté disparu.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0083:0",
@@ -22912,12 +22912,12 @@
       "pointer_address": "0x000154",
       "ja": "ガーディアン",
       "en": "Guardians",
-      "fr": "",
+      "fr": "Gardiens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0083:1",
@@ -22926,12 +22926,12 @@
       "pointer_address": "0x000154",
       "ja": "ガーディアンの秘密基地がある。",
       "en": "There's a Guardian secret base.",
-      "fr": "",
+      "fr": "Il existe une base secrète des Gardiens.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0084:0",
@@ -22940,12 +22940,12 @@
       "pointer_address": "0x000158",
       "ja": "ガーディアン",
       "en": "Guardians",
-      "fr": "",
+      "fr": "Gardiens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0084:1",
@@ -22954,12 +22954,12 @@
       "pointer_address": "0x000158",
       "ja": "世界を守るために戦っている。",
       "en": "They fight to protect the worlds.",
-      "fr": "",
+      "fr": "Ils se battent pour protéger les mondes.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0085:0",
@@ -22968,12 +22968,12 @@
       "pointer_address": "0x00015C",
       "ja": "ガーディアン",
       "en": "Guardians",
-      "fr": "",
+      "fr": "Gardiens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0085:1",
@@ -22982,12 +22982,12 @@
       "pointer_address": "0x00015C",
       "ja": "秘宝や世界の研究をしている。",
       "en": "They study the world and the Relics.",
-      "fr": "",
+      "fr": "Ils étudient les mondes et les Reliques.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0086:0",
@@ -22996,12 +22996,12 @@
       "pointer_address": "0x000160",
       "ja": "ガーディアン",
       "en": "Guardians",
-      "fr": "",
+      "fr": "Gardiens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0086:1",
@@ -23010,14 +23010,14 @@
       "pointer_address": "0x000160",
       "ja": "酒場にはいつも\\nうさんくさい連中がたむろしている。",
       "en": "Suspicious people always gather in the bar.",
-      "fr": "",
+      "fr": "Des individus suspects traînent\\ntoujours à la taverne.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0087:0",
@@ -23026,12 +23026,12 @@
       "pointer_address": "0x000164",
       "ja": "ガーディアン",
       "en": "Guardians",
-      "fr": "",
+      "fr": "Gardiens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0087:1",
@@ -23040,12 +23040,12 @@
       "pointer_address": "0x000164",
       "ja": "人がいなくなったり、現れたり。",
       "en": "People disappear and reappear.",
-      "fr": "",
+      "fr": "Des gens disparaissent et réapparaissent.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0088:0",
@@ -23054,12 +23054,12 @@
       "pointer_address": "0x000168",
       "ja": "ガーディアン",
       "en": "Guardians",
-      "fr": "",
+      "fr": "Gardiens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0088:1",
@@ -23068,14 +23068,14 @@
       "pointer_address": "0x000168",
       "ja": "その時必ず酒場からは、\\n勇者のテーマが流れてくる。",
       "en": "Every time that happens, \"Heroes' Theme\" \\ncomes streaming from the bar.",
-      "fr": "",
+      "fr": "À chaque fois, le « Thème des héros »\\nrésonne depuis la taverne.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0089:0",
@@ -23084,12 +23084,12 @@
       "pointer_address": "0x00016C",
       "ja": "ガーディアン",
       "en": "Guardians",
-      "fr": "",
+      "fr": "Gardiens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0089:1",
@@ -23098,12 +23098,12 @@
       "pointer_address": "0x00016C",
       "ja": "ジュークボックスを使え！",
       "en": "Use the jukebox!",
-      "fr": "",
+      "fr": "Utilisez le juke-box !",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0090:0",
@@ -23112,12 +23112,12 @@
       "pointer_address": "0x000170",
       "ja": "ガーディアン",
       "en": "Guardians",
-      "fr": "",
+      "fr": "Gardiens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0090:1",
@@ -23126,14 +23126,14 @@
       "pointer_address": "0x000170",
       "ja": "新しい神のスパイが\\n秘密基地の場所をさぐっている。",
       "en": "The new god's spies are searching for the \\nlocation of the secret base.",
-      "fr": "",
+      "fr": "Les espions du dieu nouveau cherchent\\nla base secrète.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0091:0",
@@ -23142,12 +23142,12 @@
       "pointer_address": "0x000174",
       "ja": "ガーディアン",
       "en": "Guardians",
-      "fr": "",
+      "fr": "Gardiens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0091:1",
@@ -23156,14 +23156,14 @@
       "pointer_address": "0x000174",
       "ja": "新しい神の手先が\\n秘密基地を見つけておそってきた。",
       "en": "The new god's minions found the secret base \\nand came to attack.",
-      "fr": "",
+      "fr": "Les sbires du dieu nouveau ont trouvé\\nla base et attaquent.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0092:0",
@@ -23172,12 +23172,12 @@
       "pointer_address": "0x000178",
       "ja": "ガーディアン",
       "en": "Guardians",
-      "fr": "",
+      "fr": "Gardiens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0092:1",
@@ -23186,12 +23186,12 @@
       "pointer_address": "0x000178",
       "ja": "リンの父もガーディアンで父の親友だった。",
       "en": "Lin's father was also a Guardian, \\nand a close friend of Father's.",
-      "fr": "",
+      "fr": "Le père de Lin était aussi un Gardien,\\nun proche ami de mon père.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0093:0",
@@ -23200,12 +23200,12 @@
       "pointer_address": "0x00017C",
       "ja": "ガーディアン",
       "en": "Guardians",
-      "fr": "",
+      "fr": "Gardiens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0093:1",
@@ -23214,12 +23214,12 @@
       "pointer_address": "0x00017C",
       "ja": "リンがさらわれた！",
       "en": "Lin was kidnapped!",
-      "fr": "",
+      "fr": "Lin a été enlevée !",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0094:0",
@@ -23228,12 +23228,12 @@
       "pointer_address": "0x000180",
       "ja": "ビーナスの世界",
       "en": "Venus' World",
-      "fr": "",
+      "fr": "Monde de Vénus",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0094:1",
@@ -23242,12 +23242,12 @@
       "pointer_address": "0x000180",
       "ja": "美しい者だけがこの街に住むことができる。",
       "en": "Only beautiful people can live in this city.",
-      "fr": "",
+      "fr": "Seuls les êtres beaux peuvent vivre ici.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0095:0",
@@ -23256,12 +23256,12 @@
       "pointer_address": "0x000184",
       "ja": "ビーナスの世界",
       "en": "Venus' World",
-      "fr": "",
+      "fr": "Monde de Vénus",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0095:1",
@@ -23270,12 +23270,12 @@
       "pointer_address": "0x000184",
       "ja": "外のきたない世界から街を守るために壁がある。",
       "en": "The walls are to protect the city from \\nthe filthy outside world.",
-      "fr": "",
+      "fr": "Les remparts isolent la cité\\ndu monde extérieur jugé impur.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0096:0",
@@ -23284,12 +23284,12 @@
       "pointer_address": "0x000188",
       "ja": "ビーナスの世界",
       "en": "Venus' World",
-      "fr": "",
+      "fr": "Monde de Vénus",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0096:1",
@@ -23298,12 +23298,12 @@
       "pointer_address": "0x000188",
       "ja": "壁の外にはきたならしい村。",
       "en": "There is a filthy-looking city outside the walls.",
-      "fr": "",
+      "fr": "Un village misérable s’étend hors des murs.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0097:0",
@@ -23312,12 +23312,12 @@
       "pointer_address": "0x00018C",
       "ja": "ビーナスの世界",
       "en": "Venus' World",
-      "fr": "",
+      "fr": "Monde de Vénus",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0097:1",
@@ -23326,12 +23326,12 @@
       "pointer_address": "0x00018C",
       "ja": "下水にはまだ使えるものがある。",
       "en": "There are things that are still useful in the sewer.",
-      "fr": "",
+      "fr": "Les égouts recèlent encore des objets utiles.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0098:0",
@@ -23340,12 +23340,12 @@
       "pointer_address": "0x000190",
       "ja": "ビーナスの世界",
       "en": "Venus' World",
-      "fr": "",
+      "fr": "Monde de Vénus",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0098:1",
@@ -23354,12 +23354,12 @@
       "pointer_address": "0x000190",
       "ja": "壁の北側に下水道の入口がある。",
       "en": "The sewer entrance is on the north end of the walls.",
-      "fr": "",
+      "fr": "L’entrée des égouts se trouve au nord\\ndes remparts.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0099:0",
@@ -23368,12 +23368,12 @@
       "pointer_address": "0x000194",
       "ja": "ビーナスの世界",
       "en": "Venus' World",
-      "fr": "",
+      "fr": "Monde de Vénus",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0099:1",
@@ -23382,12 +23382,12 @@
       "pointer_address": "0x000194",
       "ja": "村の北に古き神々の遺跡があった。",
       "en": "Ruins of the Ancient Gods lay north of the village.",
-      "fr": "",
+      "fr": "Les Ruines des Dieux anciens se dressaient\\nau nord du village.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0100:0",
@@ -23396,12 +23396,12 @@
       "pointer_address": "0x000198",
       "ja": "ビーナスの世界",
       "en": "Venus' World",
-      "fr": "",
+      "fr": "Monde de Vénus",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0100:1",
@@ -23410,12 +23410,12 @@
       "pointer_address": "0x000198",
       "ja": "古き神々の遺跡のあとに火山ができたらしい。",
       "en": "A volcano appeared in the place of the ruins.",
-      "fr": "",
+      "fr": "Un volcan a surgi à la place des ruines.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0101:0",
@@ -23424,12 +23424,12 @@
       "pointer_address": "0x00019C",
       "ja": "ビーナスの世界",
       "en": "Venus' World",
-      "fr": "",
+      "fr": "Monde de Vénus",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0101:1",
@@ -23438,14 +23438,14 @@
       "pointer_address": "0x00019C",
       "ja": "オリビアの幼なじみのアントニーは\\n追放されてしまった。",
       "en": "Olivia's childhood friend Antony was banished.",
-      "fr": "",
+      "fr": "Antony, l’ami d’enfance d’Olivia,\\na été banni de la cité.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0102:0",
@@ -23454,12 +23454,12 @@
       "pointer_address": "0x0001A0",
       "ja": "ビーナスの世界",
       "en": "Venus' World",
-      "fr": "",
+      "fr": "Monde de Vénus",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0102:1",
@@ -23468,14 +23468,14 @@
       "pointer_address": "0x0001A0",
       "ja": "ビーナスの命令でオリビアは\\nユリウスと結婚させられる。",
       "en": "Venus demanded Olivia to marry Julius.",
-      "fr": "",
+      "fr": "Vénus force Olivia à épouser Julius.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0103:0",
@@ -23484,12 +23484,12 @@
       "pointer_address": "0x0001A4",
       "ja": "ビーナスの世界",
       "en": "Venus' World",
-      "fr": "",
+      "fr": "Monde de Vénus",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0103:1",
@@ -23498,12 +23498,12 @@
       "pointer_address": "0x0001A4",
       "ja": "アントニーに秘宝をぬすまれた。",
       "en": "Antony stole a Relic.",
-      "fr": "",
+      "fr": "Antony a dérobé une Relique.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0104:0",
@@ -23512,12 +23512,12 @@
       "pointer_address": "0x0001A8",
       "ja": "ビーナスの世界",
       "en": "Venus' World",
-      "fr": "",
+      "fr": "Monde de Vénus",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0104:1",
@@ -23526,12 +23526,12 @@
       "pointer_address": "0x0001A8",
       "ja": "宮殿でまもなく結婚式がはじまる。",
       "en": "The wedding will soon begin at the palace.",
-      "fr": "",
+      "fr": "Le mariage va bientôt commencer au palais.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0105:0",
@@ -23540,12 +23540,12 @@
       "pointer_address": "0x0001AC",
       "ja": "レース",
       "en": "Race",
-      "fr": "",
+      "fr": "Course",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0105:1",
@@ -23554,12 +23554,12 @@
       "pointer_address": "0x0001AC",
       "ja": "アポロンしゅさいのレース大会。",
       "en": "A racing tournament sponsored by Apollo.",
-      "fr": "",
+      "fr": "Un tournoi de course organisé par Apollon.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0106:0",
@@ -23568,12 +23568,12 @@
       "pointer_address": "0x0001B0",
       "ja": "レース",
       "en": "Race",
-      "fr": "",
+      "fr": "Course",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0106:1",
@@ -23582,14 +23582,14 @@
       "pointer_address": "0x0001B0",
       "ja": "途中の難関をクリアすれば、\\nなんと秘宝が手に入る。",
       "en": "You can obtain Relics if you clear all the obstacles.",
-      "fr": "",
+      "fr": "Franchir tous les obstacles permet\\nde remporter une Relique.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0107:0",
@@ -23598,12 +23598,12 @@
       "pointer_address": "0x0001B4",
       "ja": "レース",
       "en": "Race",
-      "fr": "",
+      "fr": "Course",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0107:1",
@@ -23612,14 +23612,14 @@
       "pointer_address": "0x0001B4",
       "ja": "全世界から秘宝をねらい、\\nすごいやつばっかり集まった。",
       "en": "Only the greatest Relic seekers in all worlds came.",
-      "fr": "",
+      "fr": "Les meilleurs chasseurs de Reliques\\nde tous les mondes sont réunis.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0108:0",
@@ -23628,12 +23628,12 @@
       "pointer_address": "0x0001B8",
       "ja": "レース",
       "en": "Race",
-      "fr": "",
+      "fr": "Course",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0108:1",
@@ -23642,12 +23642,12 @@
       "pointer_address": "0x0001B8",
       "ja": "きゅう舎でレース用のドラゴンを貸し出している。",
       "en": "Racing dragons are being rented from the stables.",
-      "fr": "",
+      "fr": "Les écuries louent des dragons de course.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0109:0",
@@ -23656,12 +23656,12 @@
       "pointer_address": "0x0001BC",
       "ja": "レース",
       "en": "Race",
-      "fr": "",
+      "fr": "Course",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0109:1",
@@ -23670,12 +23670,12 @@
       "pointer_address": "0x0001BC",
       "ja": "高いやつほど速いドラゴンだ。",
       "en": "The fastest is also the most expensive.",
-      "fr": "",
+      "fr": "Le dragon le plus rapide est aussi\\nle plus cher.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0110:0",
@@ -23684,12 +23684,12 @@
       "pointer_address": "0x0001C0",
       "ja": "レース",
       "en": "Race",
-      "fr": "",
+      "fr": "Course",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0110:1",
@@ -23698,12 +23698,12 @@
       "pointer_address": "0x0001C0",
       "ja": "うさぎとかめの話。",
       "en": "It's the story of the tortoise and the hare.",
-      "fr": "",
+      "fr": "Comme la fable du lièvre et de la tortue.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0111:0",
@@ -23712,12 +23712,12 @@
       "pointer_address": "0x0001C4",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0111:1",
@@ -23726,12 +23726,12 @@
       "pointer_address": "0x0001C4",
       "ja": "お玉は女岡っ引き。",
       "en": "Otama is a female detective.",
-      "fr": "",
+      "fr": "Otama est une détective.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0112:0",
@@ -23740,12 +23740,12 @@
       "pointer_address": "0x0001C8",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0112:1",
@@ -23754,12 +23754,12 @@
       "pointer_address": "0x0001C8",
       "ja": "お玉の親父さんは越後屋を調べていたが殺された。",
       "en": "Otama's father was killed while \\ninvestigating Echigoya.",
-      "fr": "",
+      "fr": "Son père a été tué en enquêtant\\nsur Echigoya.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0113:0",
@@ -23768,12 +23768,12 @@
       "pointer_address": "0x0001CC",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0113:1",
@@ -23782,12 +23782,12 @@
       "pointer_address": "0x0001CC",
       "ja": "越後屋はおおもうけ。",
       "en": "Echigoya makes huge profits.",
-      "fr": "",
+      "fr": "Echigoya amasse une fortune colossale.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0114:0",
@@ -23796,12 +23796,12 @@
       "pointer_address": "0x0001D0",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0114:1",
@@ -23810,12 +23810,12 @@
       "pointer_address": "0x0001D0",
       "ja": "ご禁制の品が密かに流行っている。",
       "en": "Black market goods are flourishing in secret.",
-      "fr": "",
+      "fr": "La contrebande circule en secret.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0115:0",
@@ -23824,12 +23824,12 @@
       "pointer_address": "0x0001D4",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0115:1",
@@ -23838,14 +23838,14 @@
       "pointer_address": "0x0001D4",
       "ja": "将軍様の\\nお命をねらっている不届き者がいるらしい。",
       "en": "It seems there are nefarious people aiming \\nfor the Shogun's life.",
-      "fr": "",
+      "fr": "Des malfaiteurs viseraient la vie\\ndu Shogun.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0116:0",
@@ -23854,12 +23854,12 @@
       "pointer_address": "0x0001D8",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0116:1",
@@ -23868,12 +23868,12 @@
       "pointer_address": "0x0001D8",
       "ja": "越後屋の密貿易。",
       "en": "Echigoya is smuggling black market goods..",
-      "fr": "",
+      "fr": "Echigoya dirige un trafic illégal.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0117:0",
@@ -23882,12 +23882,12 @@
       "pointer_address": "0x0001DC",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0117:1",
@@ -23896,12 +23896,12 @@
       "pointer_address": "0x0001DC",
       "ja": "越後屋の船をおさえれば……。",
       "en": "If we seize Echigoya's ship......",
-      "fr": "",
+      "fr": "Si nous saisissons son navire…",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0118:0",
@@ -23910,12 +23910,12 @@
       "pointer_address": "0x0001E0",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0118:1",
@@ -23924,12 +23924,12 @@
       "pointer_address": "0x0001E0",
       "ja": "船は南の港に着く。",
       "en": "The ship is docked at the harbor to the south.",
-      "fr": "",
+      "fr": "Le navire est amarré au port du sud.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0119:0",
@@ -23938,12 +23938,12 @@
       "pointer_address": "0x0001E4",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0119:1",
@@ -23952,12 +23952,12 @@
       "pointer_address": "0x0001E4",
       "ja": "お玉が一人で船の中に。",
       "en": "Otama went inside the ship alone.",
-      "fr": "",
+      "fr": "Otama est entrée seule dans le navire.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0120:0",
@@ -23966,12 +23966,12 @@
       "pointer_address": "0x0001E8",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0120:1",
@@ -23980,14 +23980,14 @@
       "pointer_address": "0x0001E8",
       "ja": "これで越後屋をあげられる！\\nすぐ奉行所へ行こう。",
       "en": "This proves Echigoya is guilty! \\nLet's go to the Bugyン's court at once.",
-      "fr": "",
+      "fr": "Nous tenons la preuve !\\nAllons au tribunal du magistrat.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0121:0",
@@ -23996,12 +23996,12 @@
       "pointer_address": "0x0001EC",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0121:1",
@@ -24010,12 +24010,12 @@
       "pointer_address": "0x0001EC",
       "ja": "ご禁制の品はなくなっていた。",
       "en": "The black market goods have disappeared.",
-      "fr": "",
+      "fr": "La contrebande s’est volatilisée.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0122:0",
@@ -24024,12 +24024,12 @@
       "pointer_address": "0x0001F0",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0122:1",
@@ -24038,14 +24038,14 @@
       "pointer_address": "0x0001F0",
       "ja": "手が出せないほど\\n上の方の人間がからんでいるようだ。",
       "en": "It seems higher-ups are involved. \\nWe couldn't get our hands on him.",
-      "fr": "",
+      "fr": "Quelqu’un de très haut placé\\nprotège Echigoya.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0123:0",
@@ -24054,12 +24054,12 @@
       "pointer_address": "0x0001F4",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0123:1",
@@ -24068,12 +24068,12 @@
       "pointer_address": "0x0001F4",
       "ja": "黒幕は将軍！",
       "en": "Shンgun was the mastermind!",
-      "fr": "",
+      "fr": "Le cerveau est le Shogun !",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0124:0",
@@ -24082,12 +24082,12 @@
       "pointer_address": "0x0001F8",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0124:1",
@@ -24096,12 +24096,12 @@
       "pointer_address": "0x0001F8",
       "ja": "ローニンはガーディアンだった。",
       "en": "Rンnin was a Guardian.",
-      "fr": "",
+      "fr": "Rônin était en réalité un Gardien.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0125:0",
@@ -24110,12 +24110,12 @@
       "pointer_address": "0x0001FC",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0125:1",
@@ -24124,14 +24124,14 @@
       "pointer_address": "0x0001FC",
       "ja": "将軍の父、\\n大御所が秘宝を集めさせていた。",
       "en": "Shンgun's father, ヲgosho, \\nwas the one collecting Relics.",
-      "fr": "",
+      "fr": "L’Ôgosho, père du Shogun,\\ncollectionnait les Reliques.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0126:0",
@@ -24140,12 +24140,12 @@
       "pointer_address": "0x000200",
       "ja": "大江戸",
       "en": "Great Edo",
-      "fr": "",
+      "fr": "Grand Edo",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0126:1",
@@ -24154,12 +24154,12 @@
       "pointer_address": "0x000200",
       "ja": "一件落着。",
       "en": "Case closed.",
-      "fr": "",
+      "fr": "Affaire classée.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0127:0",
@@ -24168,12 +24168,12 @@
       "pointer_address": "0x000204",
       "ja": "最後の世界",
       "en": "Final World",
-      "fr": "",
+      "fr": "Monde final",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0127:1",
@@ -24182,14 +24182,14 @@
       "pointer_address": "0x000204",
       "ja": "最後のダンジョンに入って、\\n生きて帰ってきた者はいない。",
       "en": "Nobody had entered Final Dungeon and \\nlived to tell the tale.",
-      "fr": "",
+      "fr": "Personne n’est revenu vivant\\ndu Donjon final.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0128:0",
@@ -24198,12 +24198,12 @@
       "pointer_address": "0x000208",
       "ja": "最後の世界",
       "en": "Final World",
-      "fr": "",
+      "fr": "Monde final",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0128:1",
@@ -24212,15 +24212,15 @@
       "pointer_address": "0x000208",
       "ja": "最後のダンジョンは長いから、\\nコテージは持っていった方がいい。\\n宿屋と同じ効果だ。",
       "en": "Since Final Dungeon is so long, \\nit would be a good idea to take a Cottage. \\nIt is effectually like staying at an Inn.",
-      "fr": "",
+      "fr": "Le donjon est immense : emportez un\\nRefuge, il agit comme une auberge.",
       "control_codes": [
         "\\n",
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0129:0",
@@ -24229,12 +24229,12 @@
       "pointer_address": "0x00020C",
       "ja": "最後の世界",
       "en": "Final World",
-      "fr": "",
+      "fr": "Monde final",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0129:1",
@@ -24243,12 +24243,12 @@
       "pointer_address": "0x00020C",
       "ja": "この世界の天の柱から中央神殿へと行ける。",
       "en": "You can go to the Central Temple from \\nthis world's Sky Pillar.",
-      "fr": "",
+      "fr": "Le Pilier céleste de ce monde mène\\nau Temple central.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0130:0",
@@ -24257,12 +24257,12 @@
       "pointer_address": "0x000210",
       "ja": "最後の世界",
       "en": "Final World",
-      "fr": "",
+      "fr": "Monde final",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0130:1",
@@ -24271,14 +24271,14 @@
       "pointer_address": "0x000210",
       "ja": "この世界にはアポロンの秘宝の他にも、\\nもう１つ秘宝がある。",
       "en": "There is one more Relic in this world \\nthat Apollo doesn't have, and know about.",
-      "fr": "",
+      "fr": "Une autre Relique se cache ici,\\nà l’insu même d’Apollon.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0131:0",
@@ -24287,12 +24287,12 @@
       "pointer_address": "0x000214",
       "ja": "最後の世界",
       "en": "Final World",
-      "fr": "",
+      "fr": "Monde final",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0131:1",
@@ -24301,14 +24301,14 @@
       "pointer_address": "0x000214",
       "ja": "最後の秘宝は\\nおそろしく強いやつに守られている。",
       "en": "The Final Relic is guarded by something \\nterribly strong.",
-      "fr": "",
+      "fr": "La dernière Relique est gardée par\\nun monstre terrifiant.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0132:0",
@@ -24317,12 +24317,12 @@
       "pointer_address": "0x000218",
       "ja": "最後の世界",
       "en": "Final World",
-      "fr": "",
+      "fr": "Monde final",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0132:1",
@@ -24331,14 +24331,14 @@
       "pointer_address": "0x000218",
       "ja": "最後のダンジョンのボスはマヒや眠りはもちろん、\\n毒やデスの魔法もきかない。",
       "en": "Paralysis, sleep, poison, and death magic are all\\nineffective against the Final Dungeon's boss.",
-      "fr": "",
+      "fr": "Le boss est immunisé à la paralysie,\\nau sommeil, au poison et à la mort.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0133:0",
@@ -24347,12 +24347,12 @@
       "pointer_address": "0x00021C",
       "ja": "中央神殿",
       "en": "Central Temple",
-      "fr": "",
+      "fr": "Temple central",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0133:1",
@@ -24361,12 +24361,12 @@
       "pointer_address": "0x00021C",
       "ja": "秘宝は使い終わった後。",
       "en": "After the Relics were used.",
-      "fr": "",
+      "fr": "Après l’activation des Reliques.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0134:0",
@@ -24375,12 +24375,12 @@
       "pointer_address": "0x000220",
       "ja": "中央神殿",
       "en": "Central Temple",
-      "fr": "",
+      "fr": "Temple central",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0134:1",
@@ -24389,12 +24389,12 @@
       "pointer_address": "0x000220",
       "ja": "秘宝の力を使えば、なんとかなるんじゃないか？",
       "en": "We can do it with the power of the Relics, can't we?",
-      "fr": "",
+      "fr": "La puissance des Reliques peut\\npeut-être tout arranger ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0135:0",
@@ -24403,12 +24403,12 @@
       "pointer_address": "0x000224",
       "ja": "中央神殿",
       "en": "Central Temple",
-      "fr": "",
+      "fr": "Temple central",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0135:1",
@@ -24417,12 +24417,12 @@
       "pointer_address": "0x000224",
       "ja": "秘宝のパワーで何が起こるかわかんない。",
       "en": "The Relics' power is totally unpredictable.",
-      "fr": "",
+      "fr": "Leur pouvoir est imprévisible.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0136:0",
@@ -24431,12 +24431,12 @@
       "pointer_address": "0x000228",
       "ja": "中央神殿",
       "en": "Central Temple",
-      "fr": "",
+      "fr": "Temple central",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0136:1",
@@ -24445,12 +24445,12 @@
       "pointer_address": "0x000228",
       "ja": "この震動を止めなくては！",
       "en": "Unless this shaking stops...!",
-      "fr": "",
+      "fr": "Il faut stopper ces secousses !",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0137:0",
@@ -24459,12 +24459,12 @@
       "pointer_address": "0x00022C",
       "ja": "古き神",
       "en": "Ancient Gods",
-      "fr": "",
+      "fr": "Dieux anciens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0137:1",
@@ -24473,12 +24473,12 @@
       "pointer_address": "0x00022C",
       "ja": "古き神々の一人。",
       "en": "One of the Ancient Gods.",
-      "fr": "",
+      "fr": "L’un des Dieux anciens.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0138:0",
@@ -24487,12 +24487,12 @@
       "pointer_address": "0x000230",
       "ja": "古き神",
       "en": "Ancient Gods",
-      "fr": "",
+      "fr": "Dieux anciens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0138:1",
@@ -24501,12 +24501,12 @@
       "pointer_address": "0x000230",
       "ja": "ほっておくと世界がバラバラになってしまう。",
       "en": "The world falls apart with neglect.",
-      "fr": "",
+      "fr": "Sans intervention, le monde s’effondrera.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0139:0",
@@ -24515,12 +24515,12 @@
       "pointer_address": "0x000234",
       "ja": "古き神",
       "en": "Ancient Gods",
-      "fr": "",
+      "fr": "Dieux anciens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0139:1",
@@ -24529,12 +24529,12 @@
       "pointer_address": "0x000234",
       "ja": "世界の中心まで行かないと。",
       "en": "Can't go to the center of the world.",
-      "fr": "",
+      "fr": "Il faut atteindre le centre du monde.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0140:0",
@@ -24543,12 +24543,12 @@
       "pointer_address": "0x000238",
       "ja": "古き神",
       "en": "Ancient Gods",
-      "fr": "",
+      "fr": "Dieux anciens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0140:1",
@@ -24557,14 +24557,14 @@
       "pointer_address": "0x000238",
       "ja": "だれかが呼んでくれるのを\\n秘宝の姿で何千年も待っている。",
       "en": "Waiting thousands of years in the form of\\nRelics to be summoned by someone righteous.",
-      "fr": "",
+      "fr": "Ils attendent depuis des millénaires\\nsous forme de Reliques.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0141:0",
@@ -24573,12 +24573,12 @@
       "pointer_address": "0x00023C",
       "ja": "古き神",
       "en": "Ancient Gods",
-      "fr": "",
+      "fr": "Dieux anciens",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0141:1",
@@ -24587,12 +24587,12 @@
       "pointer_address": "0x00023C",
       "ja": "修理が終わるとまた待つ。",
       "en": "Waiting for repairs to finish.",
-      "fr": "",
+      "fr": "Une fois réparé, il replonge en sommeil.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0142:0",
@@ -24601,12 +24601,12 @@
       "pointer_address": "0x000240",
       "ja": "その他",
       "en": "Other",
-      "fr": "",
+      "fr": "Divers",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0142:1",
@@ -24615,14 +24615,14 @@
       "pointer_address": "0x000240",
       "ja": "古き神々というのは\\n古代の超文明をつくった種族だ。",
       "en": "Those we call the Ancient Gods, are a race who built\\nan advanced civilization in anceint times.",
-      "fr": "",
+      "fr": "Les Dieux anciens bâtirent jadis\\nune civilisation surpuissante.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0143:0",
@@ -24631,12 +24631,12 @@
       "pointer_address": "0x000244",
       "ja": "その他",
       "en": "Other",
-      "fr": "",
+      "fr": "Divers",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0143:1",
@@ -24645,14 +24645,14 @@
       "pointer_address": "0x000244",
       "ja": "彼らは自らの力をコントロールできずに\\nほろんでしまったらしい。",
       "en": "It seems they were destroyed when they couldn't \\ncontrol of their own power.",
-      "fr": "",
+      "fr": "Ils auraient péri en perdant\\nle contrôle de leur propre pouvoir.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0144:0",
@@ -24661,12 +24661,12 @@
       "pointer_address": "0x000248",
       "ja": "その他",
       "en": "Other",
-      "fr": "",
+      "fr": "Divers",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0144:1",
@@ -24675,14 +24675,14 @@
       "pointer_address": "0x000248",
       "ja": "新しい神……\\nアシュラ、アポロン、ビーナス、オーディン。",
       "en": "New gods... Ashura, Apollo, Venus, Odin.",
-      "fr": "",
+      "fr": "Les dieux nouveaux :\\nAshura, Apollon, Vénus, Odin.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0145:0",
@@ -24691,12 +24691,12 @@
       "pointer_address": "0x00024C",
       "ja": "その他",
       "en": "Other",
-      "fr": "",
+      "fr": "Divers",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0145:1",
@@ -24705,14 +24705,14 @@
       "pointer_address": "0x00024C",
       "ja": "バルハラ宮殿……\\n戦いにやぶれたものが死後ここに来る。",
       "en": "Valhalla Palace... \\nThose defeated in battle come here after death.",
-      "fr": "",
+      "fr": "Palais du Valhalla…\\nLes guerriers tombés y reposent.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0146:0",
@@ -24721,12 +24721,12 @@
       "pointer_address": "0x000250",
       "ja": "？？？",
       "en": "？？？",
-      "fr": "",
+      "fr": "???",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_message.bin:0146:1",
@@ -24735,12 +24735,12 @@
       "pointer_address": "0x000250",
       "ja": "まだ見ることができません",
       "en": "This hasn't happened yet.",
-      "fr": "",
+      "fr": "Pas encore disponible.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/memo_title.bin:0000:0",

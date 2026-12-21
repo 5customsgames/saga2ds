@@ -1,5 +1,11 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 06 (lot 2) — 2026-12-21
+- Traduction complète de `data/event/memo_message.bin` (294/294).
+- Total actif : **2 467 chaînes françaises** (`2 415` structurées + `46` ARM9 + `6` OV1) sur **36 fichiers** (`9,69 %` des textes structurés).
+- ROM `work/build/saga2_fr_alpha06_lot2.nds` (`126 883 528` B, SHA-256 : `FE3155743F2C859477B14200438B975617CD40F2D46B6BF0037DB6299FB0015F`).
+- Patch `patches/saga2_fr_alpha06_lot2.xdelta` (`59 259` B, vérifié bit-à-bit).
+
 ## Alpha 06 (lot 1) — 2026-12-21
 - Terminologie : remplacement global **`Méca` → `Robot`** (`msb`, `dngc`, `bin_tables` et `GLOSSARY.md` validé).
 - Traduction complète de `data/event/tutorial_sub_help.bin` (72/72) et `data/event/mainevent_message.bin` (318/318, correction des glyphes cassés du patch EN : `Tenchû-Gumi`, `Rônin`, `Shogun`, `Ôgosho`, `magistrat`).
