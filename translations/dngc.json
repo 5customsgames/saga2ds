@@ -43272,12 +43272,12 @@
       "pointer_address": "0x000008",
       "ja": "とくちょうについて教えて！",
       "en": "Learn about Human traits",
-      "fr": "",
+      "fr": "Les traits des Humains",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0000:1",
@@ -43286,7 +43286,7 @@
       "pointer_address": "0x000008",
       "ja": "人間？\\p人間はバトルで使うアイテム次第で、\\nステータスを成長させることが\\pできる種族よ。\\p特殊な力は何もないけど、\\nあらゆる武器を使いこなせるわ。",
       "en": "Humans?\\pHumans are dependent on weapons \\nand  items in battle.\\pUsing weapons and items is what \\nmakes their stats grow.\\pThough they have no particular strengths, \\nthey are able to master all weapons.",
-      "fr": "",
+      "fr": "Les Humains ?\\pLeurs statistiques progressent selon\\nles armes et objets utilisés.\\pSans pouvoir particulier, ils peuvent\\nmaîtriser toutes les armes.",
       "control_codes": [
         "\\p",
         "\\n",
@@ -43296,8 +43296,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0001:0",
@@ -43306,12 +43306,12 @@
       "pointer_address": "0x00000C",
       "ja": "武器の熟練度について教えて！",
       "en": "Learn about weapon proficiency degrees",
-      "fr": "",
+      "fr": "La maîtrise des armes",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0001:1",
@@ -43320,7 +43320,7 @@
       "pointer_address": "0x00000C",
       "ja": "誰しも、\\nあいちゃくのある武器はあるでしょ？\\p武器にはいくつかの種類があって、\\n同じ種類の武器を使いつづけていると、\\pあつかい方が上手になって、\\n武器の熟練度が上がっていくわ。\\p熟練度が高いと、相手に与えるダメージと\\n命中率が上がるのよ。\\pちなみに、武器の種類は、\\nヘルプで確認することができるわ。",
       "en": "Weapons come in several varieties.\\pMost users have a preferred type \\nand continuing to use the same type.\\pThis allows them to become more skilled in \\nhandling other weapons of the same type.\\pWhen proficiency with one type goes up, \\ndamage output and accuracy receive a boost.\\pBy the way, you can check weapon\\nvarieties in the help menu.",
-      "fr": "",
+      "fr": "Chaque arme appartient à une catégorie.\\pEn utilisant souvent le même type,\\nvotre maîtrise augmente peu à peu.\\pPlus elle est élevée, plus vos dégâts\\net votre précision grimpent.\\pVous pouvez consulter ces types\\ndans le menu d’aide.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -43334,8 +43334,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0002:0",
@@ -43344,12 +43344,12 @@
       "pointer_address": "0x000010",
       "ja": "とくちょうについて教えて！",
       "en": "Learn about Esper traits",
-      "fr": "",
+      "fr": "Les traits des Éspers",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0002:1",
@@ -43358,7 +43358,7 @@
       "pointer_address": "0x000010",
       "ja": "エスパー？\\pエスパーは人間同様にバトルで使う\\nアイテム次第でステータスを\\p成長させることができる種族よ。\\pただ、人間に比べて、成長しにくいわ。\\pそのかわり、突然変異的に特殊能力を\\nおぼえることができるのよ。",
       "en": "Espers?\\pEspers are similar to humans in their ability to \\nuse weapons and items in battle.\\pOther than similar stat growths, \\nAn Espers' growth is much more complicated.\\pThey are able to learn special abilities \\nin exchange for this weakness.",
-      "fr": "",
+      "fr": "Les Éspers ?\\pComme les Humains, ils progressent\\nselon l’équipement utilisé,\\pmais un peu plus lentement.\\pEn échange, ils apprennent des\\ncapacités spéciales par mutation !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -43369,8 +43369,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0003:0",
@@ -43379,12 +43379,12 @@
       "pointer_address": "0x000014",
       "ja": "特殊能力について教えて！",
       "en": "Learn about Esper special abilities",
-      "fr": "",
+      "fr": "Les capacités spéciales",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0003:1",
@@ -43393,7 +43393,7 @@
       "pointer_address": "0x000014",
       "ja": "エスパーは４つまで「特殊能力」を\\n身につけることができるわ。\\pもし、能力に空きがなくなったら、\\n一番下にセットしている能力を忘れて、\\p新しい特殊能力をおぼえるわよ。\\pだから、忘れたくない特殊能力は\\n能力リストの上側に移動させることね。\\pちなみに、アイテムとちがって、\\n宿屋に泊まると特殊能力は回復するわ。\\pあと、エスパーには、攻撃系、防御系、\\n補助系と３種類のクラスが存在するの。\\pクラスはバトルの行動内容で変化して、\\n例えば、攻撃ばかりしていると攻撃系の\\pクラスになりやすかったりするわ。\\pクラスごとに、特殊能力を使った時の\\n効果がちがったり、\\pおぼえやすい特殊能力があるから、\\n自分のプレイスタイルに合った\\pクラスを目指すのがおすすめよ。",
       "en": "Espers can learn up to four \"special abilities.\" \\pThe bottom most ability is usually forgotten \\nin order to learn a new ability.\\pIt's advisable to move special abilities you \\nwould like to keep up in your list. \\pUnlike weapons and items, special abilities are \\nrestored when you stay at an inn.  \\pThere are Esper Classes corresponding to \\nattack, defense, and support abilities. \\pClass changes are based on actions in battle. \\pFor example, by only attacking... \\nit's easy to become an attack class. \\pFor each class, special ability effectiveness \\nand ease of learning differ. \\pIt is suggested to aim for a \\nclass suited to your playing style.",
-      "fr": "",
+      "fr": "Un Ésper peut mémoriser jusqu’à\\n4 capacités spéciales.\\pS’il n’a plus de place, la dernière\\nliste est oubliée pour la nouvelle.\\pPlacez celles à garder en haut !\\pUne nuit à l’auberge restaure\\ntoutes leurs utilisations.\\pTrois classes existent : Attaque,\\nDéfense et Soutien.\\pElles évoluent selon vos actions\\net influencent vos mutations.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -43416,8 +43416,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0004:0",
@@ -43426,12 +43426,12 @@
       "pointer_address": "0x000018",
       "ja": "とくちょうについて教えて！",
       "en": "Learn about Monster traits",
-      "fr": "",
+      "fr": "Les traits des Monstres",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0004:1",
@@ -43440,7 +43440,7 @@
       "pointer_address": "0x000018",
       "ja": "モンスター？\\pモンスターはバトルで倒した敵の\\n「肉」を食べることで、他のモンスターに\\p変身することができる種族よ。\\p戦って能力が成長することはないけれど、\\n変身するモンスター次第で、\\p強くなることも弱くなることもあるわ。",
       "en": "Monsters are a race that transform or evolve \\nby eating a defeated monsters' dropped \"meat\". \\pBe caseful, your monster can grow stronger, or even in some cases, weaker by doing so.",
-      "fr": "",
+      "fr": "Les Monstres ?\\pIls se transforment en mangeant la\\nviande des ennemis vaincus.\\pLeurs stats ne montent pas au combat :\\ntout dépend de la forme choisie !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -43451,8 +43451,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0005:0",
@@ -43461,12 +43461,12 @@
       "pointer_address": "0x00001C",
       "ja": "肉食いについて教えて！",
       "en": "Learn about \"meat eating\"",
-      "fr": "",
+      "fr": "Manger de la viande",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0005:1",
@@ -43475,7 +43475,7 @@
       "pointer_address": "0x00001C",
       "ja": "モンスターは、敵の肉を食べると\\n変身することは、もう説明したわね。\\pそれじゃ、次のステップね。\\p肉はただ食べればいい、\\nってものじゃないの。\\p実は、変身するにはルールがあって、\\n自分の今の種族と\\pこれから食べる「肉」の種類とで、\\n変身するモンスターの内容が決まるのよ。\\pメニューの「肉食い図鑑」をさんこうに、\\n肉の神秘にせまってみてね。\\pあ、そうそう、「肉食い図鑑」のデータは、\\n別のぼうけんを始めたとしても、\\p残っているから、\\nがんばって図鑑の完成をめざしてみてね。",
       "en": "Monsters eating the \"meat\" of their foes was \\nalready explained, so let's continue from there...\\pYou'd think it would be good to always eat the \\n\"meat\" dropped by an opponent, right? \\pWrong! \\pThe truth is... there are rules to transforming.\\pFactors such as the current race and the \\nvariety of the \"meat\" are taken into effect. \\pYou can use the Meat Dictionary to help make \\nyour transormation decisions. \\pThe Meat Dictionary carries its data over when starting a new adventure. \\pSo aim for completion of the dictionary!",
-      "fr": "",
+      "fr": "La transformation obéit à des règles\\nprécises selon votre race actuelle\\net le type de viande consommée.\\pConsultez le Guide Viande du menu\\npour prévoir vos évolutions.\\pBonne nouvelle : le Guide Viande\\nest conservé en nouvelle partie !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -43494,8 +43494,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0006:0",
@@ -43504,12 +43504,12 @@
       "pointer_address": "0x000020",
       "ja": "とくちょうについて教えて！",
       "en": "Learn about Mecha traits",
-      "fr": "",
+      "fr": "Les traits des Robots",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0006:1",
@@ -43518,7 +43518,7 @@
       "pointer_address": "0x000020",
       "ja": "メカ？\\pメカはちょっと特殊で、\\n「装備」したアイテムで能力が決まるの。\\p上げたい能力が高いものを\\n装備するのがコツね。",
       "en": "Mecha have abilities that are decided\\nby their \"equipped\" weapons and items. \\pThe trick is to equip them so that they are \\nhigh in the ability that you want to increase.",
-      "fr": "",
+      "fr": "Les Robots ?\\pLeurs capacités dépendent uniquement\\nde l’équipement installé.\\pÉquipez les objets aux bonus élevés\\npour renforcer la stat souhaitée !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -43527,8 +43527,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0007:0",
@@ -43537,12 +43537,12 @@
       "pointer_address": "0x000024",
       "ja": "装備について教えて！",
       "en": "Learn about Mecha equipment",
-      "fr": "",
+      "fr": "L’équipement des Robots",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0007:1",
@@ -43551,7 +43551,7 @@
       "pointer_address": "0x000024",
       "ja": "メカは、人間やエスパーとちがって、\\n同じ種類のアイテムを\\p装備することができるの。\\pそれに、アイテムの使用回数が\\n０回になっても、\\p宿屋に泊まることで\\n回復することができるわ。\\pただ、注意してほしいことがあるの。\\pメカが、アイテムを装備したり、\\n装備しているアイテムを外すと、\\pアイテムの使用回数が半分になるわ。\\pこれはとても大事なことだから、\\nよくおぼえておいてね。\\pちなみに、「技」は装備しても\\n使用回数が半分にならないわよ。\\p最後に１つ。\\nメカは銃のあつかいが得意みたい。",
       "en": "Mechas are different from Humans and Espers, but can still equip the same kinds of things. \\pWhen a Mecha's weapons' availability reaches \\nzero, staying at an inn will replenish it. \\pHowever, when a Mecha equips or removes a \\nweapon or item, the availability is cut in half. \\pThis does not affect \"techniques\". \\pOne final thing... \\pMechas have a very proficiency with guns.",
-      "fr": "",
+      "fr": "Contrairement aux Humains et Éspers,\\nles Robots peuvent équiper plusieurs\\nobjets identiques.\\pUne nuit à l’auberge recharge\\nleurs utilisations à bloc.\\pAttention : équiper ou retirer un\\nobjet divise ses charges par deux !\\pSeules les techniques échappent\\nà cette règle.\\pEnfin, les Robots excellent\\navec les armes à feu.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -43572,8 +43572,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0008:0",
@@ -43582,12 +43582,12 @@
       "pointer_address": "0x000028",
       "ja": "運命の女神ってどんな神様？",
       "en": "What are the Goddesses of Destiny?",
-      "fr": "",
+      "fr": "Qui sont les Déesses du Destin ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0008:1",
@@ -43596,7 +43596,7 @@
       "pointer_address": "0x000028",
       "ja": "運命の女神とは、\\n運命を司る三姉妹の神様のことよ。\\pモイライ三姉妹と呼ばれる彼女たちは、\\n糸をわり当てたり、強化したり、\\p関係をたち切ったりと、\\nそれぞれで役割がちがうみたい。",
       "en": "The Goddesses of Destiny are the\\nthree sister gods who rule Fate.\\pAlso known as the Moirae sisters, \\nthey differ in their respective duties.\\pThese include allocating string,\\nreinforcing it, or even cutting it apart.",
-      "fr": "",
+      "fr": "Ce sont les trois sœurs qui\\ngouvernent le destin : les Moires.\\pChacune a un rôle précis :\\nattribuer, renforcer ou couper\\nles Fils du Destin.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -43606,8 +43606,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0009:0",
@@ -43616,12 +43616,12 @@
       "pointer_address": "0x00002C",
       "ja": "どこに行けば会えるの？",
       "en": "Where can I meet them?",
-      "fr": "",
+      "fr": "Où les rencontrer ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0009:1",
@@ -43630,7 +43630,7 @@
       "pointer_address": "0x00002C",
       "ja": "「運命の城」に決まってるじゃない！\\pえ？\\nどうやったら行けるかですって？\\p私も行ったことがないんだけど、\\n「ミューズの園」に案内人がいるって\\p聞いたことがあるわ。\\pその子をさがして、お願いしてみたら？",
       "en": "They reside in the \"Castle of Fate\".\\pIt's said that there is a guide in the \\n\"Gardens of the Muses\". \\pWhy not try searching for that?",
-      "fr": "",
+      "fr": "Au Château du Destin, bien sûr !\\pOn raconte qu’un guide attend\\ndans les Jardins des Muses.\\pAllez lui parler !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -43641,8 +43641,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0010:0",
@@ -43651,12 +43651,12 @@
       "pointer_address": "0x000030",
       "ja": "ラケシスについて教えて！",
       "en": "Who is Lachesis?",
-      "fr": "",
+      "fr": "Qui est Lachésis ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0010:1",
@@ -43665,7 +43665,7 @@
       "pointer_address": "0x000030",
       "ja": "ラケシス様は、\\n「運命の糸」をわり当ててくれる女神様よ。\\pでも、そのためには、\\p何か特別なポイントが必要みたい…。",
       "en": "Lachesis is the goddess who grants \\nallocation of the \"Threads of Fate\".\\pThis in exchange for some \\nkind of special points...",
-      "fr": "",
+      "fr": "Lachésis est la déesse qui attribue\\nles Fils du Destin.\\pMais elle demande des points\\nspéciaux en échange…",
       "control_codes": [
         "\\n",
         "\\p",
@@ -43673,8 +43673,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0011:0",
@@ -43683,12 +43683,12 @@
       "pointer_address": "0x000034",
       "ja": "クロトについて教えて！",
       "en": "Who is Clotho?",
-      "fr": "",
+      "fr": "Qui est Clotho ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0011:1",
@@ -43697,7 +43697,7 @@
       "pointer_address": "0x000034",
       "ja": "クロト様は、\\n「運命の糸」を強化してくれる女神様よ。\\pでも、そのためには、\\p何か特別なアイテムが必要みたい…。",
       "en": "Clotho is the goddess who grants \\nreinforcement of the \"Threads of Fate\". \\pThis is in exchange for some \\nkind of special points...",
-      "fr": "",
+      "fr": "Clotho est la déesse qui renforce\\nles Fils du Destin.\\pElle réclame un objet spécial\\nen échange…",
       "control_codes": [
         "\\n",
         "\\p",
@@ -43705,8 +43705,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0012:0",
@@ -43715,12 +43715,12 @@
       "pointer_address": "0x000038",
       "ja": "アトロポスについて教えて！",
       "en": "Who is Atropos?",
-      "fr": "",
+      "fr": "Qui est Atropos ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0012:1",
@@ -43729,7 +43729,7 @@
       "pointer_address": "0x000038",
       "ja": "アトロポス様は、\\n関係をたち切ってくれる女神様よ。\\pあなたたちの関係をたち切って、\\nチーム称号をリセットしてくれるみたい。\\pでも、一度リセットした関係は\\nもとに戻らないから、\\pリセットする時は\\nちゃんと考えた方がいいわよ…\\pあと、ミューズの助けを\\nまとめて断ることもできるみたいね。",
       "en": "Atropos is the goddess who grants \\nthe cutting apart of connections.\\pWhen your connections are cut,\\nyour team name is reset. \\pOnce it has been cut, \\nthat connection has to be rebuilt. \\pSo be sure to think it through! \\pAfter the cut, you can decline \\nthe Muses' assistance.",
-      "fr": "",
+      "fr": "Atropos tranche les liens\\net réinitialise votre titre d’équipe.\\pRéfléchissez bien avant d’accepter :\\nc’est irréversible !\\pElle permet aussi de refuser\\nl’aide des Muses.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -43743,8 +43743,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0013:0",
@@ -43753,12 +43753,12 @@
       "pointer_address": "0x00003C",
       "ja": "運命の糸について教えて！",
       "en": "Learn about the Threads of Fate",
-      "fr": "",
+      "fr": "Les Fils du Destin",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0013:1",
@@ -43767,7 +43767,7 @@
       "pointer_address": "0x00003C",
       "ja": "運命の糸は大事よ、\\nよーく聞いてね。\\p運命の糸は全部で８種類あるの。\\pその中の１つでも、運命の糸を持っていると、\\nバトルで連携ができるようになるわ。\\pその連携で使われた糸の種類によって、\\nあなたたちの関係が、\\p仲よくなったり、仲が悪くなったりするのよ。\\p関係は使う糸の種類によって、\\n色々と変化するから、\\p自分好みの関係をめざしてね。\\pそうそう。\\pあなたたちの関係を一言でまとめたものが、\\nチーム称号になるのよ。",
       "en": "The Threads of Fate are very important, \\nso listen well. \\pThere are eight varities of Threads of Fates. \\pHaving one of those varieties allows you \\nto be able to link in battle. \\pYour connection to your allies become better \\nor worse, depending on what string is used.\\pAim for your own preferred connection. \\pYour team name will be based on what \\nconnection you have developed.",
-      "fr": "",
+      "fr": "Il existe 8 sortes de Fils du Destin.\\pEn posséder un seul débloque\\nles Chaînes en combat.\\pChaque fil modifie vos relations\\net détermine le titre d’équipe.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -43785,8 +43785,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0014:0",
@@ -43795,12 +43795,12 @@
       "pointer_address": "0x000040",
       "ja": "ミューズについて教えて！",
       "en": "Learn about the Muses",
-      "fr": "",
+      "fr": "Qui sont les Muses ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0014:1",
@@ -43809,7 +43809,7 @@
       "pointer_address": "0x000040",
       "ja": "ミューズとは、人に近い存在の\\n女神様のことで何人かいるみたい。\\pミューズはあなたたちの戦い方を見て\\n気に入ったら「ＭＰ」をくれることがあるわ。\\pえ、どこにいるかですって？\\pそれは自分で探してごらんなさい。\\nというよりも、私もくわしくは知らないの…。\\pあ、そうそう。\\nミューズとは仲よくして損はないはずよ。\\p仲がよいと、\\nバトル中に助けてくれることがあるって、\\p聞いたことがあるわ。",
       "en": "Muses seem to be more human than gods. \\pIf the Muses are pleased by your battle style, \\nthey'll shower you in \"MP\". \\pOh? \\pWhere are they? \\pI'm not sure... \\pBut if you find one... be sure to make friends. \\pI've heard they help you out in \\nbattle if they like you.",
-      "fr": "",
+      "fr": "Des déesses proches des humains.\\pSi votre style de combat leur plaît,\\nelles vous offrent des PM.\\pSi vous vous liez d’amitié,\\nelles peuvent même vous aider\\nen plein combat !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -43825,8 +43825,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0015:0",
@@ -43835,12 +43835,12 @@
       "pointer_address": "0x000044",
       "ja": "どこに行けば会えるの？",
       "en": "Where can I meet them?",
-      "fr": "",
+      "fr": "Où rencontrer les Muses ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0015:1",
@@ -43849,7 +43849,7 @@
       "pointer_address": "0x000044",
       "ja": "ミューズと知り合いになったのね。\\pミューズの世界に行くためには、\\n案内人につれていってもらうしかないの。\\p意外と近くにいるかもしれないから、\\n探してみてね。",
       "en": "I see you've made friends with the Muses. \\pThe only way to get to their world is with \\nthe guide, who may be nearer than you think.",
-      "fr": "",
+      "fr": "Seul le guide peut vous mener\\nau Monde des Muses.\\pIl est peut-être plus proche\\nque vous ne le pensez…",
       "control_codes": [
         "\\p",
         "\\n",
@@ -43858,8 +43858,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0016:0",
@@ -43868,12 +43868,12 @@
       "pointer_address": "0x000048",
       "ja": "カリオペからの評価について教えて！",
       "en": "Learn about Calliope's evaluation",
-      "fr": "",
+      "fr": "L’évaluation de Calliope",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0016:1",
@@ -43882,12 +43882,12 @@
       "pointer_address": "0x000048",
       "ja": "素早く敵を倒すことがポイントみたい。",
       "en": "Points are awarded for quickly\\ndefeating your enemies.",
-      "fr": "",
+      "fr": "Vaincre vos ennemis le plus vite possible.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0017:0",
@@ -43896,12 +43896,12 @@
       "pointer_address": "0x00004C",
       "ja": "ポリニアからの評価について教えて！",
       "en": "Learn about Polynia's evaluation",
-      "fr": "",
+      "fr": "L’évaluation de Polynia",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0017:1",
@@ -43910,12 +43910,12 @@
       "pointer_address": "0x00004C",
       "ja": "大きなダメージを出すことがポイントみたい。",
       "en": "Points are awarded for dealing big damage.",
-      "fr": "",
+      "fr": "Infliger des dégâts colossaux.",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0018:0",
@@ -43924,12 +43924,12 @@
       "pointer_address": "0x000050",
       "ja": "メルメネからの評価について教えて！",
       "en": "Learn about Melmene's evaluation",
-      "fr": "",
+      "fr": "L’évaluation de Melmène",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0018:1",
@@ -43938,14 +43938,14 @@
       "pointer_address": "0x000050",
       "ja": "盾や防御などで、ダメージを受けないように\\n戦うことがポイントみたい。",
       "en": "Points are awarded for taking minimal damage.",
-      "fr": "",
+      "fr": "Combattre en encaissant peu de dégâts.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0019:0",
@@ -43954,12 +43954,12 @@
       "pointer_address": "0x000054",
       "ja": "エウテルからの評価について教えて！",
       "en": "Learn about Eutere's evaluation",
-      "fr": "",
+      "fr": "L’évaluation d’Eutère",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0019:1",
@@ -43968,14 +43968,14 @@
       "pointer_address": "0x000054",
       "ja": "色々なことをバトルで行うのが\\nポイントみたい。",
       "en": "Points are awarded for varying \\nyour battle strategy.",
-      "fr": "",
+      "fr": "Varier vos actions en combat.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0020:0",
@@ -43984,12 +43984,12 @@
       "pointer_address": "0x000058",
       "ja": "タレイアからの評価について教えて！",
       "en": "Learn about Thalia's evaluation",
-      "fr": "",
+      "fr": "L’évaluation de Thalie",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0020:1",
@@ -43998,14 +43998,14 @@
       "pointer_address": "0x000058",
       "ja": "弱点をついたり、敵の動きを止めてみたりと、\\nかしこく戦うことがポイントみたい。",
       "en": "Points are awarded for hitting weak points \\nand hindering enemy movement.",
-      "fr": "",
+      "fr": "Exploiter les faiblesses et bloquer l’ennemi.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0021:0",
@@ -44014,12 +44014,12 @@
       "pointer_address": "0x00005C",
       "ja": "レプシラからの評価について教えて！",
       "en": "Learn about Repsira's evaluation",
-      "fr": "",
+      "fr": "L’évaluation de Repsira",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0021:1",
@@ -44028,15 +44028,15 @@
       "pointer_address": "0x00005C",
       "ja": "力や素早さが関係する武器を使ったり、\\n仲間が倒れても勝利したりすることが\\pポイントみたい。",
       "en": "Points are awarded for using strength or agility \\nbased weapons and by winning with a fallen ally.",
-      "fr": "",
+      "fr": "Utiliser Force/Agilité ou vaincre malgré un allié K.O.",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0022:0",
@@ -44045,12 +44045,12 @@
       "pointer_address": "0x000060",
       "ja": "レイオーからの評価について教えて！",
       "en": "Learn about Lio's evaluation",
-      "fr": "",
+      "fr": "L’évaluation de Lio",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0022:1",
@@ -44059,14 +44059,14 @@
       "pointer_address": "0x000060",
       "ja": "傷ついた仲間を回復しあって\\n戦うことがポイントみたい。",
       "en": "Points are awarded for healing your allies.",
-      "fr": "",
+      "fr": "Soigner vos compagnons blessés.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0023:0",
@@ -44075,12 +44075,12 @@
       "pointer_address": "0x000064",
       "ja": "アレイトからの評価について教えて！",
       "en": "Learn about Erato's evaluation",
-      "fr": "",
+      "fr": "L’évaluation d’Érato",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0023:1",
@@ -44089,14 +44089,14 @@
       "pointer_address": "0x000064",
       "ja": "魔力が関係する能力を使って\\n戦うことがポイントみたい。",
       "en": "Points are awarded for using magic abilities.",
-      "fr": "",
+      "fr": "Utiliser des capacités liées à la magie.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0024:0",
@@ -44105,12 +44105,12 @@
       "pointer_address": "0x000068",
       "ja": "ウラニアからの評価について教えて！",
       "en": "Learn about Urania's evaluation",
-      "fr": "",
+      "fr": "L’évaluation d’Urania",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0024:1",
@@ -44119,14 +44119,14 @@
       "pointer_address": "0x000068",
       "ja": "連携率の高い連携攻撃で\\n戦うことがポイントみたい。",
       "en": "Points are awarded for using link attacks.",
-      "fr": "",
+      "fr": "Réaliser des attaques en Chaîne efficaces.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0025:0",
@@ -44135,12 +44135,12 @@
       "pointer_address": "0x00006C",
       "ja": "連携って何？",
       "en": "Learn about links",
-      "fr": "",
+      "fr": "Que sont les Chaînes ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0025:1",
@@ -44149,7 +44149,7 @@
       "pointer_address": "0x00006C",
       "ja": "運命の糸を手に入れたようね。\\p糸を持っている時は、バトルの画面を\\n注意して見ていてごらんなさい。\\p「連携」ができるタイミングで\\nパネルやボタンが表示されるから、\\pその時に「連携ボタン」を押すと、\\n「連携」を行うことができるわ。\\p武器で攻撃するはんいが広がったり、\\nダメージが上がったりするのよ。\\pピンチの時に使わない手はないわね！",
       "en": "So, you've obtained the Threads of Fate. \\pWhen you have threads, \\npay close attention to the battle screen.\\pWhen a \"link\" can be done, \\na panel and a Button are displayed. \\pBy pressing the \"link Button\" at that time, \\nyou can perform a \"link\". \\pThis increases weapon attack \\nrange and damage. \\pWhat away to get out of a pinch!",
-      "fr": "",
+      "fr": "Lorsque vous possédez des Fils,\\nun bouton Chaîne apparaît en combat.\\pAppuyez dessus pour lancer une\\nattaque combinée surpuissante !\\pPortée et dégâts augmentent fortement.",
       "control_codes": [
         "\\p",
         "\\n",
@@ -44163,8 +44163,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0026:0",
@@ -44173,12 +44173,12 @@
       "pointer_address": "0x000070",
       "ja": "チェーンエンカウントって何？",
       "en": "Learn about chain encounters",
-      "fr": "",
+      "fr": "Les rencontres en chaîne",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0026:1",
@@ -44187,7 +44187,7 @@
       "pointer_address": "0x000070",
       "ja": "もう、外の世界を歩いてきたんだから\\nわかっているかもしれないけれど、\\p敵がたくさんいるところで、\\nバトルをする時は気をつけてね。\\p近くにいる敵もいっしょの\\nバトルに参加してくることがあるわ。",
       "en": "You may have already experienced \\nchain encounters out in the world.\\pBe careful when there are many enemies around, \\nthose nearby might join in the battle.",
-      "fr": "",
+      "fr": "Si plusieurs ennemis rôdent autour\\nde vous, ils peuvent rejoindre le\\nmême combat en chaîne !\\pSoyez prudents dans les zones denses.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -44197,8 +44197,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0027:0",
@@ -44207,12 +44207,12 @@
       "pointer_address": "0x000074",
       "ja": "バトル評価って何？",
       "en": "Learn about battle evaluations",
-      "fr": "",
+      "fr": "L’évaluation de combat",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0027:1",
@@ -44221,7 +44221,7 @@
       "pointer_address": "0x000074",
       "ja": "あなたたちの戦いっぷりを、\\nミューズたちはそっと見守っているのよ。\\pそれぞれのミューズの好みの戦い方をすると\\nバトルが終わった時に\\p「ＭＰ」をくれることがあるわ。",
       "en": "The Muses are secretly watching \\nover your battle style. \\p\"MP\" is awarded after battle when you perform \\na Muses' favored battle style correctly.",
-      "fr": "",
+      "fr": "Les Muses observent votre style\\nde combat en secret.\\pSi vous répondez à leurs critères,\\nelles offrent des PM en récompense.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -44230,8 +44230,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0028:0",
@@ -44240,12 +44240,12 @@
       "pointer_address": "0x000078",
       "ja": "秘宝について教えて！",
       "en": "Learn about Relics",
-      "fr": "",
+      "fr": "Que sont les Reliques ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0028:1",
@@ -44254,7 +44254,7 @@
       "pointer_address": "0x000078",
       "ja": "秘宝？\\p世界をつくった古き神々が\\n残した遺産よ。\\p手にするだけで「アビリティ」を\\n使えるようになったり\\p「ミニマップ拡張機能」が\\n追加されたりするわ。\\pそうそう、装備することでさまざまな力を\\n上げることもできるわよ。",
       "en": "Relics? \\pThey're gifts left behind by the old gods \\nwho created the world. \\pJust holding one instills you with \"Map Abilities\". \\pOh, and all sorts of increases in ability.",
-      "fr": "",
+      "fr": "Des trésors laissés par les\\nDieux anciens.\\pEn porter une octroie des aptitudes\\nde carte et améliore la mini-carte,\\net booste vos statistiques !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -44267,8 +44267,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0029:0",
@@ -44277,12 +44277,12 @@
       "pointer_address": "0x00007C",
       "ja": "マップアビリティについて教えて！",
       "en": "Learn about Map Abilities",
-      "fr": "",
+      "fr": "Les aptitudes de carte",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0029:1",
@@ -44291,7 +44291,7 @@
       "pointer_address": "0x00007C",
       "ja": "秘宝を手に入れると\\n使えるようになるふしぎなパワーよ。\\p秘宝を手に入れたらメニューの\\n「マップアビリティ」を確認して\\p何が使えるようになったか、\\n調べることをおすすめするわ。\\pちなみに「マップアビリティ」には、\\n自分で装備して移動中に使えるものと\\p持っているだけで自動的に効果が\\n発生するものの２種類があるの。\\pだから「アビリティ」はわすれずに\\nちゃんと装備しておくようにね。\\p移動中、上画面に「Ａｂｉｌｉｔｙ」って\\nパネルが表示されている時が、\\pアビリティを使えるタイミングよ。",
       "en": "Relics will grant you all sorts of \\nmysterious powers. \\pYou should check \"Map Ability\" in the menu \\nwhen you find a Relic.\\pThere are two kinds of map abilities that exist. \\pThere are those you have to equip \\nin order to activate its abilities. \\pThe others are passive effects \\nthat occur automatically. \\pYou can use a map ability when the \\n\"Ability\" panel is displayed in the top screen.",
-      "fr": "",
+      "fr": "Certaines aptitudes doivent être\\néquipées pour s’activer en exploration ;\\nd’autres sont purement passives.\\pQuand le panneau « Ability » s’affiche,\\nvous pouvez utiliser votre aptitude.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -44310,8 +44310,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0030:0",
@@ -44320,12 +44320,12 @@
       "pointer_address": "0x000080",
       "ja": "トレジャーについて教えて！",
       "en": "Learn about buried treasure",
-      "fr": "",
+      "fr": "Les trésors enfouis",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0030:1",
@@ -44334,7 +44334,7 @@
       "pointer_address": "0x000080",
       "ja": "トレジャーについてたずねてくるってことは\\n「発掘」できるようになったのね！\\p何かあやしいなって思った場所は、\\n「発掘」をセットして近くによって\\p調べることをおすすめするわ。\\p上画面の右上の方にパネルが表示されたら\\n近くに何かうまっているにちがいないから、\\p発掘してみてね。\\p中には、ミューズが大好きな物が\\n手に入ることもあるみたい。",
       "en": "When looking for treasure, \\nyou can use \"Excavate\"! \\pIf a panel is displayed on your  upper screen, \\ntry using the \"Excavate\" ability. \\pYou can obtain all sorts of wonderful items \\nsuch as beloved gifts for Muses.",
-      "fr": "",
+      "fr": "Équipez Excavation et approchez\\nd’un point suspect !\\pQuand le panneau s’affiche en haut,\\ncreusez pour découvrir des trésors\\nou des cadeaux pour les Muses.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -44348,8 +44348,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0031:0",
@@ -44358,12 +44358,12 @@
       "pointer_address": "0x000084",
       "ja": "どこにあるの？",
       "en": "Where to find buried treasure?",
-      "fr": "",
+      "fr": "Où les trouver ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0031:1",
@@ -44372,7 +44372,7 @@
       "pointer_address": "0x000084",
       "ja": "世界の各地にうまっているわ。\\p便利な「ミニマップ拡張機能」が\\n手に入ったら、気付かずに\\p通りすぎている場所がないか\\n前の世界ものぞいてみることを\\pおすすめするわ。",
       "en": "Treasure is buried all over. \\pYou can see treasure locations \\nif you find a certain useful \"Minimap Extension\".\\pI suggest you double-check all the \\nplaces you've already been to.",
-      "fr": "",
+      "fr": "Ils sont enfouis partout dans\\nles mondes.\\pAvec le bon radar sur la mini-carte,\\nrepassez explorer les anciens lieux !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -44382,8 +44382,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0032:0",
@@ -44392,12 +44392,12 @@
       "pointer_address": "0x000088",
       "ja": "倉庫について教えて！",
       "en": "Learn about warehouses",
-      "fr": "",
+      "fr": "L’entrepôt",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0032:1",
@@ -44406,7 +44406,7 @@
       "pointer_address": "0x000088",
       "ja": "とっても食いしんぼうで、\\nぽっちゃりした子を\\p宿屋で見かけない？\\p今は使わないけど、捨てたくない\\nってものを預かってくれるわ。",
       "en": "Did you notice a chubby slime child in the inn? \\pHe'll take care of what you can't use now, \\nand don't want to throw away.",
-      "fr": "",
+      "fr": "Un petit gluant gourmand dans\\nl’auberge garde gratuitement les\\nobjets que vous ne portez pas.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -44415,8 +44415,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0033:0",
@@ -44425,12 +44425,12 @@
       "pointer_address": "0x00008C",
       "ja": "亡者の闘技場について教えて！",
       "en": "Learn about the Arena of the Dead",
-      "fr": "",
+      "fr": "L’Arène des Morts",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0033:1",
@@ -44439,7 +44439,7 @@
       "pointer_address": "0x00008C",
       "ja": "亡者の闘技場のうわさを聞きつけてくる\\nってことは、大分強くなったようね。\\pあなたたちが、今までに倒した敵の魂と\\nお友達といっしょに\\p戦うことができるのよ！\\pただし、以前より強くなったやつら\\nばかりよ、気をつけて。",
       "en": "You must be very strong if you're asking \\nabout the Arena of the Dead. \\pYou can battle with friends against \\nthe spirits of the dead! \\pBe careful, they have become much more \\npowerful than when last you fought them.",
-      "fr": "",
+      "fr": "Vous pouvez y affronter les âmes\\ndes ennemis vaincus avec des amis.\\pAttention : ils sont bien plus forts\\nque la première fois !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -44450,8 +44450,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0034:0",
@@ -44460,12 +44460,12 @@
       "pointer_address": "0x000090",
       "ja": "魂の暗域について教えて！",
       "en": "Learn about the Area Opaca of Souls",
-      "fr": "",
+      "fr": "La Zone Obscure des Âmes",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0034:1",
@@ -44474,7 +44474,7 @@
       "pointer_address": "0x000090",
       "ja": "魂の暗域？\\pついに行く資格を手に入れたのね、\\nすごいわ。\\p私がアドバイスできることはないわ。\\pどんな敵が待ちかまえているのかは、\\nあなたたち自身でたしかめてきて。",
       "en": "The Area Opaca of Souls? \\pYou're finally ready! \\pI can't help you... go... \\nfind out on your own.",
-      "fr": "",
+      "fr": "Vous avez gagné le droit d’y entrer.\\pJe n’ai aucun conseil à donner :\\nallez découvrir par vous-même !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -44484,8 +44484,8 @@
       ],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0035:0",
@@ -44494,12 +44494,12 @@
       "pointer_address": "0x000094",
       "ja": "？？？？？？？？",
       "en": "？？？？？？？？",
-      "fr": "",
+      "fr": "????????",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/tutorial_sub_msg.bin:0035:1",
@@ -44508,12 +44508,12 @@
       "pointer_address": "0x000094",
       "ja": "？？？？？？？？",
       "en": "？？？？？？？？",
-      "fr": "",
+      "fr": "????????",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:description_or_alt",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/event/volunteer_top_help.bin:0000:0",
