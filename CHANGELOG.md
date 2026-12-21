@@ -1,5 +1,13 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 17 (MUESE3, SUBEVENT10) — 2026-12-21
+- Traduction complète de `data/msg/MUESE3.mst` (**341 / 341** — Leïo, Erato, Uranie & les trois Moires) et `data/msg/SUBEVENT10.mst` (**399 / 399** — quête de Rônin / `Fusatsu-no-Tenkûmaru`).
+- Total actif : **14 021 chaînes françaises** (**`13 969`** structurées = **`56,08 %`** + `46` ARM9 + `6` OV1) sur **461 fichiers** reconstruits.
+- Audit : **`460` fichiers complets**, **`11` fichiers optionnels restants**.
+- Tests : `10 / 10 OK` (`0,206s`).
+- ROM `work/build/saga2_fr_alpha17.nds` (`126 864 584` B, SHA-256 : `4A62D7BEE2CCBFD7CEADE6D35B30BA779A61B28A0DD7F501B9719D300A51F9C4`).
+- Patch `patches/saga2_fr_alpha17.xdelta` (`200 883` B, vérifié bit-à-bit).
+
 ## Alpha 16 (100 % du scénario principal !) — 2026-12-21
 - Traduction complète de `data/msg/world_009.mst` (**437 / 437** — Edo : Otama, Denpachi, Rônin, Echigoya, Shogun, Ôgosho, Tenchû-Gumi ; correction des glyphes cassés EN `Rンnin`, `Shンgun`, `Bugyン`, `Tenchヴ-Gumi`) et `data/msg/world_001.mst` (**585 / 585** — Monde 1 : Maître, Mère, Ville du Départ, Temple d’Isis, Kai, Base d’Ashura, Pilier céleste).
 - **100 % des 15 fichiers `world_000.mst` → `world_014.mst` du scénario principal sont désormais traduits en français !**
