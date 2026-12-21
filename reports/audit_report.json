@@ -1,8 +1,8 @@
 {
   "buckets": {
     "dmst": {
-      "translated": 3551,
-      "untranslated": 8810
+      "translated": 4573,
+      "untranslated": 7788
     },
     "msb": {
       "translated": 477
@@ -23,7 +23,20 @@
       "skipped": 30
     }
   },
-  "residual_jp_in_fr": [],
+  "residual_jp_in_fr": [
+    {
+      "id": "dmst:data/msg/world_001.mst:0028:00",
+      "fr": "Toi aussi tu pars, (仲間名１) ?\\nBon, vas-y…"
+    },
+    {
+      "id": "dmst:data/msg/world_001.mst:0030:00",
+      "fr": "(主人公名), prends soin\\nde (仲間名２) !"
+    },
+    {
+      "id": "dmst:data/msg/world_001.mst:0031:00",
+      "fr": "(仲間名３) ! Rentre avant le dîner !"
+    }
+  ],
   "untranslated_files": [
     {
       "bucket": "dmst",
@@ -102,18 +115,6 @@
       "file": "data/msg/SUBEVENT9.mst",
       "translated": 0,
       "remaining": 504
-    },
-    {
-      "bucket": "dmst",
-      "file": "data/msg/world_001.mst",
-      "translated": 0,
-      "remaining": 585
-    },
-    {
-      "bucket": "dmst",
-      "file": "data/msg/world_009.mst",
-      "translated": 0,
-      "remaining": 437
     }
   ],
   "completed_files": [
@@ -174,6 +175,11 @@
     },
     {
       "bucket": "dmst",
+      "file": "data/msg/world_001.mst",
+      "translated": 585
+    },
+    {
+      "bucket": "dmst",
       "file": "data/msg/world_002.mst",
       "translated": 164
     },
@@ -206,6 +212,11 @@
       "bucket": "dmst",
       "file": "data/msg/world_008.mst",
       "translated": 199
+    },
+    {
+      "bucket": "dmst",
+      "file": "data/msg/world_009.mst",
+      "translated": 437
     },
     {
       "bucket": "dmst",
@@ -2398,7 +2409,7 @@
       "translated": 6
     }
   ],
-  "completed_files_count": 456,
-  "untranslated_files_count": 15,
-  "residual_jp_in_fr_count": 0
+  "completed_files_count": 458,
+  "untranslated_files_count": 13,
+  "residual_jp_in_fr_count": 3
 }

@@ -1,5 +1,15 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 16 (100 % du scénario principal !) — 2026-12-21
+- Traduction complète de `data/msg/world_009.mst` (**437 / 437** — Edo : Otama, Denpachi, Rônin, Echigoya, Shogun, Ôgosho, Tenchû-Gumi ; correction des glyphes cassés EN `Rンnin`, `Shンgun`, `Bugyン`, `Tenchヴ-Gumi`) et `data/msg/world_001.mst` (**585 / 585** — Monde 1 : Maître, Mère, Ville du Départ, Temple d’Isis, Kai, Base d’Ashura, Pilier céleste).
+- **100 % des 15 fichiers `world_000.mst` → `world_014.mst` du scénario principal sont désormais traduits en français !**
+- **100 % `MSB`, `BIN`, `DCPB`, `exec_strings` et `DNGC` déjà terminés.**
+- Total actif : **13 281 chaînes françaises** (**`13 229`** structurées = **`53,11 %`** + `46` ARM9 + `6` OV1) sur **459 fichiers** reconstruits.
+- Audit : **`458` fichiers complets**, **`13` fichiers optionnels restants** (`MUESE1/3`, `SUBEVENT1..11`). Les 3 détections de `audit_texts.py` sont les balises variables valides `(仲間名１)`, `(仲間名２)`, `(仲間名３)` dans `world_001.mst`.
+- Tests : `10 / 10 OK` (`0,214s`).
+- ROM `work/build/saga2_fr_alpha16.nds` (`126 872 264` B, SHA-256 : `34AFDC50B070E5A7475C6E80648B43ADB7AAEB5F972AB1980749F21B8269404B`).
+- Patch `patches/saga2_fr_alpha16.xdelta` (`191 092` B, vérifié bit-à-bit).
+
 ## Alpha 15 (world_007, world_013 — Vénus & fin du jeu) — 2026-12-21
 - Traduction complète de 2 fichiers `DMST` majeurs (**+824 entrées**) :
   - `data/msg/world_007.mst` (**411 / 411** — Monde de Vénus, Olivia, Anthony & Julius),
