@@ -180,7 +180,7 @@ def build_op_logo() -> None:
     # Render crisp RGBA logo matching original metallic red-orange/white/black aesthetic
     canvas = Image.new("RGBA", (sw, sh), (0, 0, 0, 0))
     f_big = ImageFont.truetype(r"C:\Windows\Fonts\impact.ttf", 22)
-    f_mid = ImageFont.truetype(r"C:\Windows\Fonts\trebucbd.ttf", 15)
+    f_mid = ImageFont.truetype(r"C:\Windows\Fonts\trebucbd.ttf", 14)
     f_sub = ImageFont.truetype(r"C:\Windows\Fonts\segoeuib.ttf", 9)
 
     def draw_gradient_text(y: int, text: str, font: ImageFont.FreeTypeFont, top_rgb, bot_rgb, stroke_w: int = 2):
@@ -219,7 +219,7 @@ def build_op_logo() -> None:
                     cpx[px, py] = (r, g, b, 255)
 
     draw_gradient_text(1, "SaGa 2", f_big, (255, 110, 40), (110, 8, 8), stroke_w=2)
-    draw_gradient_text(21, "Légende des Reliques", f_mid, (255, 115, 50), (125, 10, 10), stroke_w=2)
+    draw_gradient_text(21, "La légende des reliques", f_mid, (255, 115, 50), (125, 10, 10), stroke_w=2)
     dc = ImageDraw.Draw(canvas)
     sub = "GODDESS OF DESTINY"
     bb = dc.textbbox((0, 0), sub, font=f_sub)

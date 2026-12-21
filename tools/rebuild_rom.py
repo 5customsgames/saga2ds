@@ -105,7 +105,7 @@ def load_overrides(tr_dir: Path, glyph_sets: dict[str, set[int]]) -> tuple[dict[
 def update_banner_french(rom: ndspy.rom.NintendoDSRom):
     banner = bytearray(rom.iconBanner)
     if len(banner) >= 0x840:
-        fr_title = "SaGa 2 : Légende des Reliques\nGODDESS OF DESTINY\nSQUARE ENIX — Patch FR"
+        fr_title = "SaGa 2 : La légende des reliques\nGODDESS OF DESTINY\nSQUARE ENIX — Patch FR"
         raw = fr_title.encode("utf-16le")
         assert len(raw) <= 0x100
         padded = raw + b"\x00" * (0x100 - len(raw))

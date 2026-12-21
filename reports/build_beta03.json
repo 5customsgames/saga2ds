@@ -3,7 +3,7 @@
   "base_sha256": "A896E7596B0B5CC4EB3740DD566D32B75C0FF943129F55B67885DD95B9F703C3",
   "output_rom": "C:\\Users\\UniKennY\\.gemini\\antigravity\\scratch\\saga2-fr\\work\\build\\saga2_fr_beta03.nds",
   "output_size": 126778056,
-  "output_sha256": "08F42EDD4AA56AF061E8729EFC17A5451F6BD84E926F3945DCD6FB7936353857",
+  "output_sha256": "8323C132EAF340C2ECA1DD250AF0350CB308F79D7E8004EC2E9B53069136E492",
   "replaced_files_count": 472,
   "replaced_files": [
     "data/chara/chara_help.bin",
