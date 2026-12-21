@@ -32,42 +32,78 @@ def read_nclr(path: Path) -> list[tuple[int, int, int]]:
     return colors
 
 
-def build_ncgr(tile_bytes: bytes, bpp: int, tile_w: int = 32) -> bytes:
-    """Build a valid Nitro DS RGCN (NCGR) 4bpp or 8bpp file with RAHC + SOPC chunks."""
-    tsize = 64 if bpp == 8 else 32
-    ntiles = len(tile_bytes) // tsize
-    assert len(tile_bytes) % tsize == 0
-    tile_h = (ntiles + tile_w - 1) // tile_w
-    padded_tiles = ntiles
-    target_ntiles = tile_w * tile_h
-    if target_ntiles > padded_tiles:
-        tile_bytes = tile_bytes + b"\x00" * ((target_ntiles - padded_tiles) * tsize)
-    fmt = 4 if bpp == 8 else 3
-    rahc_body = struct.pack(
-        "<HHIIIII",
-        tile_h,
-        tile_w,
-        fmt,
-        0,  # mapping mode
-        0,  # tile flag
-        len(tile_bytes),
-        0x18,  # data offset relative to RAHC+8
-    ) + tile_bytes
-    rahc = b"RAHC" + struct.pack("<I", 8 + len(rahc_body)) + rahc_body
-    sopc = b"SOPC" + struct.pack("<IIHH", 0x10, 0, tile_w, tile_h)
-    total_size = 16 + len(rahc) + len(sopc)
-    hdr = b"RGCN" + struct.pack("<HHIHH", 0xFEFF, 0x0101, total_size, 0x10, 2)
-    return hdr + rahc + sopc
+def build_ncgr(
+    tile_bytes: bytes, bpp: int, tile_w: int = 32, min_tile_h: int = 0
+) -> bytes:
+  """Build a valid Nitro DS RGCN (NCGR) 4bpp or 8bpp file with RAHC + SOPC chunks."""
+  tsize = 64 if bpp == 8 else 32
+  ntiles = len(tile_bytes) // tsize
+  assert len(tile_bytes) % tsize == 0
+  tile_h = max(min_tile_h, (ntiles + tile_w - 1) // tile_w)
+  target_ntiles = tile_w * tile_h
+  if target_ntiles > ntiles:
+    tile_bytes = tile_bytes + b"\x00" * ((target_ntiles - ntiles) * tsize)
+  fmt = 4 if bpp == 8 else 3
+  rahc_body = (
+      struct.pack(
+          "<HHIIIII",
+          tile_h,
+          tile_w,
+          fmt,
+          0,  # mapping mode
+          0,  # tile flag
+          len(tile_bytes),
+          0x18,  # data offset relative to RAHC+8
+      )
+      + tile_bytes
+  )
+  rahc = b"RAHC" + struct.pack("<I", 8 + len(rahc_body)) + rahc_body
+  sopc = b"SOPC" + struct.pack("<IIHH", 0x10, 0, tile_w, tile_h)
+  total_size = 16 + len(rahc) + len(sopc)
+  hdr = b"RGCN" + struct.pack("<HHIHH", 0xFEFF, 0x0101, total_size, 0x10, 2)
+  return hdr + rahc + sopc
 
 
-def build_nscr(entries: list[int], screen_w: int, screen_h: int, mode: int = 0) -> bytes:
-    """Build a valid Nitro DS RCSN (NSCR) file with NRCS chunk."""
-    raw = struct.pack(f"<{len(entries)}H", *entries)
-    nrcs_body = struct.pack("<HHII", screen_w, screen_h, mode, len(raw)) + raw
-    nrcs = b"NRCS" + struct.pack("<I", 8 + len(nrcs_body)) + nrcs_body
-    total_size = 16 + len(nrcs)
-    hdr = b"RCSN" + struct.pack("<HHIHH", 0xFEFF, 0x0101, total_size, 0x10, 1)
-    return hdr + nrcs
+def build_nscr(
+    entries: list[int],
+    screen_w: int,
+    screen_h: int,
+    mode: int = 0,
+    version: int = 0x0100,
+) -> bytes:
+  """Build a valid Nitro DS RCSN (NSCR) file with NRCS chunk (version 0x0100 matches JP/EN)."""
+  raw = struct.pack(f"<{len(entries)}H", *entries)
+  nrcs_body = struct.pack("<HHII", screen_w, screen_h, mode, len(raw)) + raw
+  nrcs = b"NRCS" + struct.pack("<I", 8 + len(nrcs_body)) + nrcs_body
+  total_size = 16 + len(nrcs)
+  hdr = b"RCSN" + struct.pack("<HHIHH", 0xFEFF, version, total_size, 0x10, 1)
+  return hdr + nrcs
+
+
+def pack_tiles_linear(
+    idx_img: list[list[int]], bpp: int, sw: int, sh: int
+) -> tuple[bytes, list[int]]:
+  """Pack tiles linearly in row-major order (exact match to JP button NCGR/NSCR layout)."""
+  tw, th = sw // 8, sh // 8
+  tiles: list[bytes] = []
+  entries: list[int] = []
+  for ty in range(th):
+    for tx in range(tw):
+      if bpp == 8:
+        tb = bytearray(64)
+        for y in range(8):
+          for x in range(8):
+            tb[y * 8 + x] = idx_img[ty * 8 + y][tx * 8 + x]
+      else:
+        tb = bytearray(32)
+        for y in range(8):
+          for x in range(0, 8, 2):
+            c0 = idx_img[ty * 8 + y][tx * 8 + x] & 0xF
+            c1 = idx_img[ty * 8 + y][tx * 8 + x + 1] & 0xF
+            tb[y * 4 + x // 2] = c0 | (c1 << 4)
+      entries.append(len(tiles))
+      tiles.append(bytes(tb))
+  return b"".join(tiles), entries
 
 
 def pack_tiles_dedup(idx_img: list[list[int]], bpp: int, sw: int, sh: int) -> tuple[bytes, list[int]]:
@@ -252,12 +288,79 @@ def build_op_logo() -> None:
 
     tile_bytes, entries = pack_tiles_dedup(idx_img, 8, sw, sh)
     ntiles = len(tile_bytes) // 64
-    ncgr = build_ncgr(tile_bytes, 8, tile_w=32)
-    nscr = build_nscr(entries, sw, sh, mode=1)
+    ncgr = build_ncgr(tile_bytes, 8, tile_w=32, min_tile_h=5)
+    nscr = build_nscr(entries, sw, sh, mode=1, version=0x0100)
     (OUT_DIR / "op_logo.NCGR").write_bytes(ncgr)
     (OUT_DIR / "op_logo.NSCR").write_bytes(nscr)
     render_preview(idx_img, pal, PREVIEW_DIR / "op_logo_fr.png")
     print(f"op_logo FR built: {ntiles} unique tiles (NCGR={len(ncgr)}B, NSCR={len(nscr)}B)")
+
+
+def _render_button_row(
+    idx_img: list[list[int]],
+    sw: int,
+    y_offset: int,
+    text: str,
+    font: ImageFont.FreeTypeFont,
+    idx_outline: int,
+    idx_aa_dark: int,
+    idx_aa_light: int,
+    idx_fill: int,
+) -> None:
+    """Render one 16px-tall title menu button label using the exact op_newgame.NCLR indices."""
+    fill_img = Image.new("L", (sw, 16), 0)
+    out_img = Image.new("L", (sw, 16), 0)
+    df = ImageDraw.Draw(fill_img)
+    do = ImageDraw.Draw(out_img)
+    bb = df.textbbox((0, 0), text, font=font)
+    tw = bb[2] - bb[0]
+    th = bb[3] - bb[1]
+    x = max(1, (sw - tw) // 2 - bb[0])
+    y = max(1, (16 - th) // 2 - bb[1])
+    do.text((x, y), text, font=font, fill=255, stroke_width=1, stroke_fill=255)
+    df.text((x, y), text, font=font, fill=255)
+    fpx = fill_img.load()
+    opx = out_img.load()
+    for py in range(16):
+        for px in range(sw):
+            fv = fpx[px, py]
+            ov = opx[px, py]
+            if fv >= 190:
+                idx_img[y_offset + py][px] = idx_fill
+            elif fv >= 115:
+                idx_img[y_offset + py][px] = idx_aa_light
+            elif fv >= 50:
+                idx_img[y_offset + py][px] = idx_aa_dark
+            elif ov >= 40:
+                idx_img[y_offset + py][px] = idx_outline
+
+
+def build_title_buttons() -> None:
+    """Build French title menu buttons matching exact JP NCGR/NSCR sizes and op_newgame.NCLR."""
+    pal = read_nclr(JP_TITLE / "op_newgame.NCLR")
+    font = ImageFont.truetype(r"C:\Windows\Fonts\trebucbd.ttf", 12)
+    font_plus = ImageFont.truetype(r"C:\Windows\Fonts\trebucbd.ttf", 12)
+
+    specs = [
+        ("op_newgame", 72, 16, "Nouveau", False, font),
+        ("op_newgame2", 80, 32, "Nouveau+", True, font_plus),
+        ("op_loadgame", 72, 16, "Charger", False, font),
+        ("op_dictionary", 72, 16, "Lexique", False, font),
+    ]
+    for base, sw, sh, label, two_state, f in specs:
+        idx_img = [[0] * sw for _ in range(sh)]
+        # Top row: white selected state (indices 1, 2, 3, 4)
+        _render_button_row(idx_img, sw, 0, label, f, 1, 2, 3, 4)
+        if two_state:
+            # Bottom row: gray unselected state (indices 5, 6, 6, 7)
+            _render_button_row(idx_img, sw, 16, label, f, 5, 6, 6, 7)
+        tile_bytes, entries = pack_tiles_linear(idx_img, 4, sw, sh)
+        ncgr = build_ncgr(tile_bytes, 4, tile_w=sw // 8, min_tile_h=sh // 8)
+        nscr = build_nscr(entries, sw, sh, mode=0, version=0x0100)
+        (OUT_DIR / f"{base}.NCGR").write_bytes(ncgr)
+        (OUT_DIR / f"{base}.NSCR").write_bytes(nscr)
+        render_preview(idx_img, pal, PREVIEW_DIR / f"{base}_fr.png")
+        print(f"{base} FR built: {sw}x{sh} (NCGR={len(ncgr)}B, NSCR={len(nscr)}B)")
 
 
 def main() -> None:
@@ -265,6 +368,7 @@ def main() -> None:
     PREVIEW_DIR.mkdir(parents=True, exist_ok=True)
     build_op_txt()
     build_op_logo()
+    build_title_buttons()
 
 
 if __name__ == "__main__":
