@@ -22206,14 +22206,14 @@
       "pointer_address": "0x0000B0",
       "ja": "まず、北の洞窟を抜けて\\n町まで行くとよいだろう。",
       "en": "You should navigate your way through the \\nNorth Cave until you reach a town.",
-      "fr": "",
+      "fr": "Commence par traverser la Grotte du Nord\\npour atteindre la ville.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0000:01",
@@ -22222,12 +22222,12 @@
       "pointer_address": "0x0000B8",
       "ja": "先生",
       "en": "Teacher",
-      "fr": "",
+      "fr": "Maître",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0001:00",
@@ -22236,15 +22236,15 @@
       "pointer_address": "0x0000F8",
       "ja": "ほほう、さっそくお宝を見つけたな！\\p手に入れたアイテムは\\n装備して使うんだぞ。",
       "en": "Wow!\\pYou found treasure so soon!\\pYou can use it by equipping it.",
-      "fr": "",
+      "fr": "Ho ho, déjà un trésor !\\pÉquipe cet objet pour\\npouvoir l’utiliser.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0001:01",
@@ -22253,12 +22253,12 @@
       "pointer_address": "0x000100",
       "ja": "先生",
       "en": "Teacher",
-      "fr": "",
+      "fr": "Maître",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0002:00",
@@ -22267,14 +22267,14 @@
       "pointer_address": "0x00015E",
       "ja": "だいぶせんとうにもなれてきたようだな。\\nだが、油断はするなよ！",
       "en": "Even though you've been in a lot of battles.. \\nyou should always be prepared for anything!",
-      "fr": "",
+      "fr": "Tu t’habitues bien aux combats,\\nmais reste toujours sur tes gardes !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0002:01",
@@ -22283,12 +22283,12 @@
       "pointer_address": "0x000166",
       "ja": "先生",
       "en": "Teacher",
-      "fr": "",
+      "fr": "Maître",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0003:00",
@@ -22297,12 +22297,12 @@
       "pointer_address": "0x0001B4",
       "ja": "今のこきゅうをわすれるな！",
       "en": "Don't forget this trick!",
-      "fr": "",
+      "fr": "N’oublie jamais ce rythme !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0003:01",
@@ -22311,12 +22311,12 @@
       "pointer_address": "0x0001BC",
       "ja": "先生",
       "en": "Teacher",
-      "fr": "",
+      "fr": "Maître",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0004:00",
@@ -22325,12 +22325,12 @@
       "pointer_address": "0x0001E6",
       "ja": "アシュラの基地は、北の谷にあります。",
       "en": "Ashura's Base is in the northern valley.",
-      "fr": "",
+      "fr": "La base d’Ashura se trouve dans la vallée du nord.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0004:01",
@@ -22339,12 +22339,12 @@
       "pointer_address": "0x0001EE",
       "ja": "先生",
       "en": "Teacher",
-      "fr": "",
+      "fr": "Maître",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0005:00",
@@ -22353,14 +22353,14 @@
       "pointer_address": "0x000222",
       "ja": "敵が物かげにひそんでいるかも\\nしれないから、気をつけてね。",
       "en": "Be careful, enemies might be lurking in disguise.",
-      "fr": "",
+      "fr": "Des ennemis se cachent peut-être\\ndans l’ombre. Sois prudent.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0006:00",
@@ -22369,12 +22369,12 @@
       "pointer_address": "0x000268",
       "ja": "アシュラの基地へ急ぎましょう。",
       "en": "Let's hurry to Ashura's base.",
-      "fr": "",
+      "fr": "Dépêchons-nous vers la base d’Ashura.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0007:00",
@@ -22383,14 +22383,14 @@
       "pointer_address": "0x000292",
       "ja": "ここは爆発するわ！\\n早くその出口から逃げましょう。",
       "en": "This place is going to explode!\\pQuick, let's escape through that exit.",
-      "fr": "",
+      "fr": "Cet endroit va exploser !\\nFuyons vite par cette sortie.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0008:00",
@@ -22399,7 +22399,7 @@
       "pointer_address": "0x0002D0",
       "ja": "これで一安心！\\pでもアシュラは手に入れた秘宝で\\nさらに強力になって、\\pまたおそってくるでしょう。",
       "en": "That's a relief! \\p...but Ashura will become more powerful with \\nthose Relics, and he will surely be back.",
-      "fr": "",
+      "fr": "Ouf, quel soulagement !\\pMais Ashura est devenu plus fort\\navec ces Reliques et reviendra.",
       "control_codes": [
         "\\p",
         "\\n",
@@ -22407,8 +22407,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0009:00",
@@ -22417,14 +22417,14 @@
       "pointer_address": "0x00033C",
       "ja": "その前にオレたちが\\nアシュラをやっつけに行くよ！",
       "en": "We'll just have to take him down before that!",
-      "fr": "",
+      "fr": "Alors on va s’occuper de lui\\navant qu’il ne frappe !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0009:01",
@@ -22433,14 +22433,14 @@
       "pointer_address": "0x000344",
       "ja": "その前にわたしたちが\\nアシュラをやっつけに行くわ！",
       "en": "We'll just have to take him down before that!",
-      "fr": "",
+      "fr": "Alors on va l’arrêter\\navant qu’il ne frappe !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0009:02",
@@ -22449,14 +22449,14 @@
       "pointer_address": "0x00034C",
       "ja": "その前にワタクシたちが\\nアシュラをやっつけに行きマス！",
       "en": "We shall have to beat him before that!",
-      "fr": "",
+      "fr": "NOUS DEVONS LE VAINCRE\\nAVANT SON RETOUR !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0009:03",
@@ -22465,14 +22465,14 @@
       "pointer_address": "0x000354",
       "ja": "その前にボクたちが\\nアシュラをやっつけに行くよ！",
       "en": "We'll just have to take him down before that!",
-      "fr": "",
+      "fr": "Alors on va s’occuper de lui\\navant qu’il ne frappe !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0009:04",
@@ -22481,14 +22481,14 @@
       "pointer_address": "0x00035C",
       "ja": "その前におれたちが\\nアシュラをやっつけに行くよ！",
       "en": "Then we beat Ashura first!",
-      "fr": "",
+      "fr": "Alors nous battre Ashura d’abord !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0009:05",
@@ -22497,14 +22497,14 @@
       "pointer_address": "0x000364",
       "ja": "その前にワタシたちが\\nアシュラをやっつけに行くわ！",
       "en": "We'll just have to take him down before that!",
-      "fr": "",
+      "fr": "Alors on va l’arrêter\\navant qu’il ne frappe !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0010:00",
@@ -22513,7 +22513,7 @@
       "pointer_address": "0x00049A",
       "ja": "わたしとしたことが……\\pやつらにみぐるみはがされて\\n手も足もでない。\\pすまん……",
       "en": "It's embarrassing...\\pThey stripped me of all my possessions,\\nand I can't do a thing.\\pMy apologies...",
-      "fr": "",
+      "fr": "Quelle honte…\\pIls m’ont dépouillé de tout\\net je ne peux rien faire.\\pPardon…",
       "control_codes": [
         "\\p",
         "\\n",
@@ -22521,8 +22521,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0011:00",
@@ -22531,14 +22531,14 @@
       "pointer_address": "0x0004F6",
       "ja": "アシュラに魔法は通用しないぞ！\\n気をつけろ。",
       "en": "Magic is useless against Ashura.\\pBe careful!",
-      "fr": "",
+      "fr": "La magie est inutile contre Ashura !\\nFais attention.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0012:00",
@@ -22547,7 +22547,7 @@
       "pointer_address": "0x00052E",
       "ja": "今日は大切な人が来る大事な日だから、\\nどうしてもお薬が欲しかったの。\\pそれなのに、もうだめかと思っちゃったわ。\\nほんとにありがとう！",
       "en": "Today's a special day because an important\\nperson is coming to see my mother and I. \\pI wanted to get the medicine no matter what, \\nbut I'd lost all hope till you showed up.\\pThank you so much, I truly apperciate it!",
-      "fr": "",
+      "fr": "C’est un jour très important :\\nj’avais absolument besoin de ce remède.\\pJe croyais tout perdu.\\nMerci infiniment !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -22555,8 +22555,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0013:00",
@@ -22565,14 +22565,14 @@
       "pointer_address": "0x0005BE",
       "ja": "……話はあとだ。\\nとにかく先を急ごう！",
       "en": "...Lets talk later.\\pWe've got to hurry!",
-      "fr": "",
+      "fr": "…On parlera plus tard.\\nDépêchons-nous !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0014:00",
@@ -22581,15 +22581,15 @@
       "pointer_address": "0x0005F0",
       "ja": "なんとかアポロンが秘宝を\\n使うのをくい止めなければならん。\\p急ぐんだ！",
       "en": "We've got to somehow keep \\nApollo from using the Relics!\\pHurry!",
-      "fr": "",
+      "fr": "Il faut empêcher Apollon\\nd’utiliser les Reliques !\\pVite !",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0015:00",
@@ -22598,15 +22598,15 @@
       "pointer_address": "0x000642",
       "ja": "最後の秘宝は、\\nおそろしく強いやつに守られているぞ！\\p気をつけるんだ！！",
       "en": "The final Relic is guarded by \\nsomething terribly dangerous!\\pBe careful!!",
-      "fr": "",
+      "fr": "La dernière Relique est gardée\\npar un ennemi terrifiant !\\pSois prudent !!",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0016:00",
@@ -22615,15 +22615,15 @@
       "pointer_address": "0x000696",
       "ja": "なんとかアポロンが秘宝を\\n使うのをくい止めなければならん。\\p急ぐんだ！",
       "en": "We've got to somehow keep \\nApollo from using the Relics!\\pHurry!",
-      "fr": "",
+      "fr": "Il faut empêcher Apollon\\nd’utiliser les Reliques !\\pVite !",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0017:00",
@@ -22632,14 +22632,14 @@
       "pointer_address": "0x0006E8",
       "ja": "これで越後屋をあげられる！\\nすぐ奉行所へ行こう！",
       "en": "With this, Echigoya will be arrested!\\pLet's go to Bugyo's court at once!",
-      "fr": "",
+      "fr": "Nous pouvons arrêter Echigoya !\\nAllons vite au tribunal du magistrat !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0018:00",
@@ -22648,14 +22648,14 @@
       "pointer_address": "0x000724",
       "ja": "越後屋の地下室が怪しいと\\n死んだおとっつあんが言ってたんだ……",
       "en": "My departed father always said \\nEchigoya's basement was suspicious...",
-      "fr": "",
+      "fr": "Mon défunt père disait toujours que\\nle sous-sol d’Echigoya était suspect…",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0019:00",
@@ -22664,14 +22664,14 @@
       "pointer_address": "0x00076E",
       "ja": "……将軍は、江戸城の\\nてんしゅかくにいるはずだ……",
       "en": "...Shogun... he should be in Edo Castle's tower...",
-      "fr": "",
+      "fr": "…Le Shogun devrait être\\nau donjon du château d’Edo…",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0020:00",
@@ -22680,15 +22680,15 @@
       "pointer_address": "0x0007AC",
       "ja": "……あの頭の悪い将軍が、\\nこれほどのことをできるとは\\p思えんのだが……",
       "en": "...that dimwit Shogun... he seems incapable of this.",
-      "fr": "",
+      "fr": "…Ce Shogun imbécile…\\nil n’a pas pu organiser tout ça seul…",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0021:00",
@@ -22697,15 +22697,15 @@
       "pointer_address": "0x0007FE",
       "ja": "……江戸城は広い。\\p……おのおの方……\\nご油断めされるな……",
       "en": "...Edo Castle is vast... do not go unprepared...",
-      "fr": "",
+      "fr": "…Le château d’Edo est vaste.\\p…Restez tous sur vos gardes…",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0022:00",
@@ -22714,15 +22714,15 @@
       "pointer_address": "0x000846",
       "ja": "ずいぶん揺れるわね。\\n最終防衛システムが作動したようだわ！\\p急ぎましょう。",
       "en": "Such extreme shaking! \\pThe Last Defense System must be\\nmalfunctioning.\\pWe must hurry!",
-      "fr": "",
+      "fr": "Quelles secousses !\\nLe Système de défense final s’est activé !\\pFaisons vite.",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0023:00",
@@ -22731,14 +22731,14 @@
       "pointer_address": "0x00089C",
       "ja": "最後にはあなた達の力が\\n必要になるから、力を温存して。",
       "en": "You'll need your strength at the end, \\nso preserve your power.",
-      "fr": "",
+      "fr": "Gardez vos forces pour la fin :\\nnous en aurons besoin.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0024:00",
@@ -22747,15 +22747,15 @@
       "pointer_address": "0x0008DE",
       "ja": "こんなに揺れがはげしいのは、\\nわたしもはじめてよ。\\pちょっとヤバいわね……",
       "en": "Violent shaking like this \\nis a first for me too!\\pIt's all a bit strange...",
-      "fr": "",
+      "fr": "Des secousses pareilles…\\nc’est une première pour moi aussi.\\pÇa sent mauvais…",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0025:00",
@@ -22764,14 +22764,14 @@
       "pointer_address": "0x000934",
       "ja": "いちばん左の通路を上に\\n向かって進みなさい！",
       "en": "First, head towards the top of \\nthe path to the left!",
-      "fr": "",
+      "fr": "Prenez d’abord le couloir\\ntout à gauche vers le haut !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0026:00",
@@ -22780,14 +22780,14 @@
       "pointer_address": "0x00096C",
       "ja": "早く最終防衛システムを止めないと。\\p急ぎましょう。",
       "en": "The Last Defense System will \\nsoon be unstoppable.\\pWe must hurry!",
-      "fr": "",
+      "fr": "Il faut arrêter le Système de défense\\nfinal au plus vite !\\pDépêchons-nous.",
       "control_codes": [
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0027:00",
@@ -22796,14 +22796,14 @@
       "pointer_address": "0x0009AA",
       "ja": "なんとしても最終防衛システムを\\n止めるのよ！",
       "en": "We have to stop the Final Defense System,\\nno matter the cost!",
-      "fr": "",
+      "fr": "Nous devons stopper le Système\\nde défense final à tout prix !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0028:00",
@@ -22812,7 +22812,7 @@
       "pointer_address": "0x0009E2",
       "ja": "まず、\\nメニューボタンでメニューに入りなさい。\\p次に、マップアビリティの項目を選び、\\n使いたいアビリティをセットするのだ。\\pセットした後、フィールド上で\\n上画面上部にマップアビリティ情報が\\p表示されている時に\\nアビリティボタンを押すと\\pマップアビリティを使うことができる。\\p使える場所が限られているものも\\nあるので注意しなさい。",
       "en": "Select Map Ability from the menu and \\nthen ability you want to use.\\pWhen the ability info is displayed in the top of \\nthe screen press the Ability Button to use it.\\pBe careful since you can't use \\nevery ability everywhere.",
-      "fr": "",
+      "fr": "Ouvre le menu, choisis Aptitudes\\net équipe celle que tu veux.\\pQuand son panneau s’affiche en haut,\\nappuie sur le bouton Aptitude.\\pAttention : toutes ne fonctionnent pas\\npartout.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -22827,8 +22827,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0029:00",
@@ -22837,7 +22837,7 @@
       "pointer_address": "0x000B36",
       "ja": "マップアビリティは使える回数が\\n限られている。\\pマップアビリティは取得するごとに\\n使用回数はふえていくが、\\p使用回数が０になると、使うことが\\nできなくなるから注意しなさい。\\p０になったら宿屋に泊まることで、\\n使用回数を回復することができるぞ。",
       "en": "Map abilities have a limited number of uses.\\pWith each new map ability you aquire, \\nyour total uses available will go up.\\pYou can stay at an inn to replenish it, \\nif the number ever reaches zero.",
-      "fr": "",
+      "fr": "Les aptitudes de carte ont un nombre\\nd’utilisations limité.\\pUne nuit à l’auberge restaure\\ntoutes les charges.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -22849,8 +22849,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0030:00",
@@ -22859,14 +22859,14 @@
       "pointer_address": "0x000C34",
       "ja": "マップアビリティは特定の秘宝を\\n手に入れると取得することができるぞ。",
       "en": "You can acquire map abilities by \\nobtaining certain Relics.",
-      "fr": "",
+      "fr": "Certaines Reliques débloquent\\nde nouvelles aptitudes de carte.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0031:00",
@@ -22875,7 +22875,7 @@
       "pointer_address": "0x000C84",
       "ja": "下画面のミニマップは特定の秘宝を\\n手に入れると機能が拡張されるぞ。\\pマップアビリティが使える場所を\\n示してくれるものもあるので\\p機能が拡張された後は、\\nミニマップをよく見るとよいぞ。",
       "en": "Special Relics augment the mini-map \\non the bottom screen.\\pIt's a good idea to keep an eye on the mini-map\\nwhen you intend to use Map Abilities.",
-      "fr": "",
+      "fr": "Certaines Reliques améliorent\\nla mini-carte sur l’écran inférieur.\\pGarde-la bien à l’œil !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -22885,8 +22885,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0032:00",
@@ -22895,14 +22895,14 @@
       "pointer_address": "0x000D46",
       "ja": "敵に接触すると\\nバトルになるから注意しなさい。",
       "en": "You should take care when coming into contact \\nwith a monster, since it starts a battle.",
-      "fr": "",
+      "fr": "Toucher un ennemi déclenche\\nimmédiatement un combat.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0033:00",
@@ -22911,7 +22911,7 @@
       "pointer_address": "0x000D80",
       "ja": "敵と接触した時、近くに別の敵がいると\\nバトルに参加してくることがある。\\p敵の数が多いと倒すのが\\n大変になるから注意しなさい。",
       "en": "Nearby monsters may join other monsters in the\\nbattle against you, if they're close enough.\\pDepending on your skill, fighting too \\nmany at once can be very challenging.",
-      "fr": "",
+      "fr": "Les ennemis proches peuvent\\nrejoindre le combat en chaîne.\\pFais attention !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -22919,8 +22919,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0034:00",
@@ -22929,15 +22929,15 @@
       "pointer_address": "0x000E08",
       "ja": "ＳＥＬＥＣＴボタンを押すことで、\\nパーティーのステータスを\\p表示することができるぞ。",
       "en": "You can display the party's status \\nwith the Select Button.",
-      "fr": "",
+      "fr": "Appuie sur SELECT pour afficher\\nle statut du groupe.",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0035:00",
@@ -22946,7 +22946,7 @@
       "pointer_address": "0x000E68",
       "ja": "Ｌボタンで左に、Ｒボタンで右に\\nカメラを回すことができるぞ。\\pＬボタンとＲボタンを同時に押せば\\nカメラ向きをリセットすることもできるぞ。\\pただ、町や小部屋など、特定の場所では\\nカメラを操作することが\\pできない場合もあるぞ。",
       "en": "You can rotate the camera to the left with the\\nL Button, and to the right with the R Button.\\pReset the camera by pressing \\nboth the L and R Buttons.\\pCamera movement is disabled in restricted areas\\nsuch as towns or small rooms.",
-      "fr": "",
+      "fr": "L et R font tourner la caméra.\\nL+R la recentre.\\pCertaines zones bloquent\\nla rotation.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -22957,8 +22957,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0036:00",
@@ -22967,7 +22967,7 @@
       "pointer_address": "0x000F52",
       "ja": "バトルのコマンド入力時にＸボタンを押すと、\\nコマンド入力の方法を\\p隊列順に入力するか、\\n行動順番を指定するかを\\p自由に決めることができるぞ。",
       "en": "While selecting a battle command, the X Button \\ncan change the formation or action sequence.",
-      "fr": "",
+      "fr": "En combat, X permet de choisir\\nl’ordre de saisie des commandes.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -22976,8 +22976,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0037:00",
@@ -22986,14 +22986,14 @@
       "pointer_address": "0x000FEA",
       "ja": "Ｂボタンを押すことでバトル演出を\\n早送りするかを切り替えることができるぞ。",
       "en": "Pressing B switches on/off the\\nfast forward mode for battle actions.",
-      "fr": "",
+      "fr": "B active ou coupe l’avance rapide\\npendant les combats.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0038:00",
@@ -23002,7 +23002,7 @@
       "pointer_address": "0x001040",
       "ja": "連携は「運命の糸」を持っていると\\n発生することがある仲間との攻撃です。\\p連携が使えるタイミングになると\\p上画面の画面左上に連携パネルが\\n表示されます。\\pこの時に「Ｘボタン」を押すと、\\n運命の糸を消費して\\p連携を発動させることができます。\\p連携すると、攻撃範囲が広がったり、\\nダメージが上がったりと、\\pいつもより強力な攻撃を行います。\\pまた、この時に使った糸の種類によって、\\n仲間との関係性が変わり、\\pチーム称号が変化していきます。\\pチーム称号は、イベントに関係しており、\\nなかには特定のチーム称号でしか\\p発生しないイベントがあります。\\p色々な種類の糸を使って、\\nチーム称号を変化させて、\\pどんなイベントがあるのかを\\n探してみましょう。",
       "en": "Links occur when a partner has a\\n\"Thread of Fate\".\\pPress X when the Link panel appears on screen \\nto use the \"Thread of Fate\" and invoke the link.\\pWith a Link, you perform a more powerful attack,\\nin damage and range.\\pAlso, the relationship with the partner changes,\\nas does the team title... \\pdepending on the \"Thread of Fate\".\\pSome team titles open up different events.\\pSo let's find all the events by changing the\\nteam title with various \"Threads of Fate\".",
-      "fr": "",
+      "fr": "Les Chaînes s’activent avec un\\nFil du Destin.\\pAppuie sur X quand le panneau\\napparaît pour frapper plus fort.\\pLe fil utilisé façonne vos relations\\net votre titre d’équipe !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -23027,8 +23027,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0039:00",
@@ -23037,12 +23037,12 @@
       "pointer_address": "0x0012C6",
       "ja": "ウピッ！！オ～タ～ス～ケ～♪",
       "en": "Whoopee!!\\pH~E~L~P~♪",
-      "fr": "",
+      "fr": "Youpi !!\\pÀ L’AI-DE !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/NPC_msg.mst:0040:00",
@@ -23051,12 +23051,12 @@
       "pointer_address": "0x0012EE",
       "ja": "……江戸城へ、急ごう……",
       "en": "...we must hurry... to Edo Castle... ",
-      "fr": "",
+      "fr": "…Vite, au château d’Edo…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/PartyChat.mst:0000:00",
@@ -23094,14 +23094,14 @@
       "pointer_address": "0x000140",
       "ja": "あの…\\n先生の教え子さんですか？",
       "en": "Um... \\pAre you Teacher's student?",
-      "fr": "",
+      "fr": "Euh…\\nVous êtes les élèves du Maître ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0000:01",
@@ -23110,14 +23110,14 @@
       "pointer_address": "0x000148",
       "ja": "あの…\\n先生の教え子さんですか？",
       "en": "Um... \\pAre you Teacher's student?",
-      "fr": "",
+      "fr": "Euh…\\nVous êtes les élèves du Maître ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0000:02",
@@ -23126,14 +23126,14 @@
       "pointer_address": "0x000150",
       "ja": "アノ…\\n先生の教え子サンデスカ？",
       "en": "Um... \\pAre you Teacher's student?",
-      "fr": "",
+      "fr": "EUH…\\nÉLÈVES DU MAÎTRE ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0000:03",
@@ -23142,14 +23142,14 @@
       "pointer_address": "0x000158",
       "ja": "あの…\\n先生の教え子さんですか？",
       "en": "Um... \\pAre you Teacher's student?",
-      "fr": "",
+      "fr": "Euh…\\nVous êtes les élèves du Maître ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0000:04",
@@ -23158,14 +23158,14 @@
       "pointer_address": "0x000160",
       "ja": "あの…\\n先生の教え子さんか？",
       "en": "Uh...\\pYou Teacher's student?",
-      "fr": "",
+      "fr": "Euh…\\nToi élève du Maître ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0000:05",
@@ -23174,14 +23174,14 @@
       "pointer_address": "0x000168",
       "ja": "あの…\\n先生の教え子さんなの？",
       "en": "Um... \\pAre you Teacher's student?",
-      "fr": "",
+      "fr": "Euh…\\nVous êtes les élèves du Maître ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0001:00",
@@ -23190,12 +23190,12 @@
       "pointer_address": "0x00022E",
       "ja": "？",
       "en": "?",
-      "fr": "",
+      "fr": "?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0002:00",
@@ -23204,14 +23204,14 @@
       "pointer_address": "0x00023C",
       "ja": "ああ！\\n先生の今の生徒ね！",
       "en": "Ah! \\pYou must be Teacher's new pupils!",
-      "fr": "",
+      "fr": "Ah !\\nLes nouveaux élèves du Maître !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0003:00",
@@ -23220,12 +23220,12 @@
       "pointer_address": "0x000262",
       "ja": "はい。",
       "en": "Yes.",
-      "fr": "",
+      "fr": "Oui.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0003:01",
@@ -23234,12 +23234,12 @@
       "pointer_address": "0x00026A",
       "ja": "はい。",
       "en": "Yes.",
-      "fr": "",
+      "fr": "Oui.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0003:02",
@@ -23248,12 +23248,12 @@
       "pointer_address": "0x000272",
       "ja": "ハイ。",
       "en": "Yes.",
-      "fr": "",
+      "fr": "OUI.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0003:03",
@@ -23262,12 +23262,12 @@
       "pointer_address": "0x00027A",
       "ja": "はい。",
       "en": "Yes.",
-      "fr": "",
+      "fr": "Oui.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0003:04",
@@ -23276,12 +23276,12 @@
       "pointer_address": "0x000282",
       "ja": "はい。",
       "en": "Yes.",
-      "fr": "",
+      "fr": "Oui.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0003:05",
@@ -23290,12 +23290,12 @@
       "pointer_address": "0x00028A",
       "ja": "はい。",
       "en": "Yes.",
-      "fr": "",
+      "fr": "Oui.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0004:00",
@@ -23304,14 +23304,14 @@
       "pointer_address": "0x0002BA",
       "ja": "ということは、わたしのことは\\n先生から聞いているみたいね。",
       "en": "So that must mean Teacher told you to find me!",
-      "fr": "",
+      "fr": "Alors le Maître vous a\\nparlé de moi !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0005:00",
@@ -23320,15 +23320,15 @@
       "pointer_address": "0x000300",
       "ja": "はい。\\pわからないことがあったら\\nたずねるようにと言われました。",
       "en": "Yes.\\pWe were told to ask you if we need \\nhelp understanding something.",
-      "fr": "",
+      "fr": "Oui.\\pIl nous a dit de vous demander\\nsi nous avions des questions.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0005:01",
@@ -23337,15 +23337,15 @@
       "pointer_address": "0x000308",
       "ja": "はい。\\pわからないことがあったら\\nたずねるようにと言われました。",
       "en": "Yes.\\pWe were told to ask you if we need \\nhelp understanding something.",
-      "fr": "",
+      "fr": "Oui.\\pIl nous a dit de vous demander\\nsi nous avions des questions.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0005:02",
@@ -23354,15 +23354,15 @@
       "pointer_address": "0x000310",
       "ja": "ハイ。\\pわからないことがあったら\\nたずねるようにと言われマシタ。",
       "en": "Yes.\\pWe were told to ask you if we need \\nhelp understanding something.",
-      "fr": "",
+      "fr": "OUI.\\pDEMANDE D’INFORMATIONS.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0005:03",
@@ -23371,15 +23371,15 @@
       "pointer_address": "0x000318",
       "ja": "はい。\\pわからないことがあったら\\nたずねるようにと言われました。",
       "en": "Yes.\\pWe were told to ask you if we need \\nhelp understanding something.",
-      "fr": "",
+      "fr": "Oui.\\pIl nous a dit de vous demander\\nsi nous avions des questions.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0005:04",
@@ -23388,15 +23388,15 @@
       "pointer_address": "0x000320",
       "ja": "ああ。\\pわからないことがあったら\\nたずねるようにと言われた。",
       "en": "Yes.\\pTeacher told me to ask you \\nabout things we not understand.",
-      "fr": "",
+      "fr": "Oui.\\pMaître dit demander à toi.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0005:05",
@@ -23405,15 +23405,15 @@
       "pointer_address": "0x000328",
       "ja": "ええ。\\pわからないことがあったら\\nたずねるようにと言われたの。",
       "en": "Yes.\\pWe were told to ask you if we need \\nhelp understanding something.",
-      "fr": "",
+      "fr": "Oui.\\pIl nous a dit de vous demander\\nsi nous avions des questions.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0006:00",
@@ -23422,15 +23422,15 @@
       "pointer_address": "0x0004AE",
       "ja": "そうなのね。\\pわたしは世界を旅しながらみんなに\\nいろんなことを教えているの。",
       "en": "That's right. \\pI'm teaching various things \\nwhile I travel the world.",
-      "fr": "",
+      "fr": "Je vois.\\pJe parcours le monde pour aider\\nles jeunes aventuriers.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0007:00",
@@ -23439,14 +23439,14 @@
       "pointer_address": "0x000506",
       "ja": "知りたいことがあったら\\nなんでも聞いて。",
       "en": "If there are things you would like to know, \\ncome find me and ask.",
-      "fr": "",
+      "fr": "Pose-moi toutes les questions\\nque tu voudras !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0008:00",
@@ -23455,14 +23455,14 @@
       "pointer_address": "0x00053A",
       "ja": "あら、こんにちは。\\n何を知りたいのかしら？",
       "en": "Oh, hello. \\pWhat would you like to know?",
-      "fr": "",
+      "fr": "Bonjour !\\nQue veux-tu savoir ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0009:00",
@@ -23471,14 +23471,14 @@
       "pointer_address": "0x000570",
       "ja": "…なんだ？\\nオレがめずらしいのか？",
       "en": "...what? \\pJust because I look unusual?",
-      "fr": "",
+      "fr": "…Quoi ?\\nTu me trouves bizarre ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0010:00",
@@ -23487,14 +23487,14 @@
       "pointer_address": "0x00059E",
       "ja": "ほう。\\nお前なかなか強いみたいだな。",
       "en": "Ho... \\pYou look very strong!",
-      "fr": "",
+      "fr": "Ho…\\nTu m’as l’air plutôt costaud.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0011:00",
@@ -23503,14 +23503,14 @@
       "pointer_address": "0x0005CE",
       "ja": "いい場所知っているんだが、\\n行ってみるか？",
       "en": "I know of a place. \\pWant to go?",
-      "fr": "",
+      "fr": "Je connais un bon endroit.\\nTu veux y aller ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0012:00",
@@ -23519,14 +23519,14 @@
       "pointer_address": "0x000604",
       "ja": "行くのか？\\n強さを求めることは悪いことじゃねえよ。",
       "en": "Want to go? \\pSeeking strength isn't a bad thing, \\nyou know!",
-      "fr": "",
+      "fr": "Tu y vas ?\\nChercher la force n’est pas un mal.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0013:00",
@@ -23535,7 +23535,7 @@
       "pointer_address": "0x000642",
       "ja": "よう、やはりここまで来たんだな。\\pここは、命を失っても戦いを求める者の\\n魂が集う『魂の暗域』だ。\\p真の力に目覚めたやつらと\\n戦うことができるぜ。\\pちなみに、ここでのバトルは特別でな、\\n連続して戦うことになるから、\\p戻ってくるまで休むひまはないぜ。\\pしかも、途中で力尽きてしまうと\\nその場でゲームオーバーだ。\\pかるい気持ちで挑むと、痛い目を\\n見ることになるから気をつけるんだな。\\p強さを求めるやつは嫌いじゃねぇ。\\nがんばれよ。",
       "en": "Ah, I thought you'd come... \\pThis place is the \"Area Opaca of Souls\" where \\nsouls who lost their lives in battle congregate. \\pYou can fight them now, since their \\ntrue strength has awakened in death. \\pBattles here are special since you can \\nfight consecutively, with no rest or pauses. \\pFurthermore, using up all your strength \\nmeans game over on the spot. \\pBe careful... a supposed casual \\nchallenge can be a truly painful experience. \\pYou know... Guys lusting for \\nstrength are very attractive! \\pGood luck.",
-      "fr": "",
+      "fr": "Te voilà enfin.\\pIci se trouve la Zone Obscure des Âmes.\\pTu y affronteras des ennemis éveillés\\nà la suite, sans pause.\\pSi tu perds, c’est fini.\\nBonne chance !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -23553,8 +23553,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0014:00",
@@ -23563,12 +23563,12 @@
       "pointer_address": "0x0007F6",
       "ja": "…今の強さに満足していないんだな。",
       "en": "...your current strength is not satisfactory.",
-      "fr": "",
+      "fr": "…Ta force actuelle ne te suffit pas.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0015:00",
@@ -23577,14 +23577,14 @@
       "pointer_address": "0x000824",
       "ja": "いいだろう。\\nお前に特別な場所を教えてやる。",
       "en": "It's all right. \\pI'll tell you about a special place.",
-      "fr": "",
+      "fr": "Très bien.\\nJe vais te montrer un lieu spécial.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0016:00",
@@ -23593,14 +23593,14 @@
       "pointer_address": "0x00085C",
       "ja": "強さの先に何が待っているのか、\\nお前自身でたしかめるがいいさ。",
       "en": "Something strong is waiting ahead, it's good if \\nyou determine your own strength.",
-      "fr": "",
+      "fr": "Va découvrir par toi-même\\nce qui t’attend au bout de la force.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0017:00",
@@ -23609,14 +23609,14 @@
       "pointer_address": "0x0008A6",
       "ja": "よう、やはりここまで来たんだな。\\n強さを求めるやつは嫌いじゃねぇ。",
       "en": "Ah, I thought you'd come...\\pYou know... Guys lusting for \\nstrength are very attractive",
-      "fr": "",
+      "fr": "Te voilà revenu.\\nJ’aime les cœurs vaillants.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0018:00",
@@ -23625,7 +23625,7 @@
       "pointer_address": "0x0008F4",
       "ja": "やあ！\\pボクはミューズたちの使いの者さ！\\p君たちを誰も知らない秘密の世界へ\\nしょうたいしようと思ってやってきたんだ！",
       "en": "Hey! \\pI'm the messenger of the Muses!\\pI came to invite you to a secret world \\nthat only a select few know about!",
-      "fr": "",
+      "fr": "Salut !\\pJe suis le messager des Muses !\\pJe t’invite dans un monde secret !",
       "control_codes": [
         "\\p",
         "\\p",
@@ -23633,8 +23633,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0019:00",
@@ -23643,12 +23643,12 @@
       "pointer_address": "0x000974",
       "ja": "秘密の世界？",
       "en": "A secret world?",
-      "fr": "",
+      "fr": "Un monde secret ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0019:01",
@@ -23657,12 +23657,12 @@
       "pointer_address": "0x00097C",
       "ja": "秘密の世界？",
       "en": "A secret world?",
-      "fr": "",
+      "fr": "Un monde secret ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0019:02",
@@ -23671,12 +23671,12 @@
       "pointer_address": "0x000984",
       "ja": "秘密の世界？",
       "en": "A secret world?",
-      "fr": "",
+      "fr": "UN MONDE SECRET ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0019:03",
@@ -23685,12 +23685,12 @@
       "pointer_address": "0x00098C",
       "ja": "秘密の世界？",
       "en": "A secret world?",
-      "fr": "",
+      "fr": "Un monde secret ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0019:04",
@@ -23699,12 +23699,12 @@
       "pointer_address": "0x000994",
       "ja": "秘密の世界？",
       "en": "Secret world?",
-      "fr": "",
+      "fr": "Monde secret ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0019:05",
@@ -23713,12 +23713,12 @@
       "pointer_address": "0x00099C",
       "ja": "秘密の世界？",
       "en": "A secret world?",
-      "fr": "",
+      "fr": "Un monde secret ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0020:00",
@@ -23727,7 +23727,7 @@
       "pointer_address": "0x0009F0",
       "ja": "そう！\\n誰も知らない秘密の世界さ！\\p選ぶのは君だよ！\\nさあ、行くかい？",
       "en": "Right! \\pA secret world! \\pThe choice is yours!\\pCome on come on! \\pYou coming?",
-      "fr": "",
+      "fr": "Oui !\\nTu veux venir ?",
       "control_codes": [
         "\\n",
         "\\p",
@@ -23735,8 +23735,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0021:00",
@@ -23745,15 +23745,15 @@
       "pointer_address": "0x000A42",
       "ja": "君ならそう言ってくれると思ったよ。\\pじゃあ、\\nいざ、ミューズたちが暮らす楽園へ！",
       "en": "I thought so! \\pCome to the gardens where the Muses live!",
-      "fr": "",
+      "fr": "J’en étais sûr !\\nEn route pour le Paradis des Muses !",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0022:00",
@@ -23762,14 +23762,14 @@
       "pointer_address": "0x000A9E",
       "ja": "そうかい？\\nまた気が向いたら話しかけてね！",
       "en": "Really? \\pIf you change your mind, come talk to me!",
-      "fr": "",
+      "fr": "Ah bon ?\\nReviens me voir quand tu veux !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0023:00",
@@ -23778,12 +23778,12 @@
       "pointer_address": "0x000AD4",
       "ja": "ミューズに会いにいくかい？",
       "en": "Go visit the Muses?",
-      "fr": "",
+      "fr": "Aller voir les Muses ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0024:00",
@@ -23792,12 +23792,12 @@
       "pointer_address": "0x000AFA",
       "ja": "いざ、ミューズの世界へ！",
       "en": "Come now, to the Muses' World!",
-      "fr": "",
+      "fr": "En route vers le Monde des Muses !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0025:00",
@@ -23806,7 +23806,7 @@
       "pointer_address": "0x000B1E",
       "ja": "やあ！\\p君たちはＭＰを手にする\\n資格を持っているようだね。\\p運命の女神様のことは\\n知っているかい？\\p運命をつかさどる神様で、\\n運命の城で、世界中の人たちの\\p運命を見守っているんだ！\\p運命の城は常に移動しているから、\\nいつでも行けるわけじゃないけど、\\pこの世界に近づいた時には、\\n行くことができるんだ！\\p今はちょうど、近くに来ているから\\n君たちを送ってあげることができるよ！\\p運命の女神様に会いに行くかい？",
       "en": "Hey, it seems you have enough MP to qualify! \\pDo you know the Goddesses of Fate? \\pThey rule over fate from their Castle of Fate, \\nand watch over the fate of people! \\pYou can't always reach that moving castle, \\nbut I can send you since it's so close. \\pGo visit the Goddesses of Fate?",
-      "fr": "",
+      "fr": "Salut !\\pTu as assez de PM pour entrer !\\pLe Château du Destin s’est approché\\nde ce monde.\\pVeux-tu rencontrer les Moires ?",
       "control_codes": [
         "\\p",
         "\\n",
@@ -23825,8 +23825,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0026:00",
@@ -23835,7 +23835,7 @@
       "pointer_address": "0x000CBE",
       "ja": "やあ！\\p君たちはＭＰを手にする\\n資格を持っているようだね。\\p運命の城はつねに移動しているから、\\nいつでも行けるわけじゃないけど、\\pこの世界に近づいた時には、\\n行くことができるんだ！\\p今はちょうど、近くに来ているから\\n君たちを送ってあげることができるよ！\\p運命の女神様に会いにいくかい？",
       "en": "Hey, it seems you have enough MP to qualify! \\pYou can't always reach the Castle of Fate, \\nbut I can send you since it's so close. \\pGo visit the Goddesses of Fate?",
-      "fr": "",
+      "fr": "Salut !\\pLe Château du Destin est tout proche.\\pVeux-tu rencontrer les Déesses du Destin ?",
       "control_codes": [
         "\\p",
         "\\n",
@@ -23849,8 +23849,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0027:00",
@@ -23859,12 +23859,12 @@
       "pointer_address": "0x000DE6",
       "ja": "じゃあ、いざ、運命の城へ！",
       "en": "Well then, come now, to the Castle of Fate!",
-      "fr": "",
+      "fr": "En route vers le Château du Destin !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0028:00",
@@ -23873,15 +23873,15 @@
       "pointer_address": "0x000E0C",
       "ja": "やあ！\\pボクたちはミューズたちの\\nお世話をしているんだよ！",
       "en": "Hey! \\pWe're helping the Muses!",
-      "fr": "",
+      "fr": "Salut !\\pNous veillons sur les Muses !",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0029:00",
@@ -23890,14 +23890,14 @@
       "pointer_address": "0x000E52",
       "ja": "なんだす？\\nおいらのことが気になるだすか？",
       "en": "Huh? \\pWho am I?",
-      "fr": "",
+      "fr": "Hein ?\\nTu veux savoir qui je suis ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0030:00",
@@ -23906,14 +23906,14 @@
       "pointer_address": "0x000E88",
       "ja": "おいらはただの倉庫番だす。\\nいろんな町の倉庫を預かっているんだす。",
       "en": "I'm the free warehouseman. \\pI'm a-takin' care of the warehouses.",
-      "fr": "",
+      "fr": "Je suis le magasinier.\\nJe gère les entrepôts partout !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0031:00",
@@ -23922,15 +23922,15 @@
       "pointer_address": "0x000ED6",
       "ja": "そうだす。\\pアンタたちの荷物も\\n預かってもいいだすよ。",
       "en": "Sure thing. \\pI'd be glad to take care of \\ny'all folks' luggage  too.",
-      "fr": "",
+      "fr": "Bien sûr, je peux aussi garder\\ntes affaires gratuitement !",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0032:00",
@@ -23939,7 +23939,7 @@
       "pointer_address": "0x000F18",
       "ja": "倉庫に預ける方法は簡単だす。\\pアイテムを装備する時と同じように\\n操作すれば、\\p手持ちのアイテムを倉庫に預けたり、\\n倉庫に預けてあるアイテムを\\p取り出すことができるだす。\\nでもイベントアイテムはおことわりだす。\\p前に預かってひどい目にあっただす…",
       "en": "The way y'all deposit into the warehouse is easy. \\pIt works just like equippin' items; y'all can drop \\noff your items at the warehouse, \\pand fetch out the items from before. \\pBut I'm not acceptin' any event items. \\pI got in an awful mess a-takin' care of 'em once.",
-      "fr": "",
+      "fr": "C’est simple : dépose et retire\\ntes objets quand tu veux.\\pSauf les objets d’événement :\\nje n’y touche plus !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -23951,8 +23951,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0033:00",
@@ -23961,14 +23961,14 @@
       "pointer_address": "0x001018",
       "ja": "イベントアイテム以外なら\\nなんでも預かるだす。",
       "en": "Exceptin' for event items, \\nI'll take care of everything.",
-      "fr": "",
+      "fr": "Je garde tout sauf\\nles objets d’événement !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0034:00",
@@ -23977,12 +23977,12 @@
       "pointer_address": "0x001052",
       "ja": "さくじょメッセージ",
       "en": "deleted message",
-      "fr": "",
+      "fr": "message supprimé",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0035:00",
@@ -23991,14 +23991,14 @@
       "pointer_address": "0x001070",
       "ja": "よう、そこのアンタ。\\nアンタだよ、アンタ。",
       "en": "Say, you there. \\pYeah, pal. \\pYou!",
-      "fr": "",
+      "fr": "Hé, toi là-bas.\\nOui, toi !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0036:00",
@@ -24007,7 +24007,7 @@
       "pointer_address": "0x0010A6",
       "ja": "イイ話があるんだ。\\nわしにアイテムを売ってみないか？\\pアンタから買い取った商品は、\\nわしがずっと預かっといてやるよ。\\pその商品がまた欲しくなったら、\\nわしに声をかけたらいい。\\p普通のお店よりは高値になるが、\\nアンタに売ってやろう。",
       "en": "I have some good news for you! \\pWhy don't you sell me some items? \\pI'll hang onto the goods I buy from you. \\pIf you want them again, you should see me. \\pIt'll cost more than in other shops, \\nbut I'll sell it to you, pal.",
-      "fr": "",
+      "fr": "Vends-moi tes objets !\\pJe les garde bien au chaud\\net te les revends plus tard\\n(un peu plus cher, bien sûr).",
       "control_codes": [
         "\\n",
         "\\p",
@@ -24019,8 +24019,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0037:00",
@@ -24029,14 +24029,14 @@
       "pointer_address": "0x001198",
       "ja": "さて、どうだい。\\nわしと取引しないか？",
       "en": "Well, how about it. \\pYou wanna do business with me?",
-      "fr": "",
+      "fr": "Alors, on fait affaire ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0038:00",
@@ -24045,12 +24045,12 @@
       "pointer_address": "0x0011CA",
       "ja": "質は保証するよ。",
       "en": "Quality guaranteed.",
-      "fr": "",
+      "fr": "Qualité garantie.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0039:00",
@@ -24059,14 +24059,14 @@
       "pointer_address": "0x0011E6",
       "ja": "クックック、いい選択だな。\\nアンタ。",
       "en": "Hoo hoo! \\pGood choice, pal.",
-      "fr": "",
+      "fr": "Hé hé, bon choix.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0040:00",
@@ -24075,14 +24075,14 @@
       "pointer_address": "0x001216",
       "ja": "残念だ。\\n次はいつ会えることやら。",
       "en": "Too bad. \\pHope I'll see you next time.",
-      "fr": "",
+      "fr": "Dommage. À la prochaine.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0041:00",
@@ -24091,12 +24091,12 @@
       "pointer_address": "0x001244",
       "ja": "わしと取引するには、アンタはまだ早いね。",
       "en": "Sorry, pal... \\pIt's still too soon to do business with me.",
-      "fr": "",
+      "fr": "Tu es encore trop vert pour\\nfaire affaire avec moi.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0042:00",
@@ -24105,12 +24105,12 @@
       "pointer_address": "0x001278",
       "ja": "やあ。",
       "en": "Hey.",
-      "fr": "",
+      "fr": "Salut.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0043:00",
@@ -24119,7 +24119,7 @@
       "pointer_address": "0x00128A",
       "ja": "階段の上で運命をつかさどる三姉妹が\\n待っているよ。\\pでも、まだ目覚めていない方も\\nいるみたいだね。",
       "en": "There are three sisters who rule over fate \\nthat await you at the top of the stairs. \\pIt seems there are those who are not yet awake.",
-      "fr": "",
+      "fr": "Les trois sœurs du destin\\nt’attendent en haut des escaliers.\\pCertaines dorment encore.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -24127,8 +24127,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0044:00",
@@ -24137,14 +24137,14 @@
       "pointer_address": "0x0012F8",
       "ja": "そうそう、元の世界に戻りたい時は、\\nボクに声をかけてね。",
       "en": "Hmmm, see me when you want to \\nreturn to the previous world.",
-      "fr": "",
+      "fr": "Parle-moi quand tu voudras\\nrentrer dans ton monde.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0045:00",
@@ -24153,7 +24153,7 @@
       "pointer_address": "0x00133C",
       "ja": "そこのお前、\\nなかなか強いようだな。\\pお前みたいなやつに\\nぴったりの場所があるんだが、\\p行ってみるか？",
       "en": "You, there! \\pYou guys seem very strong. \\pThere's a place for guys like you, \\nwant to go?",
-      "fr": "",
+      "fr": "Toi là-bas, tu as l’air fort.\\pJe connais un endroit fait pour toi.\\nTu veux y aller ?",
       "control_codes": [
         "\\n",
         "\\p",
@@ -24162,8 +24162,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0046:00",
@@ -24172,15 +24172,15 @@
       "pointer_address": "0x0013AE",
       "ja": "戦いにすべてをかけるやつらが\\n集まる場所だ。\\pきっとお前も気に入るだろう。",
       "en": "It's a place for those willing to \\nrisk it all in battle.\\p That would surely suit you.",
-      "fr": "",
+      "fr": "Un lieu réservé à ceux qui\\nrisquent tout au combat.",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0047:00",
@@ -24189,15 +24189,15 @@
       "pointer_address": "0x001404",
       "ja": "よう、やはりあの場所が\\n気に入ったようだな。\\p行きたくなったらオレのところに来な。",
       "en": "Oh, I thought you might like that place.\\pOtherwise you wouldn't come to me.",
-      "fr": "",
+      "fr": "Je savais que ça te plairait.\\nReviens quand tu veux.",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0048:00",
@@ -24206,15 +24206,15 @@
       "pointer_address": "0x001462",
       "ja": "オレは当分この町から\\n出るつもりはないし\\p何度でも送ってやるよ。",
       "en": "I don't have any plans to leave this town for a \\nwhile, and I can send you any number of times.",
-      "fr": "",
+      "fr": "Je reste ici un moment.\\nJe t’y envoie quand tu veux.",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0049:00",
@@ -24223,12 +24223,12 @@
       "pointer_address": "0x0014AE",
       "ja": "とうとう、あの場所にたどりついたんだな。",
       "en": "Finally, you've managed to reach that place.",
-      "fr": "",
+      "fr": "Tu es enfin arrivé ici.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0050:00",
@@ -24237,7 +24237,7 @@
       "pointer_address": "0x0014E2",
       "ja": "お前たち、なかなか強そうだな。\\pここは、命を失っても戦いを求める者の\\n魂が集う『亡者の闘技場』だ。\\p昔、お前たちが倒したやつらと\\n再び戦うことができるぜ。\\p自分の強さを確かめたければ、\\n腕試しに挑んでみるといいだろう。\\pちなみに、ここは特別な場所でな、\\nいつものバトルと２つのちがいがある。\\p１つは「ＤＳワイヤレス通信」を使って、\\n友達と協力して、同じパーティーで\\p一緒に戦えることだ。\\p最大４人で協力できるからな、\\n友達と挑戦してみるのもいいだろう。\\pあともう１つは、ここでバトルをしても、\\n使ったアイテムがなくならない、\\pパラメータや能力が成長することはない、\\n全回復している状態で戦えるってことだ。\\pなに？\\nそれじゃ、戦っても意味がないだと？\\pならば、バトル後のチーム称号によって\\nオレが何かプレゼントをしてやろう。\\pだから、バトル中はどんどん\\n連携を使っていくといいぜ。\\pただし、今お前たちが持っている\\nチーム称号は何の役にも立たないぜ。\\pバトル中は、お前たちの関係が\\n一時的にリセットされるからな。\\pもちろん、無事に帰ってこれたら、\\nチーム称号は今のものに戻るさ。\\p説明は以上だ。\\p強さを求めるやつは嫌いじゃねぇ。\\nがんばれよ。",
       "en": "You seem fairly strong! \\pThis is the \"Arena of the Dead\", where the souls \\n who lost their lives in battle, congregate. \\pYou can battle again with the foes \\nyou've already defeated. \\pIf you wish to test your strength, this \\nchallenge will best test your abilities. \\pBy the way, this is a special place with \\ntwo differences from normal battles. \\pFirst, you can use the \"DS WirelessTransmission\" \\nto battle together with friends. \\pA maximum of four people can cooperate, so it's \\na good chance to challenge it with your friends. \\pThe other difference is that you can battle \\nwithout affecting your item usage... \\p... without parameters and abilities growing, \\nand with your status fully recovered. \\pWhat's that? \\pYou're thinking what's the point of fighting?\\pWell, you'll get something nice as a prize, \\ndepending on your team title after battle. \\pSo, I recommend you use Links \\nas much as possible. \\pThe team title you possess now \\nwon't be of any use. \\pThat's because your relationships will be \\ntemporarily reset during your battles. \\pIf you're still in one piece at the end of the \\nbattle, your team name will go back to what it was. \\pPhew, I think that's all of it. \\pDo your best and good luck!",
-      "fr": "",
+      "fr": "Bienvenue à l’Arène des Morts !\\pAffronte les âmes d’anciens boss\\nen solo ou jusqu’à 4 en sans-fil DS.\\pAucun objet consommé, aucun gain\\nde stats, mais des prix selon ton titre\\nd’équipe ! Bonne chance !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -24274,8 +24274,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0051:00",
@@ -24284,14 +24284,14 @@
       "pointer_address": "0x0018FC",
       "ja": "お前たち、なかなか強そうだな。\\n強さを求めるやつは嫌いじゃねぇ。",
       "en": "You seem strong. \\pYou know... those who seek strength \\ncan be very likeable.",
-      "fr": "",
+      "fr": "Tu as l’air solide.\\nJ’aime ceux qui visent la force.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0052:00",
@@ -24300,12 +24300,12 @@
       "pointer_address": "0x001948",
       "ja": "そうかい。",
       "en": "Is that so?",
-      "fr": "",
+      "fr": "Ah bon.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0053:00",
@@ -24314,15 +24314,15 @@
       "pointer_address": "0x00195E",
       "ja": "やはりここまで来たんだな。\\pここでは、自身に眠る真の力に\\n目覚めたやつらがお前たちの相手をする。",
       "en": "You came, just as I thought. \\pIn here, foes who have unlocked their true \\ndormant power will be your opponents.",
-      "fr": "",
+      "fr": "Te voilà.\\pDes ennemis éveillés à leur vraie\\npuissance t’attendent ici.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0054:00",
@@ -24331,7 +24331,7 @@
       "pointer_address": "0x0019CA",
       "ja": "ここでの戦いは、\\n休むことがゆるされない。\\p真の力に目覚めたやつらが\\n次々とお前たちをおそうだろう。",
       "en": "Resting is not allowed in the battles in here. \\pFoes who have awakened their true power \\nwill attack you in succession.",
-      "fr": "",
+      "fr": "Aucun repos permis ici.\\nLes vagues s’enchaînent sans répit.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -24339,8 +24339,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0055:00",
@@ -24349,14 +24349,14 @@
       "pointer_address": "0x001A3A",
       "ja": "よお、また来たんだな。\\n何度でも戦いに来るがいい。",
       "en": "Oh, you came again. \\pFeel free to battle as much as you want.",
-      "fr": "",
+      "fr": "Te revoilà.\\nReviens te battre quand tu veux.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0056:00",
@@ -24365,15 +24365,15 @@
       "pointer_address": "0x001A78",
       "ja": "君たちはあまりＭＰを\\n持っていないようだね。\\pＭＰが溜まったら、また話しかけてね！",
       "en": "It looks like you don't have much MP. \\pIf you collect more MP, talk to me again!",
-      "fr": "",
+      "fr": "Tu n’as pas assez de PM.\\nReviens quand tu en auras plus !",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0057:00",
@@ -24382,7 +24382,7 @@
       "pointer_address": "0x001AD6",
       "ja": "やあ！\\p運命の城は常に移動して、\\n運命の女神様たちは、\\p色々な運命を見てきたけど、\\nしばらくたたずんで、\\pこの世界の運命を\\n見守ることにしたみたいなんだ。\\pだから、これからはいつでも運命の城に\\n君たちを送ってあげることができるよ！\\pミューズたちがくらす楽園で待っているから、\\n行きたくなったら声をかけにきてね。\\pミューズの世界に行くかい？",
       "en": "Hey! \\pUsually the Castle of Fate is always moving,\\nbut it seems to be standing still for awhile. \\pThe Goddesses of Fate wish to watch over this \\nworld's destiny from there. \\pI can send you to the Castle of Fate anytime! \\pI'll be waiting in the Muses gardens, \\nso come talk to me whenever you want to go. \\pGo to the Muses' World?",
-      "fr": "",
+      "fr": "Salut !\\pLe Château du Destin s’est posé\\npour observer ce monde.\\pJe peux t’y envoyer quand tu veux !\\nAller au Monde des Muses ?",
       "control_codes": [
         "\\p",
         "\\n",
@@ -24398,8 +24398,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0058:00",
@@ -24408,14 +24408,14 @@
       "pointer_address": "0x001C34",
       "ja": "そうかい？\\nまた気が向いたら話しかけにきてね！",
       "en": "Is that so? \\pIf you feel like it again come talk to me!",
-      "fr": "",
+      "fr": "D’accord.\\nReviens quand tu voudras !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0059:00",
@@ -24424,7 +24424,7 @@
       "pointer_address": "0x001C6E",
       "ja": "この世界の運命を\\nここで見守ることにしたよ。\\pアポロンが神になるのは、\\nはたして運命なのか…\\pさてさて、どうなのかね。",
       "en": "We decided to watch over the fate \\nof this world from here. \\pApollo's ascent to the level of god is a \\nrealized destiny... \\pWell, what about you, hmm?",
-      "fr": "",
+      "fr": "Nous observons le destin de ce monde.\\pL’ascension d’Apollon est-elle\\ninéluctable… ?",
       "control_codes": [
         "\\n",
         "\\p",
@@ -24433,8 +24433,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0060:00",
@@ -24443,7 +24443,7 @@
       "pointer_address": "0x001CF0",
       "ja": "この世界の運命を\\nここで見守ることにしました。\\pアポロンが神になるのは、\\nはたして運命なのか…\\pさてさて、どうなのかしら。",
       "en": "We decided to watch over the fate \\nof this world from here. \\pApollo's ascent to the level of god is a \\nrealized destiny... \\pWell, what about you?",
-      "fr": "",
+      "fr": "Nous observons le destin de ce monde.\\pL’ascension d’Apollon est-elle\\ninéluctable… ?",
       "control_codes": [
         "\\n",
         "\\p",
@@ -24452,8 +24452,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0061:00",
@@ -24462,7 +24462,7 @@
       "pointer_address": "0x001D76",
       "ja": "この世界の運命を\\nここで見守ることにしたわ。\\pアポロンが神になるのは、\\nはたして運命なのか…\\pさてさて、どうなのかしらね。",
       "en": "We decided to watch over the fate \\nof this world from here. \\pApollo's ascent to the level of god is a \\nrealized destiny... \\pWell, what about you, hmm?",
-      "fr": "",
+      "fr": "Nous observons le destin de ce monde.\\pL’ascension d’Apollon est-elle\\ninéluctable… ?",
       "control_codes": [
         "\\n",
         "\\p",
@@ -24471,8 +24471,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0062:00",
@@ -24481,12 +24481,12 @@
       "pointer_address": "0x001DFC",
       "ja": "じゃあ、送っていこう。",
       "en": "Off you go, then.",
-      "fr": "",
+      "fr": "Allez, en route !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0063:00",
@@ -24495,12 +24495,12 @@
       "pointer_address": "0x001E1E",
       "ja": "元の世界に戻るかい？",
       "en": "Go back to the previous world?",
-      "fr": "",
+      "fr": "Retourner au monde précédent ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0064:00",
@@ -24509,14 +24509,14 @@
       "pointer_address": "0x001E3E",
       "ja": "やあ！\\n運命の女神様に会いに行くかい？",
       "en": "Hey! \\pGo meet the Goddesses of Fate?",
-      "fr": "",
+      "fr": "Salut !\\nVoir les Déesses du Destin ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0065:00",
@@ -24525,12 +24525,12 @@
       "pointer_address": "0x001E70",
       "ja": "ミューズの世界へ戻るかい？",
       "en": "Return to the Muses' World?",
-      "fr": "",
+      "fr": "Retourner au Monde des Muses ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0066:00",
@@ -24539,14 +24539,14 @@
       "pointer_address": "0x001E96",
       "ja": "ミューズの世界へ戻りたい時は\\n声をかけてくれ。",
       "en": "Come and see me when you want to \\ngo back to the Muses' World.",
-      "fr": "",
+      "fr": "Parle-moi pour rentrer au\\nMonde des Muses.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0067:00",
@@ -24555,7 +24555,7 @@
       "pointer_address": "0x001ED0",
       "ja": "お前たち、なかなか強そうだな。\\pここは、命を失っても戦いを求める者の\\n魂が集う『亡者の闘技場』だ。\\p昔、お前たちが倒したやつらと\\n再び戦うことができるぜ。\\p自分の強さを確かめたければ、\\n腕試しに挑んでみるといいだろう。\\pちなみに、ここは特別な場所でな、\\nいつものバトルと２つのちがいがある。\\p１つは「ＤＳワイヤレス通信」を使って、\\n友達と協力して、同じパーティーで\\p一緒に戦えることだ。\\p最大４人で協力できるからな、\\n友達と挑戦してみるのもいいだろう。\\pあともう１つは、ここでバトルをしても、\\n使ったアイテムがなくならない、\\pパラメータや能力が成長することはない、\\n全回復している状態で戦えるってことだ。\\pなに？\\nそれじゃ、戦っても意味がないだと？\\pならば、バトル後のチーム称号によって\\nオレが何かプレゼントをしてやろう。\\pだから、バトル中はどんどん\\n連携を使っていくといいぜ。\\pただし、今お前たちが持っている\\nチーム称号は何の役にも立たないぜ。\\pバトル中は、お前たちの関係が\\n一時的にリセットされるからな。\\pもちろん、無事に帰ってこれたら、\\nチーム称号は今のものに戻るさ。\\p説明は以上だ。\\p強さを求めるやつは嫌いじゃねぇ。\\nがんばれよ。",
       "en": "You seem fairly strong! \\pThis is the \"Arena of the Dead\", where the souls \\n who lost their lives in battle, congregate. \\pYou can battle again with the foes \\nyou've already defeated. \\pIf you wish to test your strength, this \\nchallenge will best test your abilities. \\pBy the way, this is a special place with \\ntwo differences from normal battles. \\pFirst, you can use the \"DS WirelessTransmission\" \\nto battle together with friends. \\pA maximum of four people can cooperate, so it's \\na good chance to challenge it with your friends. \\pThe other difference is that you can battle \\nwithout affecting your item usage... \\p... without parameters and abilities growing, \\nand with your status fully recovered. \\pWhat's that? \\pYou're thinking what's the point of fighting?\\pWell, you'll get something nice as a prize, \\ndepending on your team title after battle. \\pSo, I recommend you use Links \\nas much as possible. \\pThe team title you possess now \\nwon't be of any use. \\pThat's because your relationships will be \\ntemporarily reset during your battles. \\pIf you're still in one piece at the end of the \\nbattle, your team name will go back to what it was. \\pPhew, I think that's all of it. \\pDo your best and good luck!",
-      "fr": "",
+      "fr": "Bienvenue à l’Arène des Morts !\\pAffronte les âmes d’anciens boss\\nen solo ou jusqu’à 4 en sans-fil DS.\\pAucun objet consommé, aucun gain\\nde stats, mais des prix selon ton titre\\nd’équipe ! Bonne chance !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -24592,8 +24592,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0068:00",
@@ -24602,12 +24602,12 @@
       "pointer_address": "0x0022EA",
       "ja": "気をつけていくんだな。",
       "en": "Proceed with care.",
-      "fr": "",
+      "fr": "Sois prudent.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0069:00",
@@ -24616,12 +24616,12 @@
       "pointer_address": "0x00230C",
       "ja": "まずは、第１戦目！",
       "en": "First off, fight number 1!",
-      "fr": "",
+      "fr": "C’est parti pour le 1er combat !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0070:00",
@@ -24630,14 +24630,14 @@
       "pointer_address": "0x00232A",
       "ja": "なかなかやるな。\\n次は、第２戦目だ！",
       "en": "Quite good.\\pNext is fight number 2!",
-      "fr": "",
+      "fr": "Pas mal !\\nVoici le 2e combat !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0071:00",
@@ -24646,14 +24646,14 @@
       "pointer_address": "0x00235A",
       "ja": "まだ終わりじゃないぜ。\\n次は、第３戦目だ！",
       "en": "It's not over yet.\\pNext up: fight 3!",
-      "fr": "",
+      "fr": "Ce n’est pas fini !\\nVoici le 3e combat !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0072:00",
@@ -24662,14 +24662,14 @@
       "pointer_address": "0x002390",
       "ja": "まだ戦う力は残っているだろうな。\\n次は、第４戦目だ！",
       "en": "I wonder if you have any fighting strength left. \\pNext is fight number 4!",
-      "fr": "",
+      "fr": "Encore de la force ?\\nVoici le 4e combat !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0073:00",
@@ -24678,14 +24678,14 @@
       "pointer_address": "0x0023D0",
       "ja": "最後の力をふりしぼる時だぜ。\\n次が、最終戦だ！",
       "en": "This is the last strain on your strength. \\pThe final fight is next!",
-      "fr": "",
+      "fr": "Dernier effort !\\nVoici le combat final !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0074:00",
@@ -24694,12 +24694,12 @@
       "pointer_address": "0x00240A",
       "ja": "無事に戻ってきたようだな。",
       "en": "You've returned safely.",
-      "fr": "",
+      "fr": "Te voilà sain et sauf.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0075:00",
@@ -24708,14 +24708,14 @@
       "pointer_address": "0x002430",
       "ja": "階段の上で運命をつかさどる三姉妹が\\n待っているよ。",
       "en": "The three sisters who rule fate \\nawait you at  the top of the stairway.",
-      "fr": "",
+      "fr": "Les trois sœurs du destin\\nt’attendent en haut des escaliers.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0076:00",
@@ -24724,12 +24724,12 @@
       "pointer_address": "0x00246E",
       "ja": "戻ってきたようだな。",
       "en": "You've returned.",
-      "fr": "",
+      "fr": "Te voilà de retour.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/SUBEVENT1.mst:0000:00",
@@ -175199,15 +175199,15 @@
       "pointer_address": "0x000040",
       "ja": "ここのダンジョンは、\\nすっごくいじわるだから、\\p行かない方がいいわ。",
       "en": "This dungeon here is suuuper nasty, \\nso I wouldn't go in... if I were you.",
-      "fr": "",
+      "fr": "Ce donjon est super perfide,\\nje te déconseille d’y entrer.",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0000:01",
@@ -175216,12 +175216,12 @@
       "pointer_address": "0x000048",
       "ja": "妖精",
       "en": "Fairy",
-      "fr": "",
+      "fr": "Fée",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0000:02",
@@ -175230,12 +175230,12 @@
       "pointer_address": "0x000050",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0001:00",
@@ -175244,12 +175244,12 @@
       "pointer_address": "0x0000A5",
       "ja": "秘宝？",
       "en": "Relics?",
-      "fr": "",
+      "fr": "Des Reliques ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0001:01",
@@ -175258,12 +175258,12 @@
       "pointer_address": "0x0000AD",
       "ja": "妖精",
       "en": "Fairy",
-      "fr": "",
+      "fr": "Fée",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0001:02",
@@ -175272,12 +175272,12 @@
       "pointer_address": "0x0000B5",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0002:00",
@@ -175286,14 +175286,14 @@
       "pointer_address": "0x0000CC",
       "ja": "この宝箱の中よ！\\n他には一つもないわ。",
       "en": "Only in this treasure chest!\\pThere aren't any others in this world.",
-      "fr": "",
+      "fr": "Juste dans ce coffre !\\nIl n’y en a aucune autre ici.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0002:01",
@@ -175302,12 +175302,12 @@
       "pointer_address": "0x0000D4",
       "ja": "妖精",
       "en": "Fairy",
-      "fr": "",
+      "fr": "Fée",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0002:02",
@@ -175316,12 +175316,12 @@
       "pointer_address": "0x0000DC",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0003:00",
@@ -175330,14 +175330,14 @@
       "pointer_address": "0x000113",
       "ja": "ねっ！\\nいじわるだったでしょ？",
       "en": "See, told you!\\pNasty, wasn't it?",
-      "fr": "",
+      "fr": "Alors ?\\nJ’avais raison, c’était perfide !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0003:01",
@@ -175346,12 +175346,12 @@
       "pointer_address": "0x00011B",
       "ja": "妖精",
       "en": "Fairy",
-      "fr": "",
+      "fr": "Fée",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0003:02",
@@ -175360,12 +175360,12 @@
       "pointer_address": "0x000123",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0004:00",
@@ -175374,7 +175374,7 @@
       "pointer_address": "0x000152",
       "ja": "ふふふ、\\nだから言ったのに……\\pそうだ！\\nいいこと教えてあげる。\\pここから出たら\\n近くに黒いやつがいるわ。\\p話しかけるとステキな場所を\\n教えてくれるわよ。",
       "en": "Tee hee hee, I told you so...\\pOkay, I'll let you in on a super secret!\\pIf you leave through here, there's a \\nguy dressed all in black nearby.\\pIf you talk with him, he'll tell you\\nabout a fantastic place.",
-      "fr": "",
+      "fr": "Hé hé, je t’avais prévenu…\\pTiens, un secret : dehors, il y a\\nun type tout en noir.\\pParle-lui, il connaît un endroit\\nformidable !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -175386,8 +175386,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0004:01",
@@ -175396,12 +175396,12 @@
       "pointer_address": "0x00015A",
       "ja": "妖精",
       "en": "Fairy",
-      "fr": "",
+      "fr": "Fée",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0004:02",
@@ -175410,12 +175410,12 @@
       "pointer_address": "0x000162",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0005:00",
@@ -175424,14 +175424,14 @@
       "pointer_address": "0x00020D",
       "ja": "ふーん、\\nだったら、もっと苦労するがいいわ！！",
       "en": "Hmmm... \\pYou'd love it if it got nastier, wouldn't you?",
-      "fr": "",
+      "fr": "Hm, alors tant pis pour toi !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0005:01",
@@ -175440,12 +175440,12 @@
       "pointer_address": "0x000215",
       "ja": "妖精",
       "en": "Fairy",
-      "fr": "",
+      "fr": "Fée",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0005:02",
@@ -175454,12 +175454,12 @@
       "pointer_address": "0x00021D",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0006:00",
@@ -175468,7 +175468,7 @@
       "pointer_address": "0x00025C",
       "ja": "このダンジョンを\\nこうりゃくしたんだな。\\pおまえたちの強さが\\n本物かどうかためさせてくれ。",
       "en": "So you've conquered this dungeon.\\pWould you like to test whether\\nyour strength is genuine or not?",
-      "fr": "",
+      "fr": "Tu as conquis ce donjon.\\pLaisse-moi tester si ta force\\nest véritable.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -175476,8 +175476,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0006:01",
@@ -175486,12 +175486,12 @@
       "pointer_address": "0x000264",
       "ja": "悪魔スライム",
       "en": "Devil Slime",
-      "fr": "",
+      "fr": "Gluant démon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0006:02",
@@ -175500,12 +175500,12 @@
       "pointer_address": "0x00026C",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0007:00",
@@ -175514,15 +175514,15 @@
       "pointer_address": "0x0002DF",
       "ja": "ああ、いい返事だ。\\pえんりょはいらない、\\n本気で戦え。",
       "en": "Ah, good answer.\\pFight seriously\\nand without restraint.",
-      "fr": "",
+      "fr": "Bonne réponse.\\pNe te retiens pas !",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0007:01",
@@ -175531,12 +175531,12 @@
       "pointer_address": "0x0002E7",
       "ja": "悪魔スライム",
       "en": "Devil Slime",
-      "fr": "",
+      "fr": "Gluant démon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0007:02",
@@ -175545,12 +175545,12 @@
       "pointer_address": "0x0002EF",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0008:00",
@@ -175559,15 +175559,15 @@
       "pointer_address": "0x00033E",
       "ja": "そうか、わかった。\\n無理強いはしない。\\p戦わないことも強さの一つだ。",
       "en": "Is that so? \\pVery well.\\pNo pressure.\\pPacifism is also another kind of strength.",
-      "fr": "",
+      "fr": "Je comprends.\\pNe pas combattre est aussi\\nune forme de force.",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0008:01",
@@ -175576,12 +175576,12 @@
       "pointer_address": "0x000346",
       "ja": "悪魔スライム",
       "en": "Devil Slime",
-      "fr": "",
+      "fr": "Gluant démon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0008:02",
@@ -175590,12 +175590,12 @@
       "pointer_address": "0x00034E",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0009:00",
@@ -175604,7 +175604,7 @@
       "pointer_address": "0x0003AB",
       "ja": "ふっ、強いな。\\nおまえたちの強さは本物みたいだな。\\pその強さをみとめよう。\\p巨人の町にいる\\nオレの仲間に会いに行きな。\\pもっと強くなれる場所へ\\n案内してくれるぜ。",
       "en": "Hmm, you're quite strong... \\pStrong enough for me to \\nrecognize that strength.\\pGo to meet with my partner in Giants' Town.\\pHe'll show you to a place where \\nyou can become even stronger.",
-      "fr": "",
+      "fr": "Impressionnant… ta force est réelle.\\pVa voir mon compagnon dans la\\nVille des Géants : il te guidera\\nvers un lieu encore plus intense.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -175615,8 +175615,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0009:01",
@@ -175625,12 +175625,12 @@
       "pointer_address": "0x0003B3",
       "ja": "悪魔スライム",
       "en": "Devil Slime",
-      "fr": "",
+      "fr": "Gluant démon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0009:02",
@@ -175639,12 +175639,12 @@
       "pointer_address": "0x0003BB",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0010:00",
@@ -175653,14 +175653,14 @@
       "pointer_address": "0x000476",
       "ja": "『最強』の二文字はおまえたちにこそ\\nふさわしいのかもしれない。",
       "en": "The word \"strongest\" is appropriate for you,\\nperhaps.",
-      "fr": "",
+      "fr": "Le titre de « plus fort »\\nte revient peut-être.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0010:01",
@@ -175669,12 +175669,12 @@
       "pointer_address": "0x00047E",
       "ja": "悪魔スライム",
       "en": "Devil Slime",
-      "fr": "",
+      "fr": "Gluant démon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0010:02",
@@ -175683,12 +175683,12 @@
       "pointer_address": "0x000486",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0011:00",
@@ -175697,12 +175697,12 @@
       "pointer_address": "0x0004DD",
       "ja": "魂の暗域へ行けるようになった！",
       "en": "Gained access to the Area Opaca of Souls!",
-      "fr": "",
+      "fr": "Accès à la Zone Obscure des Âmes débloqué !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0011:01",
@@ -175711,12 +175711,12 @@
       "pointer_address": "0x0004E5",
       "ja": "システム",
       "en": "System",
-      "fr": "",
+      "fr": "Système",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0011:02",
@@ -175725,12 +175725,12 @@
       "pointer_address": "0x0004ED",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0012:00",
@@ -175739,14 +175739,14 @@
       "pointer_address": "0x000520",
       "ja": "巨人の町にいるオレの仲間が、\\n力になってくれるだろう。",
       "en": "My partner in Giants' Town should \\n be able help you become stronger.",
-      "fr": "",
+      "fr": "Mon compagnon dans la Ville des Géants\\nt’aidera à devenir plus fort.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0012:01",
@@ -175755,12 +175755,12 @@
       "pointer_address": "0x000528",
       "ja": "悪魔スライム",
       "en": "Devil Slime",
-      "fr": "",
+      "fr": "Gluant démon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_010.mst:0012:02",
@@ -175769,12 +175769,12 @@
       "pointer_address": "0x000530",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_011.mst:0000:00",

@@ -1,5 +1,13 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 10 (NPC_msg, Sraim, world_010 + audit) — 2026-12-21
+- Traduction complète de `data/msg/NPC_msg.mst` (51/51), `data/msg/Sraim.mst` (97/97) et `data/msg/world_010.mst` (39/39).
+- Finalisation de `exec_strings` : `arm9:0x04EC30` (`【%s】`) marqué `skipped` → **`0` entrée restante** dans `arm9.bin` / `overlay_0001.bin`.
+- Audit automatisé (`tools/audit_texts.py`) : **`438` fichiers complets**, **`33` fichiers restants**, **`0` résidu japonais** dans les chaînes FR.
+- Total actif : **5 468 chaînes françaises** (**`5 416`** structurées = **`21,74 %`** + `46` ARM9 + `6` OV1) sur **439 fichiers** reconstruits.
+- ROM `work/build/saga2_fr_alpha10.nds` (`126 884 040` B, SHA-256 : `CEB5BDDC04D3595956C2F89BF12423BC8072D7E644842BE24D9BC8411361CCFB`).
+- Patch `patches/saga2_fr_alpha10.xdelta` (`105 218` B, vérifié bit-à-bit).
+
 ## Alpha 09 (100 % chain_help.bin) — 2026-12-21
 - Traduction complète de `data/item/chain_help.bin` (**722 / 722**, 343 noms d'attaques en Chaîne uniques, convertis en français demi-chasse propre).
 - Total actif : **5 281 chaînes françaises** (**`5 229`** structurées = **`20,99 %`** + `46` ARM9 + `6` OV1) sur **436 fichiers** reconstruits.

@@ -1,8 +1,8 @@
 {
   "buckets": {
     "dmst": {
-      "translated": 393,
-      "untranslated": 11968
+      "translated": 580,
+      "untranslated": 11781
     },
     "msb": {
       "translated": 477
@@ -21,8 +21,7 @@
     },
     "exec_strings": {
       "translated": 52,
-      "skipped": 29,
-      "untranslated": 1
+      "skipped": 30
     }
   },
   "residual_jp_in_fr": [],
@@ -44,12 +43,6 @@
       "file": "data/msg/MUESE3.mst",
       "translated": 0,
       "remaining": 341
-    },
-    {
-      "bucket": "dmst",
-      "file": "data/msg/NPC_msg.mst",
-      "translated": 0,
-      "remaining": 51
     },
     {
       "bucket": "dmst",
@@ -125,12 +118,6 @@
     },
     {
       "bucket": "dmst",
-      "file": "data/msg/Sraim.mst",
-      "translated": 0,
-      "remaining": 97
-    },
-    {
-      "bucket": "dmst",
       "file": "data/msg/tutorial.mst",
       "translated": 0,
       "remaining": 132
@@ -191,12 +178,6 @@
     },
     {
       "bucket": "dmst",
-      "file": "data/msg/world_010.mst",
-      "translated": 0,
-      "remaining": 39
-    },
-    {
-      "bucket": "dmst",
       "file": "data/msg/world_011.mst",
       "translated": 0,
       "remaining": 181
@@ -242,12 +223,6 @@
       "file": "data/item/item_help.bin",
       "translated": 0,
       "remaining": 1484
-    },
-    {
-      "bucket": "exec_strings",
-      "file": "arm9.bin",
-      "translated": 46,
-      "remaining": 1
     }
   ],
   "completed_files": [
@@ -268,8 +243,18 @@
     },
     {
       "bucket": "dmst",
+      "file": "data/msg/NPC_msg.mst",
+      "translated": 51
+    },
+    {
+      "bucket": "dmst",
       "file": "data/msg/PartyChat.mst",
       "translated": 1
+    },
+    {
+      "bucket": "dmst",
+      "file": "data/msg/Sraim.mst",
+      "translated": 97
     },
     {
       "bucket": "dmst",
@@ -280,6 +265,11 @@
       "bucket": "dmst",
       "file": "data/msg/world_000.mst",
       "translated": 180
+    },
+    {
+      "bucket": "dmst",
+      "file": "data/msg/world_010.mst",
+      "translated": 39
     },
     {
       "bucket": "msb",
@@ -2418,11 +2408,16 @@
     },
     {
       "bucket": "exec_strings",
+      "file": "arm9.bin",
+      "translated": 46
+    },
+    {
+      "bucket": "exec_strings",
       "file": "overlay_0001.bin",
       "translated": 6
     }
   ],
-  "completed_files_count": 434,
-  "untranslated_files_count": 37,
+  "completed_files_count": 438,
+  "untranslated_files_count": 33,
   "residual_jp_in_fr_count": 0
 }

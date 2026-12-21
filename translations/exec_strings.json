@@ -695,8 +695,8 @@
       ],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "skipped",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EDD4",
