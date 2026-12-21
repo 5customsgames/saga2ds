@@ -115,6 +115,12 @@ def main() -> None:
         rom.files[fid] = new_data
         bgd_replaced.append({"file": rel, "fid": fid, "size": len(new_data)})
 
+    # Inject French cel sprites (TEAM NAME -> ÉQUIPE)
+    cel_dir = ROOT / "fonts/cel_fr"
+    if (cel_dir / "t_name_m.NCGR").exists():
+        fid = ci["data/menu/cel/t_name_m.ncgr"]
+        rom.files[fid] = (cel_dir / "t_name_m.NCGR").read_bytes()
+
     rom.saveToFile(str(out_rom))
 
     rep["ov1_patched_strings"] = n_ov1

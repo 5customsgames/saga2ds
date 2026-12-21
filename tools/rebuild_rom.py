@@ -29,6 +29,48 @@ BIN_SPECS = {
     "data/chara/meatdic_race.bin": (4, 16),
 }
 
+# These 3 DNGC tables are rendered by a strict 2-byte Shift-JIS routine that drops
+# 1-byte ASCII bytes (< 0x80). EN localized them with 2-byte full-width ASCII too.
+FULLWIDTH_DNGC_FILES = {
+    "data/item/item_help.bin",
+    "data/item/chain_help.bin",
+    "data/item/item_chain_word.bin",
+}
+
+_ASCII_TO_FW: dict[str, str] = {
+    " ": "\u3000",
+    ".": "．", ",": "，", ":": "：", ";": "；", "!": "！", "?": "？",
+    "(": "（", ")": "）", "[": "［", "]": "］", "{": "｛", "}": "｝",
+    "'": "’", '"': "”", "-": "－", "+": "＋", "/": "／", "%": "％",
+    "&": "＆", "*": "＊", "=": "＝", "<": "＜", ">": "＞", "_": "＿",
+    "#": "＃", "~": "～",
+}
+for _c in range(ord("0"), ord("9") + 1):
+    _ASCII_TO_FW[chr(_c)] = chr(_c - ord("0") + 0xFF10)
+for _c in range(ord("A"), ord("Z") + 1):
+    _ASCII_TO_FW[chr(_c)] = chr(_c - ord("A") + 0xFF21)
+for _c in range(ord("a"), ord("z") + 1):
+    _ASCII_TO_FW[chr(_c)] = chr(_c - ord("a") + 0xFF41)
+
+
+def to_fullwidth_text(text: str) -> str:
+    """Convert printable ASCII chars to full-width 2-byte Shift-JIS, keeping \\n/\\p/0x85xx."""
+    out: list[str] = []
+    i = 0
+    n = len(text)
+    while i < n:
+        if text[i] == "\\" and i + 1 < n and text[i + 1] in ("n", "p", "r", "t"):
+            out.append(text[i : i + 2])
+            i += 2
+            continue
+        if text[i] == "%" and i + 1 < n and text[i + 1] in ("s", "d", "c", "u"):
+            out.append(text[i : i + 2])
+            i += 2
+            continue
+        out.append(_ASCII_TO_FW.get(text[i], text[i]))
+        i += 1
+    return "".join(out)
+
 
 def sha256_file(path: Path) -> str:
     h = hashlib.sha256()
@@ -182,7 +224,10 @@ def build_rom(
             for si in range(len(ent.strings)):
                 eid = f"dngc:{rel}:{ei:04d}:{si}"
                 if eid in id_map:
-                    ent.strings[si] = codec.encode_text(id_map[eid]["fr"])
+                    txt = id_map[eid]["fr"]
+                    if rel in FULLWIDTH_DNGC_FILES:
+                        txt = to_fullwidth_text(txt)
+                    ent.strings[si] = codec.encode_text(txt)
                     replaced_strings += 1
         rom.files[fid] = formats.build_dngc(ents)
         replaced_files.append(rel)
