@@ -409,14 +409,14 @@
       "pointer_address": "0x000014",
       "ja": "悪魔",
       "en": "Demon",
-      "fr": "",
+      "fr": "Démon",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0001",
@@ -425,14 +425,14 @@
       "pointer_address": "0x000018",
       "ja": "岩",
       "en": "Rock",
-      "fr": "",
+      "fr": "Rocher",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0002",
@@ -441,14 +441,14 @@
       "pointer_address": "0x00001C",
       "ja": "馬",
       "en": "Horse",
-      "fr": "",
+      "fr": "Cheval",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0003",
@@ -457,14 +457,14 @@
       "pointer_address": "0x000020",
       "ja": "狼男",
       "en": "Wolfman",
-      "fr": "",
+      "fr": "Loup-garou",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0004",
@@ -473,14 +473,14 @@
       "pointer_address": "0x000024",
       "ja": "鬼",
       "en": "Oni",
-      "fr": "",
+      "fr": "Oni",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0005",
@@ -489,14 +489,14 @@
       "pointer_address": "0x000028",
       "ja": "骸骨",
       "en": "Skeleton",
-      "fr": "",
+      "fr": "Squelette",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0006",
@@ -505,14 +505,14 @@
       "pointer_address": "0x00002C",
       "ja": "カエル",
       "en": "Frog",
-      "fr": "",
+      "fr": "Grenouille",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0007",
@@ -521,14 +521,14 @@
       "pointer_address": "0x000030",
       "ja": "カニ",
       "en": "Crab",
-      "fr": "",
+      "fr": "Crabe",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0008",
@@ -537,14 +537,14 @@
       "pointer_address": "0x000034",
       "ja": "亀",
       "en": "Turtle",
-      "fr": "",
+      "fr": "Tortue",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0009",
@@ -553,14 +553,14 @@
       "pointer_address": "0x000038",
       "ja": "木",
       "en": "Tree",
-      "fr": "",
+      "fr": "Arbre",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0010",
@@ -569,14 +569,14 @@
       "pointer_address": "0x00003C",
       "ja": "茸",
       "en": "Mushroom",
-      "fr": "",
+      "fr": "Champignon",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0011",
@@ -585,14 +585,14 @@
       "pointer_address": "0x000040",
       "ja": "キメラ",
       "en": "Chimera",
-      "fr": "",
+      "fr": "Chimère",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0012",
@@ -601,14 +601,14 @@
       "pointer_address": "0x000044",
       "ja": "恐竜",
       "en": "Dinosaur",
-      "fr": "",
+      "fr": "Dinosaure",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0013",
@@ -617,14 +617,14 @@
       "pointer_address": "0x000048",
       "ja": "蜘蛛",
       "en": "Spider",
-      "fr": "",
+      "fr": "Araignée",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0014",
@@ -633,14 +633,14 @@
       "pointer_address": "0x00004C",
       "ja": "剣",
       "en": "Sword",
-      "fr": "",
+      "fr": "Épée",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0015",
@@ -649,14 +649,14 @@
       "pointer_address": "0x000050",
       "ja": "甲虫",
       "en": "Beetle",
-      "fr": "",
+      "fr": "Scarabée",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0016",
@@ -665,14 +665,14 @@
       "pointer_address": "0x000054",
       "ja": "ゴーレム",
       "en": "Golem",
-      "fr": "",
+      "fr": "Golem",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0017",
@@ -681,14 +681,14 @@
       "pointer_address": "0x000058",
       "ja": "昆虫人間",
       "en": "Bugman",
-      "fr": "",
+      "fr": "Insectoïde",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0018",
@@ -697,14 +697,14 @@
       "pointer_address": "0x00005C",
       "ja": "魚",
       "en": "Fish",
-      "fr": "",
+      "fr": "Poisson",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0019",
@@ -713,14 +713,14 @@
       "pointer_address": "0x000060",
       "ja": "スライム",
       "en": "Slime",
-      "fr": "",
+      "fr": "Gluant",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0020",
@@ -729,14 +729,14 @@
       "pointer_address": "0x000064",
       "ja": "ゾンビ",
       "en": "Zombie",
-      "fr": "",
+      "fr": "Zombie",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0021",
@@ -745,14 +745,14 @@
       "pointer_address": "0x000068",
       "ja": "タコ",
       "en": "Octopus",
-      "fr": "",
+      "fr": "Pieuvre",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0022",
@@ -761,14 +761,14 @@
       "pointer_address": "0x00006C",
       "ja": "蝶",
       "en": "Butterfly",
-      "fr": "",
+      "fr": "Papillon",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0023",
@@ -777,14 +777,14 @@
       "pointer_address": "0x000070",
       "ja": "とかげ",
       "en": "Lizard",
-      "fr": "",
+      "fr": "Lézard",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0024",
@@ -793,14 +793,14 @@
       "pointer_address": "0x000074",
       "ja": "虎",
       "en": "Tiger",
-      "fr": "",
+      "fr": "Tigre",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0025",
@@ -809,14 +809,14 @@
       "pointer_address": "0x000078",
       "ja": "ドラゴン",
       "en": "Dragon",
-      "fr": "",
+      "fr": "Dragon",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0026",
@@ -825,14 +825,14 @@
       "pointer_address": "0x00007C",
       "ja": "鳥",
       "en": "Bird",
-      "fr": "",
+      "fr": "Oiseau",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0027",
@@ -841,14 +841,14 @@
       "pointer_address": "0x000080",
       "ja": "鳥人間",
       "en": "Birdman",
-      "fr": "",
+      "fr": "Homme-oiseau",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0028",
@@ -857,14 +857,14 @@
       "pointer_address": "0x000084",
       "ja": "花",
       "en": "Flower",
-      "fr": "",
+      "fr": "Fleur",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0029",
@@ -873,14 +873,14 @@
       "pointer_address": "0x000088",
       "ja": "蛇",
       "en": "Snake",
-      "fr": "",
+      "fr": "Serpent",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0030",
@@ -889,14 +889,14 @@
       "pointer_address": "0x00008C",
       "ja": "蛇女",
       "en": "Naga",
-      "fr": "",
+      "fr": "Naga",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0031",
@@ -905,14 +905,14 @@
       "pointer_address": "0x000090",
       "ja": "ミミズ",
       "en": "Worm",
-      "fr": "",
+      "fr": "Ver",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0032",
@@ -921,14 +921,14 @@
       "pointer_address": "0x000094",
       "ja": "目玉",
       "en": "Eyeball",
-      "fr": "",
+      "fr": "Œil",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0033",
@@ -937,14 +937,14 @@
       "pointer_address": "0x000098",
       "ja": "幽霊",
       "en": "Ghost",
-      "fr": "",
+      "fr": "Fantôme",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0034",
@@ -953,14 +953,14 @@
       "pointer_address": "0x00009C",
       "ja": "妖精",
       "en": "Fairy",
-      "fr": "",
+      "fr": "Fée",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0035",
@@ -969,14 +969,14 @@
       "pointer_address": "0x0000A0",
       "ja": "翼竜",
       "en": "Pterosaur",
-      "fr": "",
+      "fr": "Ptérosaure",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0036",
@@ -985,14 +985,14 @@
       "pointer_address": "0x0000A4",
       "ja": "ウイルス",
       "en": "Virus",
-      "fr": "",
+      "fr": "Virus",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0037",
@@ -1001,14 +1001,14 @@
       "pointer_address": "0x0000A8",
       "ja": "アメーバ",
       "en": "Amoeba",
-      "fr": "",
+      "fr": "Amibe",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0038",
@@ -1017,14 +1017,14 @@
       "pointer_address": "0x0000AC",
       "ja": "ボス",
       "en": "Boss",
-      "fr": "",
+      "fr": "Boss",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0039",
@@ -1033,14 +1033,14 @@
       "pointer_address": "0x0000B0",
       "ja": "人間",
       "en": "Human",
-      "fr": "",
+      "fr": "Humain",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0040",
@@ -1049,14 +1049,14 @@
       "pointer_address": "0x0000B4",
       "ja": "エスパー",
       "en": "Esper",
-      "fr": "",
+      "fr": "Ésper",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0041",
@@ -1065,14 +1065,14 @@
       "pointer_address": "0x0000B8",
       "ja": "メカ",
       "en": "Mecha",
-      "fr": "",
+      "fr": "Méca",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0042",
@@ -1081,14 +1081,14 @@
       "pointer_address": "0x0000BC",
       "ja": "神",
       "en": "God",
-      "fr": "",
+      "fr": "Dieu",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0043",
@@ -1097,14 +1097,14 @@
       "pointer_address": "0x0000C0",
       "ja": "ミューズ",
       "en": "Muse",
-      "fr": "",
+      "fr": "Muse",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     }
   ]
 }

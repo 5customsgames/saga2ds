@@ -1,5 +1,18 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 05 (lots 3 → 10) — 2026-12-21
+- Traduction complète et validation de **+1 184 nouvelles chaînes** (`1 731` structurées + `46` ARM9 + `6` Overlay 1 = **1 783 chaînes actives** sur **33 fichiers**) :
+  - **Lot 3** : `meatdic_race.bin` (44), `charamake_chara_help.bin`, `charamake_group_help.bin`, `mainevent_title.bin` (38), `memo_title.bin` (16), `volunteer_top_help.bin` (3).
+  - **Lot 4** : `map_ability_help.bin` (19), `map_ability_help_up.bin` (19), `moirai_chain_help.bin` (8), `moirai_help.bin` (9), `unique_help.bin` (12 non vides).
+  - **Lot 5** : `subevent_title.bin` (71 — correction du glyphe cassé `Bugyン` → `magistrat`), `subevent_title_close.bin` (71), `tutorial_main_help.bin` (12).
+  - **Lot 6** : `meatdic_race_help.bin` (44), `team_name_help.bin` (37).
+  - **Lot 7** : `world_000.mst` intégral (6 variantes raciales respectées).
+  - **Lot 8** : `LDS_msg.mst`, `PartyChat.mst`, `System_msg.mst` (terminologie Reliques harmonisée).
+  - **Lot 9** : `Apollon.mst` intégral, `Gimmick_msg.mst` intégral.
+  - **Lot 10** : adaptation du clavier de nommage **`overlay_0004.bin`** (layout latin).
+- ROM `work/build/saga2_fr_alpha05_lot10.nds` (`126 879 944` B, SHA-256 : `2A6B23B14AE1035483F51CE15ED03C9438306C8AD5081E334D1FB59F9428D383`).
+- Patch `patches/saga2_fr_alpha05_lot10.xdelta` (`48 760` B, vérifié bit-à-bit).
+
 ## Alpha 05 (lot 2) — 2026-12-21
 - Traduction complète de **100 % des fichiers `MSB` (`477 / 477`)** :
   - `data/msg/chara_type_name.msb` (76/76 — corrections des glyphes cassés du patch EN comme `Rônin` / `Ôgosho`)

@@ -9,12 +9,12 @@
       "pointer_address": "0x000050",
       "ja": "そうかんたんにわたしが倒せるかな？",
       "en": "You think you can defeat me so easily?",
-      "fr": "",
+      "fr": "Vous croyez pouvoir me vaincre si facilement ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0000:01",
@@ -23,12 +23,12 @@
       "pointer_address": "0x000058",
       "ja": "アポロン",
       "en": "Apollo",
-      "fr": "",
+      "fr": "Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0000:02",
@@ -37,12 +37,12 @@
       "pointer_address": "0x000060",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0001:00",
@@ -51,14 +51,14 @@
       "pointer_address": "0x000097",
       "ja": "このイージスの盾で、\\n君らの攻撃は防ぐぞ。",
       "en": "I am protected from your attacks \\nby this Aegis Shield.",
-      "fr": "",
+      "fr": "Ce Bouclier Égide me protège\\nde toutes vos attaques.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0001:01",
@@ -67,12 +67,12 @@
       "pointer_address": "0x00009F",
       "ja": "アポロン",
       "en": "Apollo",
-      "fr": "",
+      "fr": "Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0001:02",
@@ -81,12 +81,12 @@
       "pointer_address": "0x0000A7",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0002:00",
@@ -95,14 +95,14 @@
       "pointer_address": "0x0000E6",
       "ja": "わたしには、\\nひるいなき魔力が身についた。",
       "en": "I have acquired unparalleled magic power.",
-      "fr": "",
+      "fr": "J’ai acquis une puissance magique\\nsans égale.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0002:01",
@@ -111,12 +111,12 @@
       "pointer_address": "0x0000EE",
       "ja": "アポロン",
       "en": "Apollo",
-      "fr": "",
+      "fr": "Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0002:02",
@@ -125,12 +125,12 @@
       "pointer_address": "0x0000F6",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0003:00",
@@ -139,14 +139,14 @@
       "pointer_address": "0x000135",
       "ja": "正宗の切れ味を、\\n君らの体で味わうがいい！",
       "en": "I will savor the feel of Masamune going through your flesh!",
-      "fr": "",
+      "fr": "Goûtez donc au tranchant de\\nla Masamune !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0003:01",
@@ -155,12 +155,12 @@
       "pointer_address": "0x00013D",
       "ja": "アポロン",
       "en": "Apollo",
-      "fr": "",
+      "fr": "Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0003:02",
@@ -169,12 +169,12 @@
       "pointer_address": "0x000145",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0004:00",
@@ -183,12 +183,12 @@
       "pointer_address": "0x000184",
       "ja": "きたぞ、きたぞ！",
       "en": "Here it comes, here it comes!",
-      "fr": "",
+      "fr": "Le voilà, le voilà !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0004:01",
@@ -197,12 +197,12 @@
       "pointer_address": "0x00018C",
       "ja": "アポロン",
       "en": "Apollo",
-      "fr": "",
+      "fr": "Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0004:02",
@@ -211,12 +211,12 @@
       "pointer_address": "0x000194",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0005:00",
@@ -225,12 +225,12 @@
       "pointer_address": "0x0001B9",
       "ja": "では、そろそろいくか！",
       "en": "So, let's begin, shall we?",
-      "fr": "",
+      "fr": "Bien, commençons !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0005:01",
@@ -239,12 +239,12 @@
       "pointer_address": "0x0001C1",
       "ja": "アポロン",
       "en": "Apollo",
-      "fr": "",
+      "fr": "Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0005:02",
@@ -253,12 +253,12 @@
       "pointer_address": "0x0001C9",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0006:00",
@@ -267,14 +267,14 @@
       "pointer_address": "0x0001F4",
       "ja": "な、なんだ、これは！\\nわたしの体が！",
       "en": "Wh - what is this! \\pMy body...!",
-      "fr": "",
+      "fr": "Q-qu’est-ce que c’est ?!\\nMon corps… !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0006:01",
@@ -283,12 +283,12 @@
       "pointer_address": "0x0001FC",
       "ja": "アポロン",
       "en": "Apollo",
-      "fr": "",
+      "fr": "Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0006:02",
@@ -297,12 +297,12 @@
       "pointer_address": "0x000204",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0007:00",
@@ -311,12 +311,12 @@
       "pointer_address": "0x00023D",
       "ja": "何が起こったんだー！",
       "en": "What happened?!",
-      "fr": "",
+      "fr": "Qu’est-il arrivé ?!",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0007:01",
@@ -325,12 +325,12 @@
       "pointer_address": "0x000245",
       "ja": "アポロン",
       "en": "Apollo",
-      "fr": "",
+      "fr": "Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0007:02",
@@ -339,12 +339,12 @@
       "pointer_address": "0x00024D",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0008:00",
@@ -353,14 +353,14 @@
       "pointer_address": "0x000276",
       "ja": "お前の秘宝は \\n完全じゃないのさ！",
       "en": "It's because you don't have all the Relics!",
-      "fr": "",
+      "fr": "Tes Reliques sont\\nincomplètes !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0008:01",
@@ -369,14 +369,14 @@
       "pointer_address": "0x00027E",
       "ja": "あんたの秘宝は\\n完全じゃないのよ！",
       "en": "It's because you don't have all the Relics!",
-      "fr": "",
+      "fr": "Tes Reliques sont\\nincomplètes !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0008:02",
@@ -385,14 +385,14 @@
       "pointer_address": "0x000286",
       "ja": "アナタの秘宝は\\n完全じゃないのデス！",
       "en": "It is because you do not have all the Relics!",
-      "fr": "",
+      "fr": "VOS RELIQUES SONT\\nINCOMPLÈTES !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0008:03",
@@ -401,14 +401,14 @@
       "pointer_address": "0x00028E",
       "ja": "お前の秘宝は\\n完全じゃないのさ！",
       "en": "It's because you don't have all the Relics!",
-      "fr": "",
+      "fr": "Tes Reliques sont\\nincomplètes !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0008:04",
@@ -417,14 +417,14 @@
       "pointer_address": "0x000296",
       "ja": "お前の秘宝は\\n完全じゃない！",
       "en": "It because no have all Relics!",
-      "fr": "",
+      "fr": "Toi pas avoir\\ntoutes Reliques !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0008:05",
@@ -433,14 +433,14 @@
       "pointer_address": "0x00029E",
       "ja": "あなたの秘宝は\\n完全じゃないわ！",
       "en": "It's because you don't have all the Relics!",
-      "fr": "",
+      "fr": "Tes Reliques sont\\nincomplètes !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0008:06",
@@ -449,12 +449,12 @@
       "pointer_address": "0x0002A6",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0008:07",
@@ -463,12 +463,12 @@
       "pointer_address": "0x0002AE",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0009:00",
@@ -477,14 +477,14 @@
       "pointer_address": "0x000384",
       "ja": "く…そ……、はかったな\\n……大佐ー！！",
       "en": "Damn... you... you planned this...!\\p Colonel...!",
-      "fr": "",
+      "fr": "Malédiction…\\nColonel… tu m’as piégé !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0009:01",
@@ -493,12 +493,12 @@
       "pointer_address": "0x00038C",
       "ja": "アポロン",
       "en": "Apollo",
-      "fr": "",
+      "fr": "Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0009:02",
@@ -507,12 +507,12 @@
       "pointer_address": "0x000394",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0010:00",
@@ -521,12 +521,12 @@
       "pointer_address": "0x0003CF",
       "ja": "体が…くず……れる…",
       "en": "My body... it's falling... apart...",
-      "fr": "",
+      "fr": "Mon corps… se désagrège…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0010:01",
@@ -535,12 +535,12 @@
       "pointer_address": "0x0003D7",
       "ja": "アポロン",
       "en": "Apollo",
-      "fr": "",
+      "fr": "Apollon",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0010:02",
@@ -549,12 +549,12 @@
       "pointer_address": "0x0003DF",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0011:00",
@@ -563,14 +563,14 @@
       "pointer_address": "0x000408",
       "ja": "いかん！\\nアポロンが爆発するぞ！！",
       "en": "Oh no! \\pApollo is going to explode!!",
-      "fr": "",
+      "fr": "Malheur !\\nApollon va exploser !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0011:01",
@@ -579,12 +579,12 @@
       "pointer_address": "0x000410",
       "ja": "父親",
       "en": "Father",
-      "fr": "",
+      "fr": "Père",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0011:02",
@@ -593,12 +593,12 @@
       "pointer_address": "0x000418",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0012:00",
@@ -607,12 +607,12 @@
       "pointer_address": "0x00044B",
       "ja": "アポロンは爆発した！",
       "en": "Apollo exploded!",
-      "fr": "",
+      "fr": "Apollon a explosé !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0012:01",
@@ -621,12 +621,12 @@
       "pointer_address": "0x000453",
       "ja": "システムメッセージ",
       "en": "System message",
-      "fr": "",
+      "fr": "Message système",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0012:02",
@@ -635,12 +635,12 @@
       "pointer_address": "0x00045B",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0013:00",
@@ -649,14 +649,14 @@
       "pointer_address": "0x00048E",
       "ja": "(主人公名)！\\nあぶない！！",
       "en": "(主人公名)! \\pLook out!!",
-      "fr": "",
+      "fr": "(主人公名) !\\nAttention !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0013:01",
@@ -665,12 +665,12 @@
       "pointer_address": "0x000496",
       "ja": "父親",
       "en": "Father",
-      "fr": "",
+      "fr": "Père",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0013:02",
@@ -679,12 +679,12 @@
       "pointer_address": "0x00049E",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0014:00",
@@ -693,12 +693,12 @@
       "pointer_address": "0x0004C9",
       "ja": "ここに最後の秘宝がある！",
       "en": "We have the final Relic right here!",
-      "fr": "",
+      "fr": "La dernière Relique est là !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0014:01",
@@ -707,12 +707,12 @@
       "pointer_address": "0x0004D1",
       "ja": "ここに最後の秘宝があるわ！",
       "en": "We have the final Relic right here!",
-      "fr": "",
+      "fr": "La dernière Relique est là !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0014:02",
@@ -721,12 +721,12 @@
       "pointer_address": "0x0004D9",
       "ja": "ここに最後の秘宝がありマス！",
       "en": "We have the final Relic right here!",
-      "fr": "",
+      "fr": "LA DERNIÈRE RELIQUE EST ICI !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0014:03",
@@ -735,12 +735,12 @@
       "pointer_address": "0x0004E1",
       "ja": "ここに最後の秘宝がある！",
       "en": "We have the final Relic right here!",
-      "fr": "",
+      "fr": "La dernière Relique est là !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0014:04",
@@ -749,12 +749,12 @@
       "pointer_address": "0x0004E9",
       "ja": "ここに最後の秘宝がある！",
       "en": "We have final Relic!",
-      "fr": "",
+      "fr": "Dernière Relique être là !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0014:05",
@@ -763,12 +763,12 @@
       "pointer_address": "0x0004F1",
       "ja": "ここに最後の秘宝があるわ！",
       "en": "We have the final Relic right here!",
-      "fr": "",
+      "fr": "La dernière Relique est là !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0014:06",
@@ -777,12 +777,12 @@
       "pointer_address": "0x0004F9",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0014:07",
@@ -791,12 +791,12 @@
       "pointer_address": "0x000501",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0015:00",
@@ -805,14 +805,14 @@
       "pointer_address": "0x0005AC",
       "ja": "父親は(主人公名)を\\nかばってダメージ受けた。",
       "en": "Father covered (主人公名) \\nand took the damage.",
-      "fr": "",
+      "fr": "Père a protégé (主人公名)\\net encaissé les dégâts.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0015:01",
@@ -821,12 +821,12 @@
       "pointer_address": "0x0005B4",
       "ja": "システムメッセージ",
       "en": "System message",
-      "fr": "",
+      "fr": "Message système",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0015:02",
@@ -835,12 +835,12 @@
       "pointer_address": "0x0005BC",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0016:00",
@@ -849,12 +849,12 @@
       "pointer_address": "0x000607",
       "ja": "父親は倒れた。",
       "en": "Father collapsed.",
-      "fr": "",
+      "fr": "Père s’est effondré.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0016:01",
@@ -863,12 +863,12 @@
       "pointer_address": "0x00060F",
       "ja": "システムメッセージ",
       "en": "System message",
-      "fr": "",
+      "fr": "Message système",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Apollon.mst:0016:02",
@@ -877,12 +877,12 @@
       "pointer_address": "0x000617",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0000:00",
@@ -891,12 +891,12 @@
       "pointer_address": "0x0000B0",
       "ja": "閉じこめられた！！",
       "en": "We're locked in!!",
-      "fr": "",
+      "fr": "Nous sommes enfermés !!",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0001:00",
@@ -905,14 +905,14 @@
       "pointer_address": "0x0000CE",
       "ja": "おれたちを倒さないと\\n扉は開かないぜ！",
       "en": "You must beat us in battle,\\nor the door will not open!",
-      "fr": "",
+      "fr": "Battez-nous pour ouvrir\\ncette porte !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0002:00",
@@ -921,12 +921,12 @@
       "pointer_address": "0x000100",
       "ja": "お？　",
       "en": "Oh!",
-      "fr": "",
+      "fr": "Oh !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0003:00",
@@ -935,14 +935,14 @@
       "pointer_address": "0x000112",
       "ja": "新しいチャレンジャーだな！\\nよくここまで来れたな。",
       "en": "A new challenger!\\pYou've done well to make it here.",
-      "fr": "",
+      "fr": "Un nouveau challenger !\\nBravo d’être arrivé jusqu’ici.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0004:00",
@@ -951,14 +951,14 @@
       "pointer_address": "0x000150",
       "ja": "アシュラ様は強いぜ！\\nやめておいた方がいいんじゃねーか。",
       "en": "Lord Ashura is strong!\\pYou'd be smart to quit while you still can.",
-      "fr": "",
+      "fr": "Seigneur Ashura est redoutable !\\nTu devrais rebrousser chemin.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0005:00",
@@ -967,15 +967,15 @@
       "pointer_address": "0x000194",
       "ja": "それでも行くというなら、\\nまっ、がんばってくれい。\\pアシュラ様が最上階で待ってるはずだ。",
       "en": "If you still are set on going...\\pWell then.... try your best!\\pLord Ashura should be on the top floor.",
-      "fr": "",
+      "fr": "Si tu tiens vraiment à y aller…\\nbonne chance.\\pAshura t’attend au dernier étage.",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0006:00",
@@ -984,14 +984,14 @@
       "pointer_address": "0x0001F8",
       "ja": "どうした？\\nやっぱりこわくなったのか？",
       "en": "Why?\\pShouldn't you be scared?",
-      "fr": "",
+      "fr": "Alors ?\\nTu as pris peur ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0007:00",
@@ -1000,12 +1000,12 @@
       "pointer_address": "0x00022A",
       "ja": "おぉ、お前らか！",
       "en": "Wow, you guys!",
-      "fr": "",
+      "fr": "Oh, c’est vous !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0008:00",
@@ -1014,15 +1014,15 @@
       "pointer_address": "0x000246",
       "ja": "よくアシュラ様を倒せたなぁ。\\pこれで無益な戦いをしなくてすむぜ。\\nサンキュー！",
       "en": "You beat Ashura!\\pThanks to you there will be \\nno more pointless fighting.",
-      "fr": "",
+      "fr": "Vous avez vaincu Ashura !\\pFini les combats inutiles.\\nMerci !",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0009:00",
@@ -1031,12 +1031,12 @@
       "pointer_address": "0x0002A0",
       "ja": "かんしゃしてるぜ！",
       "en": "I'm grateful to you!",
-      "fr": "",
+      "fr": "Je vous en suis reconnaissant !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0010:00",
@@ -1045,12 +1045,12 @@
       "pointer_address": "0x0002BE",
       "ja": "ん？",
       "en": "Hm?",
-      "fr": "",
+      "fr": "Hm ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0011:00",
@@ -1059,12 +1059,12 @@
       "pointer_address": "0x0002CE",
       "ja": "誰だ、お前は！？",
       "en": "Who are you!?",
-      "fr": "",
+      "fr": "Qui es-tu ?!",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0012:00",
@@ -1073,14 +1073,14 @@
       "pointer_address": "0x0002EA",
       "ja": "さては侵入者だな！\\nそうなんだな！！",
       "en": "An intruder, then!",
-      "fr": "",
+      "fr": "Un intrus !\\nC’est ça !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0013:00",
@@ -1089,14 +1089,14 @@
       "pointer_address": "0x00031A",
       "ja": "フフフ…カギをかけさせてもらった！\\n侵入者は逃がさんぞ！！",
       "en": "Heheheh... I was given the key!\\pYou will not escape!",
-      "fr": "",
+      "fr": "Hé hé… j’ai verrouillé la porte !\\nPersonne ne s’échappe !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0014:00",
@@ -1105,12 +1105,12 @@
       "pointer_address": "0x000360",
       "ja": "カギが開いた！",
       "en": "The key opened it!",
-      "fr": "",
+      "fr": "La clé a ouvert la porte !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0015:00",
@@ -1119,12 +1119,12 @@
       "pointer_address": "0x00037A",
       "ja": "む？",
       "en": "Yeah?",
-      "fr": "",
+      "fr": "Hm ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0016:00",
@@ -1133,14 +1133,14 @@
       "pointer_address": "0x00038A",
       "ja": "ここは幹部の部屋じゃぞ。\\n下っぱが入ってきていいところではない。",
       "en": "This is the leaders' room.\\pUnderlings are prohibited from entering!",
-      "fr": "",
+      "fr": "C’est la salle des officiers.\\nInterdit aux sous-fifres !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0017:00",
@@ -1149,15 +1149,15 @@
       "pointer_address": "0x0003D6",
       "ja": "でもってワシがその幹部なんじゃぞ！\\pワシのことを知らないやつが\\nまだおったとはのう。",
       "en": "But... \\pHow can I lead people who \\ndon't even know about me?",
-      "fr": "",
+      "fr": "Et c’est moi l’officier !\\pComment ignorer un chef tel que moi ?",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0018:00",
@@ -1166,14 +1166,14 @@
       "pointer_address": "0x000436",
       "ja": "仕方ないのう。\\nワシのこわさを身をもって知るがいい。",
       "en": "It can't be helped.\\pYou'll learn the hard way \\nthat you have to fear me.",
-      "fr": "",
+      "fr": "Tant pis.\\nTu vas apprendre à me craindre.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0019:00",
@@ -1182,12 +1182,12 @@
       "pointer_address": "0x000476",
       "ja": "『牢屋のカギ』を手に入れた！",
       "en": "\"Jail Key\" obtained!",
-      "fr": "",
+      "fr": "« Clé du cachot » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0020:00",
@@ -1196,14 +1196,14 @@
       "pointer_address": "0x00049E",
       "ja": "この扉を開くには、\\nもっと秘宝が必要だ！",
       "en": "You need more Relics to open this door!",
-      "fr": "",
+      "fr": "Il faut plus de Reliques\\npour ouvrir cette porte !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0021:00",
@@ -1212,14 +1212,14 @@
       "pointer_address": "0x0004D2",
       "ja": "よし！\\nカイのもとへ急ごう！！",
       "en": "Good!\\pLet's hurry to Kai!!",
-      "fr": "",
+      "fr": "Allez !\\nAllons vite retrouver Kai !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0022:00",
@@ -1228,14 +1228,14 @@
       "pointer_address": "0x0004FC",
       "ja": "１つ目ゲット！\\n次へ急ごう！！",
       "en": "Got the first one!\\pLet's hurry to the next!!",
-      "fr": "",
+      "fr": "Et de la 1re !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0022:01",
@@ -1244,14 +1244,14 @@
       "pointer_address": "0x000504",
       "ja": "１つ目ゲット！\\n次へ急ぎましょう！！",
       "en": "Got the first one!\\pLet's hurry to the next!!",
-      "fr": "",
+      "fr": "Et de la 1re !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0022:02",
@@ -1260,14 +1260,14 @@
       "pointer_address": "0x00050C",
       "ja": "１つ目ゲット！\\n次へ急ぎマショウ！！",
       "en": "Got the first one!\\pLet us hurry to the next!!",
-      "fr": "",
+      "fr": "NUMÉRO 1 ACQUIS !\\nALLONS VITE À LA SUIVANTE !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0022:03",
@@ -1276,14 +1276,14 @@
       "pointer_address": "0x000514",
       "ja": "１つ目ゲット！\\n次へ急ごう！！",
       "en": "Got the first one!\\pLet's hurry to the next!!",
-      "fr": "",
+      "fr": "Et de la 1re !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0022:04",
@@ -1292,14 +1292,14 @@
       "pointer_address": "0x00051C",
       "ja": "１つ目ゲット！\\n次へ急ぐぞ！！",
       "en": "Got first one!\\pWe hurry to next!!",
-      "fr": "",
+      "fr": "Ça fait la 1re !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0022:05",
@@ -1308,14 +1308,14 @@
       "pointer_address": "0x000524",
       "ja": "１つ目ゲット！\\n次へ急ぐわよ！！",
       "en": "Got the first one!\\pHurry to the next!!",
-      "fr": "",
+      "fr": "Et de la 1re !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0023:00",
@@ -1324,14 +1324,14 @@
       "pointer_address": "0x0005F2",
       "ja": "２つ目ゲット！\\n次へ急ごう！！",
       "en": "Got the second one!\\pLet's hurry to the next!!",
-      "fr": "",
+      "fr": "Et de la 2e !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0023:01",
@@ -1340,14 +1340,14 @@
       "pointer_address": "0x0005FA",
       "ja": "２つ目ゲット！\\n次へ急ぎましょう！！",
       "en": "Got the second one!\\pLet's hurry to the next!!",
-      "fr": "",
+      "fr": "Et de la 2e !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0023:02",
@@ -1356,14 +1356,14 @@
       "pointer_address": "0x000602",
       "ja": "２つ目ゲット！\\n次へ急ぎマショウ！！",
       "en": "Got the second one!\\pLet us hurry to the next!!",
-      "fr": "",
+      "fr": "NUMÉRO 2 ACQUIS !\\nALLONS VITE À LA SUIVANTE !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0023:03",
@@ -1372,14 +1372,14 @@
       "pointer_address": "0x00060A",
       "ja": "２つ目ゲット！\\n次へ急ごう！！",
       "en": "Got the second one!\\pLet's hurry to the next!!",
-      "fr": "",
+      "fr": "Et de la 2e !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0023:04",
@@ -1388,14 +1388,14 @@
       "pointer_address": "0x000612",
       "ja": "２つ目ゲット！\\n次へ急ぐぞ！！",
       "en": "Got second one!\\pWe hurry to next!!",
-      "fr": "",
+      "fr": "Ça fait la 2e !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0023:05",
@@ -1404,14 +1404,14 @@
       "pointer_address": "0x00061A",
       "ja": "２つ目ゲット！\\n次へ急ぐわよ！！",
       "en": "Got the second one!\\pHurry to the next!!",
-      "fr": "",
+      "fr": "Et de la 2e !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0024:00",
@@ -1420,14 +1420,14 @@
       "pointer_address": "0x0006E8",
       "ja": "３つ目ゲット！\\n次へ急ごう！！",
       "en": "Got the third one!\\pLet's hurry to the next!!",
-      "fr": "",
+      "fr": "Et de la 3e !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0024:01",
@@ -1436,14 +1436,14 @@
       "pointer_address": "0x0006F0",
       "ja": "３つ目ゲット！\\n次へ急ぎましょう！！",
       "en": "Got the third one!\\pLet's hurry to the next!!",
-      "fr": "",
+      "fr": "Et de la 3e !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0024:02",
@@ -1452,14 +1452,14 @@
       "pointer_address": "0x0006F8",
       "ja": "３つ目ゲット！\\n次へ急ぎマショウ！！",
       "en": "Got the third one!\\pLet us hurry to the next!!",
-      "fr": "",
+      "fr": "NUMÉRO 3 ACQUIS !\\nALLONS VITE À LA SUIVANTE !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0024:03",
@@ -1468,14 +1468,14 @@
       "pointer_address": "0x000700",
       "ja": "３つ目ゲット！\\n次へ急ごう！！",
       "en": "Got the third one!\\pLet's hurry to the next!!",
-      "fr": "",
+      "fr": "Et de la 3e !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0024:04",
@@ -1484,14 +1484,14 @@
       "pointer_address": "0x000708",
       "ja": "３つ目ゲット！\\n次へ急ぐぞ！！",
       "en": "Got third one!\\pWe hurry to next!!",
-      "fr": "",
+      "fr": "Ça fait la 3e !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0024:05",
@@ -1500,14 +1500,14 @@
       "pointer_address": "0x000710",
       "ja": "３つ目ゲット！\\n次へ急ぐわよ！！",
       "en": "Got the third one!\\pHurry to the next!!",
-      "fr": "",
+      "fr": "Et de la 3e !\\nAllons vite à la suivante !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0025:00",
@@ -1516,14 +1516,14 @@
       "pointer_address": "0x0007DE",
       "ja": "これで４つ目！\\n急ごう！！",
       "en": "Got the fourth one!\\pLet's hurry!!",
-      "fr": "",
+      "fr": "Et de la 4e !\\nDépêchons-nous !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0025:01",
@@ -1532,14 +1532,14 @@
       "pointer_address": "0x0007E6",
       "ja": "これで４つ目！\\n急ぎましょう！！",
       "en": "Got the fourth one!\\pLet's hurry!!",
-      "fr": "",
+      "fr": "Et de la 4e !\\nDépêchons-nous !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0025:02",
@@ -1548,14 +1548,14 @@
       "pointer_address": "0x0007EE",
       "ja": "これで４つ目！\\n急ぎマショウ！！",
       "en": "Got the fourth one!\\pLet us hurry!!",
-      "fr": "",
+      "fr": "NUMÉRO 4 ACQUIS !\\nDÉPÊCHONS-NOUS !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0025:03",
@@ -1564,14 +1564,14 @@
       "pointer_address": "0x0007F6",
       "ja": "これで４つ目！\\n急ごう！！",
       "en": "Got the fourth one!\\pLet's hurry!!",
-      "fr": "",
+      "fr": "Et de la 4e !\\nDépêchons-nous !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0025:04",
@@ -1580,14 +1580,14 @@
       "pointer_address": "0x0007FE",
       "ja": "これで４つ目！\\n急ぐぞ！！",
       "en": "Got fourth one!\\pWe hurry!!",
-      "fr": "",
+      "fr": "Ça fait la 4e !\\nDépêchons-nous !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0025:05",
@@ -1596,14 +1596,14 @@
       "pointer_address": "0x000806",
       "ja": "これで４つ目！\\n急ぐわよ！！",
       "en": "Got the fourth one!\\pHurry!!",
-      "fr": "",
+      "fr": "Et de la 4e !\\nDépêchons-nous !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0026:00",
@@ -1612,14 +1612,14 @@
       "pointer_address": "0x0008BC",
       "ja": "これで５つ目！\\n急ごう！！",
       "en": "Here's the fifth one!\\pLet's hurry!!",
-      "fr": "",
+      "fr": "Et de la 5e !\\nDépêchons-nous !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0026:01",
@@ -1628,14 +1628,14 @@
       "pointer_address": "0x0008C4",
       "ja": "これで５つ目！\\n急ぎましょう！！",
       "en": "Here's the fifth one!\\pLet's hurry!!",
-      "fr": "",
+      "fr": "Et de la 5e !\\nDépêchons-nous !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0026:02",
@@ -1644,14 +1644,14 @@
       "pointer_address": "0x0008CC",
       "ja": "これで５つ目！\\n急ぎマショウ！！",
       "en": "Here is the fifth one!\\pLet us hurry!!",
-      "fr": "",
+      "fr": "NUMÉRO 5 ACQUIS !\\nDÉPÊCHONS-NOUS !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0026:03",
@@ -1660,14 +1660,14 @@
       "pointer_address": "0x0008D4",
       "ja": "これで５つ目！\\n急ごう！！",
       "en": "Here's the fifth one!\\pLet's hurry!!",
-      "fr": "",
+      "fr": "Et de la 5e !\\nDépêchons-nous !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0026:04",
@@ -1676,14 +1676,14 @@
       "pointer_address": "0x0008DC",
       "ja": "これで５つ目！\\n急ぐぞ！！",
       "en": "That, fifth one!\\pWe hurry!!",
-      "fr": "",
+      "fr": "Ça fait la 5e !\\nDépêchons-nous !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0026:05",
@@ -1692,14 +1692,14 @@
       "pointer_address": "0x0008E4",
       "ja": "これで５つ目！\\n急ぐわよ！！",
       "en": "Here's the fifth one!\\pHurry!!",
-      "fr": "",
+      "fr": "Et de la 5e !\\nDépêchons-nous !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0027:00",
@@ -1708,14 +1708,14 @@
       "pointer_address": "0x00099A",
       "ja": "これで６つ目！\\nあとは頭の中だけだ。",
       "en": "Here's the sixth one!\\pAll that's left is inside her head.",
-      "fr": "",
+      "fr": "Et de la 6e !\\nPlus qu’à aller dans sa tête.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0027:01",
@@ -1724,14 +1724,14 @@
       "pointer_address": "0x0009A2",
       "ja": "これで６つ目！\\nあとは頭の中だけね。",
       "en": "Here's the sixth one!\\pAll that's left is inside her head.",
-      "fr": "",
+      "fr": "Et de la 6e !\\nPlus qu’à aller dans sa tête.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0027:02",
@@ -1740,14 +1740,14 @@
       "pointer_address": "0x0009AA",
       "ja": "これで６つ目！\\nあとは頭の中だけデス。",
       "en": "Here is the sixth one!\\pAll that is left is inside her head.",
-      "fr": "",
+      "fr": "NUMÉRO 6 ACQUIS !\\nPLUS QU’À ALLER DANS SA TÊTE.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0027:03",
@@ -1756,14 +1756,14 @@
       "pointer_address": "0x0009B2",
       "ja": "これで６つ目！\\nあとは頭の中だけだね。",
       "en": "Here's the sixth one!\\pAll that's left is inside her head.",
-      "fr": "",
+      "fr": "Et de la 6e !\\nPlus qu’à aller dans sa tête.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0027:04",
@@ -1772,14 +1772,14 @@
       "pointer_address": "0x0009BA",
       "ja": "これで６つ目！\\nあとは頭の中だけだ。",
       "en": "That, sixth one!\\pOnly Kai's head left to go.",
-      "fr": "",
+      "fr": "Ça fait la 6e !\\nPlus qu’à aller dans sa tête.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0027:05",
@@ -1788,14 +1788,14 @@
       "pointer_address": "0x0009C2",
       "ja": "これで６つ目！\\nあとは頭の中だけね。",
       "en": "Here's the sixth one!\\pAll that's left is inside her head.",
-      "fr": "",
+      "fr": "Et de la 6e !\\nPlus qu’à aller dans sa tête.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0028:00",
@@ -1804,14 +1804,14 @@
       "pointer_address": "0x000AAA",
       "ja": "これで全部だ！\\n外へ戻ろう！！",
       "en": "Here's the last of them!\\pLet's go back outside!!",
-      "fr": "",
+      "fr": "Et de la dernière !\\nRetournons dehors !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0028:01",
@@ -1820,14 +1820,14 @@
       "pointer_address": "0x000AB2",
       "ja": "これで全部ね！\\n外へ戻りましょう！！",
       "en": "Here's the last of them!\\pWe should go back outside!!",
-      "fr": "",
+      "fr": "Et de la dernière !\\nRetournons dehors !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0028:02",
@@ -1836,14 +1836,14 @@
       "pointer_address": "0x000ABA",
       "ja": "これで全部デス！\\n外へ戻りマショウ！！",
       "en": "Here is the last of them!\\pLet us go back outside!!",
-      "fr": "",
+      "fr": "NUMÉRO 7 ACQUIS !\\nRETOURNONS DEHORS !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0028:03",
@@ -1852,14 +1852,14 @@
       "pointer_address": "0x000AC2",
       "ja": "これで全部だ！\\n外へ戻ろう！！",
       "en": "Here's the last of them!\\pLet's go back outside!!",
-      "fr": "",
+      "fr": "Et de la dernière !\\nRetournons dehors !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0028:04",
@@ -1868,14 +1868,14 @@
       "pointer_address": "0x000ACA",
       "ja": "これで全部だな！\\n外へ戻るぞ！！",
       "en": "That, last one!\\pWe go back outside!!",
-      "fr": "",
+      "fr": "Ça fait la dernière !\\nRetournons dehors !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0028:05",
@@ -1884,14 +1884,14 @@
       "pointer_address": "0x000AD2",
       "ja": "これで全部ね！\\n外へ戻りましょう！！",
       "en": "Here's the last of them!\\pWe should go back outside!!",
-      "fr": "",
+      "fr": "Et de la dernière !\\nRetournons dehors !!",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0029:00",
@@ -1900,12 +1900,12 @@
       "pointer_address": "0x000BA8",
       "ja": "入れない！",
       "en": "Can't enter!",
-      "fr": "",
+      "fr": "Entrée impossible !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0030:00",
@@ -1914,12 +1914,12 @@
       "pointer_address": "0x000BBE",
       "ja": "扉が開く！",
       "en": "The door opens!",
-      "fr": "",
+      "fr": "La porte s’ouvre !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0031:00",
@@ -1928,12 +1928,12 @@
       "pointer_address": "0x000BD4",
       "ja": "カギがかかっている。",
       "en": "It's locked.",
-      "fr": "",
+      "fr": "C’est verrouillé.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0032:00",
@@ -1942,14 +1942,14 @@
       "pointer_address": "0x000BF4",
       "ja": "我らを倒さねば\\nふすまは開かぬぞ！",
       "en": "The fusuma will not open if you do not defeat us!",
-      "fr": "",
+      "fr": "Le fusuma ne s’ouvrira\\nqu’après notre défaite !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0033:00",
@@ -1958,12 +1958,12 @@
       "pointer_address": "0x000C22",
       "ja": "エ…モ…ノ……",
       "en": "P...r...e...y.......",
-      "fr": "",
+      "fr": "P…r…o…i…e…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0034:00",
@@ -1972,14 +1972,14 @@
       "pointer_address": "0x000C3C",
       "ja": "おれたちを倒さないと\\n扉は開かないよ。",
       "en": "The door won't open if you do not defeat us.",
-      "fr": "",
+      "fr": "La porte ne s’ouvrira pas\\nsans nous vaincre.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0035:00",
@@ -1988,12 +1988,12 @@
       "pointer_address": "0x000C6E",
       "ja": "いくぞー！",
       "en": "Let's go!!",
-      "fr": "",
+      "fr": "En avant !!",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0036:00",
@@ -2002,12 +2002,12 @@
       "pointer_address": "0x000C84",
       "ja": "まだ終わってないぞ！",
       "en": "It's not over yet!",
-      "fr": "",
+      "fr": "Ce n’est pas fini !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0037:00",
@@ -2016,12 +2016,12 @@
       "pointer_address": "0x000CA4",
       "ja": "まだ終わってはおらぬぞ！",
       "en": "This isn't the end yet!",
-      "fr": "",
+      "fr": "Ce n’est pas encore terminé !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0038:00",
@@ -2030,12 +2030,12 @@
       "pointer_address": "0x000CC8",
       "ja": "こっちにもいるよ！",
       "en": "Over here!",
-      "fr": "",
+      "fr": "Par ici !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0039:00",
@@ -2044,12 +2044,12 @@
       "pointer_address": "0x000CE6",
       "ja": "こっちにもいるよ！",
       "en": "Over here!",
-      "fr": "",
+      "fr": "Par ici !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Gimmick_msg.mst:0040:00",
@@ -2058,14 +2058,14 @@
       "pointer_address": "0x000D04",
       "ja": "１曲１ケロです。\\nききますか？",
       "en": "One tune is 1 Kero.\\nCare to listen?",
-      "fr": "",
+      "fr": "1 Kero le morceau.\\nVoulez-vous écouter ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0000:00",
@@ -2074,14 +2074,14 @@
       "pointer_address": "0x00002C",
       "ja": "気をつけて！\\nそっちに行ったわ！",
       "en": "Be careful! \\pIt's coming over here!",
-      "fr": "",
+      "fr": "Attention !\\nIl arrive droit sur toi !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0000:01",
@@ -2090,12 +2090,12 @@
       "pointer_address": "0x000034",
       "ja": "女神",
       "en": "Goddess",
-      "fr": "",
+      "fr": "Déesse",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0000:02",
@@ -2104,12 +2104,12 @@
       "pointer_address": "0x00003C",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0001:00",
@@ -2118,12 +2118,12 @@
       "pointer_address": "0x00006D",
       "ja": "やったか！",
       "en": "We did it!",
-      "fr": "",
+      "fr": "On l’a eu !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0001:01",
@@ -2132,12 +2132,12 @@
       "pointer_address": "0x000075",
       "ja": "やったの！？",
       "en": "We did it!",
-      "fr": "",
+      "fr": "On l’a eu ?!",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0001:02",
@@ -2146,12 +2146,12 @@
       "pointer_address": "0x00007D",
       "ja": "やりマシタカ！",
       "en": "We did it!",
-      "fr": "",
+      "fr": "VICTOIRE ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0001:03",
@@ -2160,12 +2160,12 @@
       "pointer_address": "0x000085",
       "ja": "やったか！",
       "en": "We did it!",
-      "fr": "",
+      "fr": "On l’a eu !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0001:04",
@@ -2174,12 +2174,12 @@
       "pointer_address": "0x00008D",
       "ja": "やったか！",
       "en": "We did it!",
-      "fr": "",
+      "fr": "On l’a eu !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0001:05",
@@ -2188,12 +2188,12 @@
       "pointer_address": "0x000095",
       "ja": "やったの！？",
       "en": "We did it!",
-      "fr": "",
+      "fr": "On l’a eu ?!",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0001:06",
@@ -2202,12 +2202,12 @@
       "pointer_address": "0x00009D",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0001:07",
@@ -2216,12 +2216,12 @@
       "pointer_address": "0x0000A5",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0002:00",
@@ -2230,12 +2230,12 @@
       "pointer_address": "0x0000FC",
       "ja": "………！？",
       "en": "...!?",
-      "fr": "",
+      "fr": "… !?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0002:01",
@@ -2244,12 +2244,12 @@
       "pointer_address": "0x000104",
       "ja": "………！？",
       "en": "...!?",
-      "fr": "",
+      "fr": "… !?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0002:02",
@@ -2258,12 +2258,12 @@
       "pointer_address": "0x00010C",
       "ja": "………！？",
       "en": "...!?",
-      "fr": "",
+      "fr": "… !?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0002:03",
@@ -2272,12 +2272,12 @@
       "pointer_address": "0x000114",
       "ja": "………！？",
       "en": "...!?",
-      "fr": "",
+      "fr": "… !?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0002:04",
@@ -2286,12 +2286,12 @@
       "pointer_address": "0x00011C",
       "ja": "………！？",
       "en": "...!?",
-      "fr": "",
+      "fr": "… !?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0002:05",
@@ -2300,12 +2300,12 @@
       "pointer_address": "0x000124",
       "ja": "………！？",
       "en": "...!?",
-      "fr": "",
+      "fr": "… !?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0002:06",
@@ -2314,12 +2314,12 @@
       "pointer_address": "0x00012C",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0002:07",
@@ -2328,12 +2328,12 @@
       "pointer_address": "0x000134",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0003:00",
@@ -2342,12 +2342,12 @@
       "pointer_address": "0x000183",
       "ja": "いけない！",
       "en": "This is bad!",
-      "fr": "",
+      "fr": "Oh non !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0003:01",
@@ -2356,12 +2356,12 @@
       "pointer_address": "0x00018B",
       "ja": "女神",
       "en": "Goddess",
-      "fr": "",
+      "fr": "Déesse",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0003:02",
@@ -2370,12 +2370,12 @@
       "pointer_address": "0x000193",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0004:00",
@@ -2384,12 +2384,12 @@
       "pointer_address": "0x0001AE",
       "ja": "わたしにかまわず攻撃しなさい！",
       "en": "Go ahead, \\nattack me!",
-      "fr": "",
+      "fr": "Ne vous souciez pas de moi, attaquez !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0004:01",
@@ -2398,12 +2398,12 @@
       "pointer_address": "0x0001B6",
       "ja": "女神",
       "en": "Goddess",
-      "fr": "",
+      "fr": "Déesse",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0004:02",
@@ -2412,12 +2412,12 @@
       "pointer_address": "0x0001BE",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0005:00",
@@ -2426,12 +2426,12 @@
       "pointer_address": "0x0001ED",
       "ja": "この光は…しまった…！",
       "en": "What is this light...? \\pOh no...!",
-      "fr": "",
+      "fr": "Cette lumière… malheur !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0005:01",
@@ -2440,12 +2440,12 @@
       "pointer_address": "0x0001F5",
       "ja": "女神",
       "en": "Goddess",
-      "fr": "",
+      "fr": "Déesse",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0005:02",
@@ -2454,12 +2454,12 @@
       "pointer_address": "0x0001FD",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0006:00",
@@ -2468,12 +2468,12 @@
       "pointer_address": "0x000224",
       "ja": "間に合わなかったわ…！",
       "en": "It wasn't good enough...!",
-      "fr": "",
+      "fr": "Nous n’avons pas été assez rapides… !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0006:01",
@@ -2482,12 +2482,12 @@
       "pointer_address": "0x00022C",
       "ja": "女神",
       "en": "Goddess",
-      "fr": "",
+      "fr": "Déesse",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0006:02",
@@ -2496,12 +2496,12 @@
       "pointer_address": "0x000234",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0007:00",
@@ -2510,14 +2510,14 @@
       "pointer_address": "0x00025B",
       "ja": "力をためて攻撃するつもりよ！\\nダメージをあたえて止めて！",
       "en": "It's going to attack with built up power! \\pStop hitting it!",
-      "fr": "",
+      "fr": "Il concentre son énergie !\\nArrêtez-le avant qu’il ne frappe !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0007:01",
@@ -2526,12 +2526,12 @@
       "pointer_address": "0x000263",
       "ja": "女神",
       "en": "Goddess",
-      "fr": "",
+      "fr": "Déesse",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/LDS_msg.mst:0007:02",
@@ -2540,12 +2540,12 @@
       "pointer_address": "0x00026B",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/MUESE1.mst:0000:00",
@@ -23065,7 +23065,7 @@
       "pointer_address": "0x000010",
       "ja": "新たなイベントが発生しました。\\pＸボタンを押すと、会話に参加していない\\n仲間たちが話す様子を\\p見ることができます。\\pこれは、チーム称号によって、\\n会話やイベント中に発生することがある\\p新たなイベントとなります。\\pイベントによっては、\\nトレジャーポイントが追加されたり、\\pアイテムが入手できる場合がありますので、\\nチーム称号を変えて、\\pどんなイベントがあるのかを\\n探してみてください。\\pそれでは、Ｘボタンを押して、\\n仲間たちの様子を見てみましょう。",
       "en": "A new event occurred! \\pPress X and see what the \\nparty members are talking about. \\pDepending on the team title, conversations\\nmay cause new events. \\pThese can add treasure points with new items, \\nso pay attention  to your team title. \\pWell... press X to see what the \\nparty members  are saying!",
-      "fr": "",
+      "fr": "Un nouvel événement est disponible.\\pAppuyez sur X pour écouter les\\nconversations de vos compagnons.\\pSelon votre titre d’équipe,\\nde nouveaux événements peuvent\\papparaître et débloquer des trésors\\nou des objets rares.\\pPensez à changer de titre d’équipe\\npour tous les découvrir !\\pAppuyez sur X pour écouter\\nvos compagnons.",
       "control_codes": [
         "\\p",
         "\\n",
@@ -23084,8 +23084,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/Sraim.mst:0000:00",
@@ -129472,12 +129472,12 @@
       "pointer_address": "0x0000B0",
       "ja": "カイが仲間になった",
       "en": "Kai joined the team!",
-      "fr": "",
+      "fr": "Kai rejoint l’équipe !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0001:00",
@@ -129486,12 +129486,12 @@
       "pointer_address": "0x0000CE",
       "ja": "覆面が仲間になった",
       "en": "Mask joined the team!",
-      "fr": "",
+      "fr": "Masqué rejoint l’équipe !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0002:00",
@@ -129500,12 +129500,12 @@
       "pointer_address": "0x0000EC",
       "ja": "覆面の装備を取り戻した",
       "en": "Found Mask's equipment!",
-      "fr": "",
+      "fr": "Équipement de Masqué retrouvé !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0003:00",
@@ -129514,12 +129514,12 @@
       "pointer_address": "0x00010E",
       "ja": "『ちいさくなーれ』を手に入れた！",
       "en": "\"Become Small!\" obtained!",
-      "fr": "",
+      "fr": "« Rétrécis ! » obtenu !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0004:00",
@@ -129528,12 +129528,12 @@
       "pointer_address": "0x00013A",
       "ja": "『ちいさくなーれ』を使った！",
       "en": "\"Become Small!\" used!",
-      "fr": "",
+      "fr": "« Rétrécis ! » utilisé !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0005:00",
@@ -129542,12 +129542,12 @@
       "pointer_address": "0x000162",
       "ja": "リンが仲間になった",
       "en": "Lin joined the team!",
-      "fr": "",
+      "fr": "Lin rejoint l’équipe !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0006:00",
@@ -129556,12 +129556,12 @@
       "pointer_address": "0x000180",
       "ja": "父親が仲間になった",
       "en": "Father joined the team!",
-      "fr": "",
+      "fr": "Père rejoint l’équipe !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0007:00",
@@ -129570,12 +129570,12 @@
       "pointer_address": "0x00019E",
       "ja": "お玉が仲間になった",
       "en": "Otama joined the team!",
-      "fr": "",
+      "fr": "Otama rejoint l’équipe !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0008:00",
@@ -129584,12 +129584,12 @@
       "pointer_address": "0x0001BC",
       "ja": "ローニンが仲間になった",
       "en": "Ronin joined the team!",
-      "fr": "",
+      "fr": "Rônin rejoint l’équipe !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0009:00",
@@ -129598,12 +129598,12 @@
       "pointer_address": "0x0001DE",
       "ja": "女神が仲間になった",
       "en": "Goddess joined the team!",
-      "fr": "",
+      "fr": "La Déesse rejoint l’équipe !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0010:00",
@@ -129612,14 +129612,14 @@
       "pointer_address": "0x0001FC",
       "ja": "へい、いらっしゃい！\\n今日は何のご用で。",
       "en": "Welcome! \\pWhat are you having today?",
-      "fr": "",
+      "fr": "Bienvenue !\\nQue puis-je faire pour vous ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0011:00",
@@ -129628,12 +129628,12 @@
       "pointer_address": "0x000230",
       "ja": "旅の宿屋へようこそ！",
       "en": "Welcome to the Traveler's Inn!",
-      "fr": "",
+      "fr": "Bienvenue à l’Auberge du Voyageur !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0012:00",
@@ -129642,14 +129642,14 @@
       "pointer_address": "0x000250",
       "ja": "いらっしゃい！\\n今日は何のご用で。",
       "en": "Welcome! \\pWhat'll it be?",
-      "fr": "",
+      "fr": "Bienvenue !\\nQue désirez-vous ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0013:00",
@@ -129658,14 +129658,14 @@
       "pointer_address": "0x00027E",
       "ja": "１曲１ケロです。\\n聞きますか？",
       "en": "1 coin 1 play.\\pCare to listen?",
-      "fr": "",
+      "fr": "1 Kero le morceau.\\nVoulez-vous écouter ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0014:00",
@@ -129674,12 +129674,12 @@
       "pointer_address": "0x0002A8",
       "ja": "秘宝『精霊の鏡』を手に入れた！",
       "en": "Relic \"Spirit Mirror\" obtained!",
-      "fr": "",
+      "fr": "Relique « Miroir des Esprits » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0015:00",
@@ -129688,12 +129688,12 @@
       "pointer_address": "0x0002D2",
       "ja": "秘宝『不死鳥の瞳』を手に入れた！",
       "en": "Relic \"Phoenix Eye\" obtained!",
-      "fr": "",
+      "fr": "Relique « Œil du Phénix » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0016:00",
@@ -129702,12 +129702,12 @@
       "pointer_address": "0x0002FE",
       "ja": "秘宝『奇跡の羅針盤』を手に入れた！",
       "en": "Relic \"Miracle Compass\" obtained!",
-      "fr": "",
+      "fr": "Relique « Boussole miraculeuse » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0017:00",
@@ -129716,12 +129716,12 @@
       "pointer_address": "0x00032C",
       "ja": "秘宝『太陽の松明』を手に入れた！",
       "en": "Relic \"Solar Torch\" obtained!",
-      "fr": "",
+      "fr": "Relique « Torche solaire » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0018:00",
@@ -129730,12 +129730,12 @@
       "pointer_address": "0x000358",
       "ja": "秘宝『風の道標』を手に入れた！",
       "en": "Relic \"Wind Vane\" obtained!",
-      "fr": "",
+      "fr": "Relique « Girouette des Vents » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0019:00",
@@ -129744,12 +129744,12 @@
       "pointer_address": "0x000382",
       "ja": "秘宝『犬神の像』を手に入れた！",
       "en": "Relic \"Inugami Statue\" obtained!",
-      "fr": "",
+      "fr": "Relique « Statue d’Inugami » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0020:00",
@@ -129758,12 +129758,12 @@
       "pointer_address": "0x0003AC",
       "ja": "秘宝『イージスの盾』を手に入れた！",
       "en": "Relic \"Aegis Shield\" obtained!",
-      "fr": "",
+      "fr": "Relique « Bouclier Égide » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0021:00",
@@ -129772,12 +129772,12 @@
       "pointer_address": "0x0003DA",
       "ja": "秘宝『月兎の耳』を手に入れた！",
       "en": "Relic \"Moon Rabbit Ears\" obtained!",
-      "fr": "",
+      "fr": "Relique « Oreilles du Lapin lunaire » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0022:00",
@@ -129786,12 +129786,12 @@
       "pointer_address": "0x000404",
       "ja": "秘宝『竜の角笛』を手に入れた！",
       "en": "Relic \"Dragon Horn\" obtained!",
-      "fr": "",
+      "fr": "Relique « Cor du Dragon » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0023:00",
@@ -129800,12 +129800,12 @@
       "pointer_address": "0x00042E",
       "ja": "秘宝『力のマギ』を手に入れた！",
       "en": "Relic \"Strength Magi\" obtained!",
-      "fr": "",
+      "fr": "Relique « Cristal de Force » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0024:00",
@@ -129814,12 +129814,12 @@
       "pointer_address": "0x000458",
       "ja": "秘宝『素早さのマギ』を手に入れた！",
       "en": "Relic \"Agility Magi\" obtained!",
-      "fr": "",
+      "fr": "Relique « Cristal de Célérité » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0025:00",
@@ -129828,12 +129828,12 @@
       "pointer_address": "0x000486",
       "ja": "秘宝『魔力のマギ』を手に入れた！",
       "en": "Relic \"Magic Power Magi\" obtained!",
-      "fr": "",
+      "fr": "Relique « Cristal d’Éther » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0026:00",
@@ -129842,12 +129842,12 @@
       "pointer_address": "0x0004B2",
       "ja": "秘宝『稲妻のマギ』を手に入れた！",
       "en": "Relic \"Lightning Magi\" obtained!",
-      "fr": "",
+      "fr": "Relique « Cristal de Foudre » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0027:00",
@@ -129856,12 +129856,12 @@
       "pointer_address": "0x0004DE",
       "ja": "秘宝『毒のマギ』を手に入れた！",
       "en": "Relic \"Poison Magi\" obtained!",
-      "fr": "",
+      "fr": "Relique « Cristal de Poison » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0028:00",
@@ -129870,12 +129870,12 @@
       "pointer_address": "0x000508",
       "ja": "秘宝『氷のマギ』を手に入れた！",
       "en": "Relic \"Ice Magi\" obtained!",
-      "fr": "",
+      "fr": "Relique « Cristal de Glace » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0029:00",
@@ -129884,12 +129884,12 @@
       "pointer_address": "0x000532",
       "ja": "秘宝『炎のマギ』を手に入れた！",
       "en": "Relic \"Flame Magi\" obtained!",
-      "fr": "",
+      "fr": "Relique « Cristal de Feu » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0030:00",
@@ -129898,12 +129898,12 @@
       "pointer_address": "0x00055C",
       "ja": "連携が使えるようになった",
       "en": "Now able to use links!",
-      "fr": "",
+      "fr": "Vous pouvez désormais utiliser les Chaînes !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0031:00",
@@ -129912,12 +129912,12 @@
       "pointer_address": "0x000580",
       "ja": "『ダイヤの結晶』を手に入れた！",
       "en": "\"Diamond Crystal\" obtained!",
-      "fr": "",
+      "fr": "« Cristal de Carreau » obtenu !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0032:00",
@@ -129926,12 +129926,12 @@
       "pointer_address": "0x0005AA",
       "ja": "『ハイポーション』を手に入れた！",
       "en": "\"High Potion\" obtained!",
-      "fr": "",
+      "fr": "« Potion supérieure » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0033:00",
@@ -129940,12 +129940,12 @@
       "pointer_address": "0x0005D6",
       "ja": "『クローバーの結晶』を手に入れた！",
       "en": "\"Clover Crystal\" obtained!",
-      "fr": "",
+      "fr": "« Cristal de Trèfle » obtenu !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0034:00",
@@ -129954,12 +129954,12 @@
       "pointer_address": "0x000604",
       "ja": "削除メッセージ",
       "en": "deleted message",
-      "fr": "",
+      "fr": "message supprimé",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0035:00",
@@ -129968,12 +129968,12 @@
       "pointer_address": "0x00061E",
       "ja": "『ハートの結晶』を手に入れた！",
       "en": "\"Heart Crystal\" obtained!",
-      "fr": "",
+      "fr": "« Cristal de Cœur » obtenu !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0036:00",
@@ -129982,12 +129982,12 @@
       "pointer_address": "0x000648",
       "ja": "『スペードの結晶』を手に入れた！",
       "en": "\"Spade Crystal\" obtained!",
-      "fr": "",
+      "fr": "« Cristal de Pique » obtenu !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0037:00",
@@ -129996,12 +129996,12 @@
       "pointer_address": "0x000674",
       "ja": "新たなトレジャーポイントが追加された",
       "en": "New treasure point added",
-      "fr": "",
+      "fr": "Nouveau point de trésor ajouté !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0038:00",
@@ -130010,14 +130010,14 @@
       "pointer_address": "0x0006A4",
       "ja": "店はめちゃくちゃにされちまったが、\\n何か買っていくかい？",
       "en": "The shops were destroyed, \\ndid you want to buy something from me?",
-      "fr": "",
+      "fr": "Ma boutique a été saccagée,\\nmais voulez-vous acheter quelque chose ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0039:00",
@@ -130026,12 +130026,12 @@
       "pointer_address": "0x0006E8",
       "ja": "ウラニアが帰っていった。",
       "en": "Urania went home.",
-      "fr": "",
+      "fr": "Urania est rentrée chez elle.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/System_msg.mst:0040:00",
@@ -130040,12 +130040,12 @@
       "pointer_address": "0x00070C",
       "ja": "持ち物がいっぱいだ",
       "en": "Inventory is full",
-      "fr": "",
+      "fr": "L’inventaire est plein.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/tutorial.mst:0000:00",
@@ -132174,12 +132174,12 @@
       "pointer_address": "0x0000A4",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0001:00",
@@ -132298,12 +132298,12 @@
       "pointer_address": "0x00010B",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0002:00",
@@ -132344,12 +132344,12 @@
       "pointer_address": "0x0001E2",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0003:00",
@@ -132388,12 +132388,12 @@
       "pointer_address": "0x000251",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0004:00",
@@ -132402,12 +132402,12 @@
       "pointer_address": "0x000280",
       "ja": "なんだよ…ねむいよ…",
       "en": "What...?\\pI'm tired...",
-      "fr": "",
+      "fr": "Quoi… ? Je dors encore…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0004:01",
@@ -132416,12 +132416,12 @@
       "pointer_address": "0x000288",
       "ja": "なに…ねむいよ…",
       "en": "What is it...?\\pI'm tired...",
-      "fr": "",
+      "fr": "Quoi… ? J’ai sommeil…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0004:02",
@@ -132430,12 +132430,12 @@
       "pointer_address": "0x000290",
       "ja": "ナンデスカ…ねむいデス…",
       "en": "What is it...?\\pI am tired...",
-      "fr": "",
+      "fr": "QUOI… ? MODE VEILLE…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0004:03",
@@ -132444,12 +132444,12 @@
       "pointer_address": "0x000298",
       "ja": "なに…ねむいよ…",
       "en": "What...?\\pI'm tired...",
-      "fr": "",
+      "fr": "Quoi… ? J’ai sommeil…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0004:04",
@@ -132458,12 +132458,12 @@
       "pointer_address": "0x0002A0",
       "ja": "なんだよ…ねむい…",
       "en": "What... me sleepy...",
-      "fr": "",
+      "fr": "Quoi… ? Moi dodo…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0004:05",
@@ -132472,12 +132472,12 @@
       "pointer_address": "0x0002A8",
       "ja": "なに…ねむいわ…",
       "en": "What is it...?\\nI'm tired...",
-      "fr": "",
+      "fr": "Quoi… ? J’ai sommeil…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0004:06",
@@ -132486,12 +132486,12 @@
       "pointer_address": "0x0002B0",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0004:07",
@@ -132500,12 +132500,12 @@
       "pointer_address": "0x0002B8",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0005:00",
@@ -132514,12 +132514,12 @@
       "pointer_address": "0x000339",
       "ja": "(主人公名)、よく聞け！",
       "en": "(主人公名), listen up!",
-      "fr": "",
+      "fr": "(主人公名), écoute-moi bien !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0005:01",
@@ -132528,12 +132528,12 @@
       "pointer_address": "0x000341",
       "ja": "父親",
       "en": "Father",
-      "fr": "",
+      "fr": "Père",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0005:02",
@@ -132542,12 +132542,12 @@
       "pointer_address": "0x000349",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0006:00",
@@ -132556,14 +132556,14 @@
       "pointer_address": "0x000370",
       "ja": "これは誰にも渡してはいかんぞ。\\nいいな？",
       "en": "Guard this with your life.\\pUnderstand?",
-      "fr": "",
+      "fr": "Ne donne ceci à personne.\\nC’est compris ?",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0006:01",
@@ -132572,12 +132572,12 @@
       "pointer_address": "0x000378",
       "ja": "父親",
       "en": "Father",
-      "fr": "",
+      "fr": "Père",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0006:02",
@@ -132586,12 +132586,12 @@
       "pointer_address": "0x000380",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0007:00",
@@ -132600,12 +132600,12 @@
       "pointer_address": "0x0003B9",
       "ja": "またどっかいっちゃうの？",
       "en": "Are you going away again?",
-      "fr": "",
+      "fr": "Tu repars déjà ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0007:01",
@@ -132614,12 +132614,12 @@
       "pointer_address": "0x0003C1",
       "ja": "またどっかいっちゃうの？",
       "en": "Are you going away again?",
-      "fr": "",
+      "fr": "Tu repars déjà ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0007:02",
@@ -132628,12 +132628,12 @@
       "pointer_address": "0x0003C9",
       "ja": "またドッカいくんデスカ？",
       "en": "Are you going somewhere again?",
-      "fr": "",
+      "fr": "VOUS REPARTEZ ENCORE ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0007:03",
@@ -132642,12 +132642,12 @@
       "pointer_address": "0x0003D1",
       "ja": "またどっかいくの？",
       "en": "Are you going away again?",
-      "fr": "",
+      "fr": "Tu repars déjà ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0007:04",
@@ -132656,12 +132656,12 @@
       "pointer_address": "0x0003D9",
       "ja": "またどっかいくの？",
       "en": "Why, Dad go away again?",
-      "fr": "",
+      "fr": "Papa repart déjà ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0007:05",
@@ -132670,12 +132670,12 @@
       "pointer_address": "0x0003E1",
       "ja": "またどっかいくの？",
       "en": "Are you going away again?",
-      "fr": "",
+      "fr": "Tu repars déjà ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0007:06",
@@ -132684,12 +132684,12 @@
       "pointer_address": "0x0003E9",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0007:07",
@@ -132698,12 +132698,12 @@
       "pointer_address": "0x0003F1",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0008:00",
@@ -132712,14 +132712,14 @@
       "pointer_address": "0x000482",
       "ja": "ああ。\\n母さんを頼むぞ。",
       "en": "Yep, please take care of your \\nmother while I'm gone.",
-      "fr": "",
+      "fr": "Oui.\\nPrends soin de ta mère.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0008:01",
@@ -132728,12 +132728,12 @@
       "pointer_address": "0x00048A",
       "ja": "父親",
       "en": "Father",
-      "fr": "",
+      "fr": "Père",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0008:02",
@@ -132742,12 +132742,12 @@
       "pointer_address": "0x000492",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0009:00",
@@ -132756,12 +132756,12 @@
       "pointer_address": "0x0004BB",
       "ja": "ウン…はやくかえってきて…",
       "en": "Yeah... come back soon...",
-      "fr": "",
+      "fr": "Ouais… reviens vite…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0009:01",
@@ -132770,12 +132770,12 @@
       "pointer_address": "0x0004C3",
       "ja": "ウン…はやくかえってきて…",
       "en": "Yeah... come back soon...",
-      "fr": "",
+      "fr": "Oui… reviens vite…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0009:02",
@@ -132784,12 +132784,12 @@
       "pointer_address": "0x0004CB",
       "ja": "ハイ…はやくかえってきてクダサイ…",
       "en": "Yeah... come back soon...",
-      "fr": "",
+      "fr": "BIEN… REVENEZ VITE…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0009:03",
@@ -132798,12 +132798,12 @@
       "pointer_address": "0x0004D3",
       "ja": "ウン…はやくかえってきて…",
       "en": "Yeah... come back soon...",
-      "fr": "",
+      "fr": "Oui… reviens vite…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0009:04",
@@ -132812,12 +132812,12 @@
       "pointer_address": "0x0004DB",
       "ja": "ウン…はやくかえってきて…",
       "en": "O-kay... come back soon...",
-      "fr": "",
+      "fr": "D’accord… reviens vite…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0009:05",
@@ -132826,12 +132826,12 @@
       "pointer_address": "0x0004E3",
       "ja": "ウン…はやくかえってきて…",
       "en": "Yeah... come back soon...",
-      "fr": "",
+      "fr": "Oui… reviens vite…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0009:06",
@@ -132840,12 +132840,12 @@
       "pointer_address": "0x0004EB",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0009:07",
@@ -132854,12 +132854,12 @@
       "pointer_address": "0x0004F3",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0010:00",
@@ -132868,14 +132868,14 @@
       "pointer_address": "0x0005AA",
       "ja": "…わかった。\\n元気でいろよ。",
       "en": "...Sure thing.\\pCheer up, kiddo.",
-      "fr": "",
+      "fr": "…Promis.\\nSois fort.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0010:01",
@@ -132884,12 +132884,12 @@
       "pointer_address": "0x0005B2",
       "ja": "父親",
       "en": "Father",
-      "fr": "",
+      "fr": "Père",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0010:02",
@@ -132898,12 +132898,12 @@
       "pointer_address": "0x0005BA",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0011:00",
@@ -132912,15 +132912,15 @@
       "pointer_address": "0x0005E7",
       "ja": "なんで父さんって、\\nいっつもまどからでてくんだろう？\\pこれ、なんだろう……？",
       "en": "Why does Dad always leave through the window?\\pAnd what is this thing...?",
-      "fr": "",
+      "fr": "Pourquoi papa sort toujours\\npar la fenêtre ?\\pEt qu’est-ce que c’est que ça… ?",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0011:01",
@@ -132929,15 +132929,15 @@
       "pointer_address": "0x0005EF",
       "ja": "なんで父さんって、\\nいっつもまどからでてくんだろう？\\pこれ、なんだろう……？",
       "en": "Why does Dad always leave through the window?\\pAnd what is this thing...?",
-      "fr": "",
+      "fr": "Pourquoi papa sort toujours\\npar la fenêtre ?\\pEt qu’est-ce que c’est… ?",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0011:02",
@@ -132946,15 +132946,15 @@
       "pointer_address": "0x0005F7",
       "ja": "なんで父サンって、\\nいっつもまどからでてくんデショウ？\\pこれ、なんデショウ……？",
       "en": "Why does Dad always leave through the window?\\pAnd what is this thing...?",
-      "fr": "",
+      "fr": "POURQUOI PÈRE SORT-IL PAR\\nLA FENÊTRE ?\\pET QUEL EST CET OBJET… ?",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0011:03",
@@ -132963,15 +132963,15 @@
       "pointer_address": "0x0005FF",
       "ja": "なんで父さんって、\\nいっつもまどからでてくんだろう？\\pこれ、なんだろう……？",
       "en": "Why does Dad always leave through the window?\\pAnd what is this thing...?",
-      "fr": "",
+      "fr": "Pourquoi papa sort toujours\\npar la fenêtre ?\\pEt qu’est-ce que c’est… ?",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0011:04",
@@ -132980,15 +132980,15 @@
       "pointer_address": "0x000607",
       "ja": "なんで父さんって、\\nいっつもまどからでてくんだ？\\pこれ、なんだろう……？",
       "en": "Why Dad always leave through window?\\pAnd what this thing...?",
-      "fr": "",
+      "fr": "Pourquoi papa sort par fenêtre ?\\pEt quoi être ça… ?",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0011:05",
@@ -132997,15 +132997,15 @@
       "pointer_address": "0x00060F",
       "ja": "なんで父さんって、\\nいっつもまどからでてくのかな？\\pこれ、なんだろう……？",
       "en": "Why does Dad always leave through the window?\\pAnd what is this thing...?",
-      "fr": "",
+      "fr": "Pourquoi papa sort toujours\\npar la fenêtre ?\\pEt qu’est-ce que c’est… ?",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0011:06",
@@ -133014,12 +133014,12 @@
       "pointer_address": "0x000617",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0011:07",
@@ -133028,12 +133028,12 @@
       "pointer_address": "0x00061F",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0012:00",
@@ -133042,12 +133042,12 @@
       "pointer_address": "0x0007F8",
       "ja": "母さん…あの…",
       "en": "Mom... um...",
-      "fr": "",
+      "fr": "Maman… dis…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0012:01",
@@ -133056,12 +133056,12 @@
       "pointer_address": "0x000800",
       "ja": "母さん…あの…",
       "en": "Mom... um...",
-      "fr": "",
+      "fr": "Maman… dis…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0012:02",
@@ -133070,12 +133070,12 @@
       "pointer_address": "0x000808",
       "ja": "母サン…アノ…",
       "en": "Pardon me, Mother.",
-      "fr": "",
+      "fr": "MÈRE… PARDON…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0012:03",
@@ -133084,12 +133084,12 @@
       "pointer_address": "0x000810",
       "ja": "母さん…あの…",
       "en": "Mom... um...",
-      "fr": "",
+      "fr": "Maman… dis…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0012:04",
@@ -133098,12 +133098,12 @@
       "pointer_address": "0x000818",
       "ja": "母さん…あの…",
       "en": "Mom... uh...",
-      "fr": "",
+      "fr": "Maman… euh…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0012:05",
@@ -133112,12 +133112,12 @@
       "pointer_address": "0x000820",
       "ja": "母さん…あの…",
       "en": "Mom... um...",
-      "fr": "",
+      "fr": "Maman… dis…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0012:06",
@@ -133126,12 +133126,12 @@
       "pointer_address": "0x000828",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0012:07",
@@ -133140,12 +133140,12 @@
       "pointer_address": "0x000830",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0013:00",
@@ -133154,12 +133154,12 @@
       "pointer_address": "0x000897",
       "ja": "なあに？",
       "en": "Yes dear?",
-      "fr": "",
+      "fr": "Oui, mon trésor ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0013:01",
@@ -133168,12 +133168,12 @@
       "pointer_address": "0x00089F",
       "ja": "母親",
       "en": "Mother",
-      "fr": "",
+      "fr": "Mère",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0013:02",
@@ -133182,12 +133182,12 @@
       "pointer_address": "0x0008A7",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0014:00",
@@ -133196,14 +133196,14 @@
       "pointer_address": "0x0008C0",
       "ja": "言いたいことは、\\nはっきり言いなさい。",
       "en": "What's on your mind?\\pYou can tell your mother!",
-      "fr": "",
+      "fr": "Dis-moi franchement\\nce que tu as sur le cœur.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0014:01",
@@ -133212,12 +133212,12 @@
       "pointer_address": "0x0008C8",
       "ja": "母親",
       "en": "Mother",
-      "fr": "",
+      "fr": "Mère",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0014:02",
@@ -133226,12 +133226,12 @@
       "pointer_address": "0x0008D0",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0015:00",
@@ -133240,12 +133240,12 @@
       "pointer_address": "0x000907",
       "ja": "父さん…父さんを探しに行きたいんだ。",
       "en": "It's Dad... I want to look for Dad.",
-      "fr": "",
+      "fr": "Papa… je veux partir à sa recherche.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0015:01",
@@ -133254,12 +133254,12 @@
       "pointer_address": "0x00090F",
       "ja": "父さん…父さんを探しに行きたいの。",
       "en": "It's Dad... I want to look for Dad.",
-      "fr": "",
+      "fr": "Papa… je veux partir à sa recherche.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0015:02",
@@ -133268,12 +133268,12 @@
       "pointer_address": "0x000917",
       "ja": "父サン…父サンを探しに行きたいんデス。",
       "en": "It is Dad... I want to look for Dad.",
-      "fr": "",
+      "fr": "JE VEUX RETROUVER PÈRE.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0015:03",
@@ -133282,12 +133282,12 @@
       "pointer_address": "0x00091F",
       "ja": "父さん…父さんを探しに行きたいんだ。",
       "en": "It's Dad... I want to look for Dad.",
-      "fr": "",
+      "fr": "Papa… je veux partir à sa recherche.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0015:04",
@@ -133296,12 +133296,12 @@
       "pointer_address": "0x000927",
       "ja": "父さん…父さんを探しに行きたいんだ。",
       "en": "It Dad... me want to look for Dad.",
-      "fr": "",
+      "fr": "Papa… moi vouloir chercher papa.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0015:05",
@@ -133310,12 +133310,12 @@
       "pointer_address": "0x00092F",
       "ja": "父さん…父さんを探しに行きたいわ。",
       "en": "It's Dad... I want to look for Dad.",
-      "fr": "",
+      "fr": "Papa… je veux partir à sa recherche.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0015:06",
@@ -133324,12 +133324,12 @@
       "pointer_address": "0x000937",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0015:07",
@@ -133338,12 +133338,12 @@
       "pointer_address": "0x00093F",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0016:00",
@@ -133352,12 +133352,12 @@
       "pointer_address": "0x000A28",
       "ja": "そう…",
       "en": "Oh...",
-      "fr": "",
+      "fr": "Oh…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0016:01",
@@ -133366,12 +133366,12 @@
       "pointer_address": "0x000A30",
       "ja": "母親",
       "en": "Mother",
-      "fr": "",
+      "fr": "Mère",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0016:02",
@@ -133380,12 +133380,12 @@
       "pointer_address": "0x000A38",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0017:00",
@@ -133394,12 +133394,12 @@
       "pointer_address": "0x000A4F",
       "ja": "いつか、この日が来ると思ってましたよ。",
       "en": "I knew this day would eventually come.",
-      "fr": "",
+      "fr": "Je savais que ce jour finirait par arriver.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0017:01",
@@ -133408,12 +133408,12 @@
       "pointer_address": "0x000A57",
       "ja": "母親",
       "en": "Mother",
-      "fr": "",
+      "fr": "Mère",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0017:02",
@@ -133422,12 +133422,12 @@
       "pointer_address": "0x000A5F",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0018:00",
@@ -133436,12 +133436,12 @@
       "pointer_address": "0x000A96",
       "ja": "お前も父さんに似て冒険好きだから。",
       "en": "You have your father's \\nadventurous spirit after all.",
-      "fr": "",
+      "fr": "Tu as l’esprit d’aventure de ton père.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0018:01",
@@ -133450,12 +133450,12 @@
       "pointer_address": "0x000A9E",
       "ja": "母親",
       "en": "Mother",
-      "fr": "",
+      "fr": "Mère",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0018:02",
@@ -133464,12 +133464,12 @@
       "pointer_address": "0x000AA6",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0019:00",
@@ -133478,12 +133478,12 @@
       "pointer_address": "0x000AD9",
       "ja": "でも、母さんのことも心配なんだ。",
       "en": "I'm worried about you though...",
-      "fr": "",
+      "fr": "Mais je m’inquiète pour toi, maman.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0019:01",
@@ -133492,12 +133492,12 @@
       "pointer_address": "0x000AE1",
       "ja": "でも母さんのことも心配なの。",
       "en": "I'm worried about you though...",
-      "fr": "",
+      "fr": "Mais je m’inquiète pour toi, maman.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0019:02",
@@ -133506,12 +133506,12 @@
       "pointer_address": "0x000AE9",
       "ja": "でも母サンのことも心配なんデス。",
       "en": "I am worried about you though...",
-      "fr": "",
+      "fr": "MAIS JE M’INQUIÈTE POUR VOUS.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0019:03",
@@ -133520,12 +133520,12 @@
       "pointer_address": "0x000AF1",
       "ja": "でも母さんのことも心配なんだ。",
       "en": "I'm worried about you though...",
-      "fr": "",
+      "fr": "Mais je m’inquiète pour toi, maman.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0019:04",
@@ -133534,12 +133534,12 @@
       "pointer_address": "0x000AF9",
       "ja": "でも母さんのことも心配だ。",
       "en": "Me worry about you though...",
-      "fr": "",
+      "fr": "Mais moi inquiet pour maman.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0019:05",
@@ -133548,12 +133548,12 @@
       "pointer_address": "0x000B01",
       "ja": "でも母さんのことも心配よ。",
       "en": "I'm worried about you though...",
-      "fr": "",
+      "fr": "Mais je m’inquiète pour toi, maman.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0019:06",
@@ -133562,12 +133562,12 @@
       "pointer_address": "0x000B09",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0019:07",
@@ -133576,12 +133576,12 @@
       "pointer_address": "0x000B11",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0020:00",
@@ -133590,12 +133590,12 @@
       "pointer_address": "0x000BD2",
       "ja": "一人っきりで大丈夫？",
       "en": "Will you be okay here all by yourself?",
-      "fr": "",
+      "fr": "Tu iras bien toute seule ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0020:01",
@@ -133604,12 +133604,12 @@
       "pointer_address": "0x000BDA",
       "ja": "一人っきりで大丈夫？",
       "en": "Will you be okay here all by yourself?",
-      "fr": "",
+      "fr": "Tu iras bien toute seule ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0020:02",
@@ -133618,12 +133618,12 @@
       "pointer_address": "0x000BE2",
       "ja": "一人っきりで大丈夫デスか？",
       "en": "Will you be okay here all by yourself?",
-      "fr": "",
+      "fr": "IREZ-VOUS BIEN SEULE ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0020:03",
@@ -133632,12 +133632,12 @@
       "pointer_address": "0x000BEA",
       "ja": "一人っきりで大丈夫？",
       "en": "Will you be okay here all by yourself?",
-      "fr": "",
+      "fr": "Tu iras bien toute seule ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0020:04",
@@ -133646,12 +133646,12 @@
       "pointer_address": "0x000BF2",
       "ja": "一人っきりで大丈夫か？",
       "en": "Mom o-kay by Mom-self?",
-      "fr": "",
+      "fr": "Maman va bien toute seule ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0020:05",
@@ -133660,12 +133660,12 @@
       "pointer_address": "0x000BFA",
       "ja": "一人っきりで大丈夫？",
       "en": "Will you be okay here all by yourself?",
-      "fr": "",
+      "fr": "Tu iras bien toute seule ?",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0020:06",
@@ -133674,12 +133674,12 @@
       "pointer_address": "0x000C02",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0020:07",
@@ -133688,12 +133688,12 @@
       "pointer_address": "0x000C0A",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0021:00",
@@ -133702,7 +133702,7 @@
       "pointer_address": "0x000C9D",
       "ja": "まあ。\\pいつから母さんのことを\\n心配してくれるような\\p立派な子になったのかしら。",
       "en": "Goodness!\\pI didn't know I had such a fine child.\\pSo thoughtful of your mother...",
-      "fr": "",
+      "fr": "Oh là là !\\pDepuis quand es-tu devenu\\nsi attentionné envers ta mère ?",
       "control_codes": [
         "\\p",
         "\\n",
@@ -133710,8 +133710,8 @@
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0021:01",
@@ -133720,12 +133720,12 @@
       "pointer_address": "0x000CA5",
       "ja": "母親",
       "en": "Mother",
-      "fr": "",
+      "fr": "Mère",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0021:02",
@@ -133734,12 +133734,12 @@
       "pointer_address": "0x000CAD",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0022:00",
@@ -133748,15 +133748,15 @@
       "pointer_address": "0x000D0E",
       "ja": "わたしのことより、お前の方が\\nよほど心配ですよ。\\p父さんみたいにすぐ無茶をするから。",
       "en": "You should be more worried about yourself.\\pYou're as rash as your father.",
-      "fr": "",
+      "fr": "C’est plutôt pour toi que je m’inquiète.\\pTu es aussi téméraire que ton père.",
       "control_codes": [
         "\\n",
         "\\p"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0022:01",
@@ -133765,12 +133765,12 @@
       "pointer_address": "0x000D16",
       "ja": "母親",
       "en": "Mother",
-      "fr": "",
+      "fr": "Mère",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0022:02",
@@ -133779,12 +133779,12 @@
       "pointer_address": "0x000D1E",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0023:00",
@@ -133793,12 +133793,12 @@
       "pointer_address": "0x000D83",
       "ja": "…",
       "en": "...",
-      "fr": "",
+      "fr": "…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0023:01",
@@ -133807,12 +133807,12 @@
       "pointer_address": "0x000D8B",
       "ja": "…",
       "en": "...",
-      "fr": "",
+      "fr": "…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0023:02",
@@ -133821,12 +133821,12 @@
       "pointer_address": "0x000D93",
       "ja": "…",
       "en": "...",
-      "fr": "",
+      "fr": "…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0023:03",
@@ -133835,12 +133835,12 @@
       "pointer_address": "0x000D9B",
       "ja": "…",
       "en": "...",
-      "fr": "",
+      "fr": "…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0023:04",
@@ -133849,12 +133849,12 @@
       "pointer_address": "0x000DA3",
       "ja": "…",
       "en": "...",
-      "fr": "",
+      "fr": "…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0023:05",
@@ -133863,12 +133863,12 @@
       "pointer_address": "0x000DAB",
       "ja": "…",
       "en": "...",
-      "fr": "",
+      "fr": "…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0023:06",
@@ -133877,12 +133877,12 @@
       "pointer_address": "0x000DB3",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0023:07",
@@ -133891,12 +133891,12 @@
       "pointer_address": "0x000DBB",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0024:00",
@@ -133905,12 +133905,12 @@
       "pointer_address": "0x000DDA",
       "ja": "…行ってきなさい。",
       "en": "...Get going.",
-      "fr": "",
+      "fr": "…Va, mon enfant.",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0024:01",
@@ -133919,12 +133919,12 @@
       "pointer_address": "0x000DE2",
       "ja": "母親",
       "en": "Mother",
-      "fr": "",
+      "fr": "Mère",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0024:02",
@@ -133933,12 +133933,12 @@
       "pointer_address": "0x000DEA",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0025:00",
@@ -133947,12 +133947,12 @@
       "pointer_address": "0x000E0D",
       "ja": "ウン…",
       "en": "Okay...",
-      "fr": "",
+      "fr": "Oui…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0025:01",
@@ -133961,12 +133961,12 @@
       "pointer_address": "0x000E15",
       "ja": "ウン…",
       "en": "Okay...",
-      "fr": "",
+      "fr": "Oui…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0025:02",
@@ -133975,12 +133975,12 @@
       "pointer_address": "0x000E1D",
       "ja": "ハイ…",
       "en": "Alright...",
-      "fr": "",
+      "fr": "BIEN…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0025:03",
@@ -133989,12 +133989,12 @@
       "pointer_address": "0x000E25",
       "ja": "ウン…",
       "en": "Okay...",
-      "fr": "",
+      "fr": "Oui…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0025:04",
@@ -134003,12 +134003,12 @@
       "pointer_address": "0x000E2D",
       "ja": "ウン…",
       "en": "O-kay...",
-      "fr": "",
+      "fr": "D’accord…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0025:05",
@@ -134017,12 +134017,12 @@
       "pointer_address": "0x000E35",
       "ja": "ハイ…",
       "en": "Alright...",
-      "fr": "",
+      "fr": "Oui…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0025:06",
@@ -134031,12 +134031,12 @@
       "pointer_address": "0x000E3D",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0025:07",
@@ -134045,12 +134045,12 @@
       "pointer_address": "0x000E45",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0026:00",
@@ -134059,14 +134059,14 @@
       "pointer_address": "0x000E7C",
       "ja": "母さんは元気だって、\\n父さんに伝えてちょうだい。",
       "en": "Tell your father that I'm doing well.",
-      "fr": "",
+      "fr": "Dis à ton père que\\nje vais très bien.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0026:01",
@@ -134075,12 +134075,12 @@
       "pointer_address": "0x000E84",
       "ja": "母親",
       "en": "Mother",
-      "fr": "",
+      "fr": "Mère",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0026:02",
@@ -134089,12 +134089,12 @@
       "pointer_address": "0x000E8C",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0027:00",
@@ -134103,12 +134103,12 @@
       "pointer_address": "0x000ECD",
       "ja": "ウン…",
       "en": "Yeah...",
-      "fr": "",
+      "fr": "Ouais…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0027:01",
@@ -134117,12 +134117,12 @@
       "pointer_address": "0x000ED5",
       "ja": "ウン…",
       "en": "Yeah...",
-      "fr": "",
+      "fr": "Oui…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0027:02",
@@ -134131,12 +134131,12 @@
       "pointer_address": "0x000EDD",
       "ja": "ハイ…",
       "en": "Yes...",
-      "fr": "",
+      "fr": "OUI…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0027:03",
@@ -134145,12 +134145,12 @@
       "pointer_address": "0x000EE5",
       "ja": "ウン…",
       "en": "Yeah...",
-      "fr": "",
+      "fr": "Oui…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0027:04",
@@ -134159,12 +134159,12 @@
       "pointer_address": "0x000EED",
       "ja": "ウン…",
       "en": "O-kay...",
-      "fr": "",
+      "fr": "D’accord…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0027:05",
@@ -134173,12 +134173,12 @@
       "pointer_address": "0x000EF5",
       "ja": "ハイ…",
       "en": "Yes...",
-      "fr": "",
+      "fr": "Oui…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0027:06",
@@ -134187,12 +134187,12 @@
       "pointer_address": "0x000EFD",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0027:07",
@@ -134201,12 +134201,12 @@
       "pointer_address": "0x000F05",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0028:00",
@@ -134215,12 +134215,12 @@
       "pointer_address": "0x000F3C",
       "ja": "さあ、早く行きなさい！",
       "en": "Now hurry up and go!",
-      "fr": "",
+      "fr": "Allez, file vite !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0028:01",
@@ -134229,12 +134229,12 @@
       "pointer_address": "0x000F44",
       "ja": "母親",
       "en": "Mother",
-      "fr": "",
+      "fr": "Mère",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0028:02",
@@ -134243,12 +134243,12 @@
       "pointer_address": "0x000F4C",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0029:00",
@@ -134257,12 +134257,12 @@
       "pointer_address": "0x000F73",
       "ja": "…母さん、オレ…",
       "en": "...Mom, I...",
-      "fr": "",
+      "fr": "…Maman, je…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0029:01",
@@ -134271,12 +134271,12 @@
       "pointer_address": "0x000F7B",
       "ja": "…母さん、わたし…",
       "en": "...Mom, I...",
-      "fr": "",
+      "fr": "…Maman, je…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0029:02",
@@ -134285,12 +134285,12 @@
       "pointer_address": "0x000F83",
       "ja": "…母サン、ワタクシ…",
       "en": "...Mom, I...",
-      "fr": "",
+      "fr": "…MÈRE, JE…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0029:03",
@@ -134299,12 +134299,12 @@
       "pointer_address": "0x000F8B",
       "ja": "…母さん、ボク…",
       "en": "...Mom, I...",
-      "fr": "",
+      "fr": "…Maman, je…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0029:04",
@@ -134313,12 +134313,12 @@
       "pointer_address": "0x000F93",
       "ja": "…母さん、おれ…",
       "en": "...Mom, me...",
-      "fr": "",
+      "fr": "…Maman, moi…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0029:05",
@@ -134327,12 +134327,12 @@
       "pointer_address": "0x000F9B",
       "ja": "…母さん、ワタシ…",
       "en": "...Mom, I...",
-      "fr": "",
+      "fr": "…Maman, je…",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0029:06",
@@ -134341,12 +134341,12 @@
       "pointer_address": "0x000FA3",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0029:07",
@@ -134355,12 +134355,12 @@
       "pointer_address": "0x000FAB",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0030:00",
@@ -134369,14 +134369,14 @@
       "pointer_address": "0x001026",
       "ja": "それから、先生にも\\nごあいさつしていくのよ。",
       "en": "And say goodbye to your Teacher, too.",
-      "fr": "",
+      "fr": "N’oublie pas d’aller\\nsaluer le Maître aussi.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0030:01",
@@ -134385,12 +134385,12 @@
       "pointer_address": "0x00102E",
       "ja": "母親",
       "en": "Mother",
-      "fr": "",
+      "fr": "Mère",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0030:02",
@@ -134399,12 +134399,12 @@
       "pointer_address": "0x001036",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0031:00",
@@ -134413,15 +134413,15 @@
       "pointer_address": "0x001073",
       "ja": "ウン。\\p母さん、オレ、きっと父さんと\\n一緒に帰ってくるからね。",
       "en": "Yeah...\\pMom, I... I promise I'll bring Dad back.",
-      "fr": "",
+      "fr": "Oui.\\pMaman, je reviendrai avec papa,\\nc’est promis.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0031:01",
@@ -134430,15 +134430,15 @@
       "pointer_address": "0x00107B",
       "ja": "ウン。\\p母さん、わたし、きっと父さんと\\n一緒に帰ってくるからね。",
       "en": "Yeah...\\pMom, I... I promise I'll bring Dad back.",
-      "fr": "",
+      "fr": "Oui.\\pMaman, je reviendrai avec papa,\\nc’est promis.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0031:02",
@@ -134447,15 +134447,15 @@
       "pointer_address": "0x001083",
       "ja": "ハイ。\\p母サン、ワタクシ、きっと父サンと\\n一緒に帰ってきマスからネ。",
       "en": "Yes, I will.\\pMom, I will bring Dad back.",
-      "fr": "",
+      "fr": "OUI.\\pMÈRE, JE RAMÈNERAI PÈRE.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0031:03",
@@ -134464,15 +134464,15 @@
       "pointer_address": "0x00108B",
       "ja": "ウン。\\p母さん、ボク、きっと父さんと\\n一緒に帰ってくるからね。",
       "en": "Yeah...\\pMom, I... I promise I'll bring Dad back.",
-      "fr": "",
+      "fr": "Oui.\\pMaman, je reviendrai avec papa,\\nc’est promis.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0031:04",
@@ -134481,15 +134481,15 @@
       "pointer_address": "0x001093",
       "ja": "ウン。\\p母さん、おれ、きっと父さんと\\n一緒に帰ってくるから。",
       "en": "O-kay.\\pMe come back with Dad, Mom.",
-      "fr": "",
+      "fr": "Oui.\\pMaman, moi revenir avec papa.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0031:05",
@@ -134498,15 +134498,15 @@
       "pointer_address": "0x00109B",
       "ja": "ハイ。\\p母さん、ワタシ、きっと父さんと\\n一緒に帰ってくるわ。",
       "en": "Yeah...\\pMom, I... I promise I'll bring Dad back.",
-      "fr": "",
+      "fr": "Oui.\\pMaman, je reviendrai avec papa,\\nc’est promis.",
       "control_codes": [
         "\\p",
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0031:06",
@@ -134515,12 +134515,12 @@
       "pointer_address": "0x0010A3",
       "ja": "主人公",
       "en": "Player",
-      "fr": "",
+      "fr": "Héros",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0031:07",
@@ -134529,12 +134529,12 @@
       "pointer_address": "0x0010AB",
       "ja": "-",
       "en": "-",
-      "fr": "",
+      "fr": "-",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_7",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0032:00",
@@ -134543,14 +134543,14 @@
       "pointer_address": "0x001236",
       "ja": "時は流れ、\\n(主人公名)も成長した。",
       "en": "The years passed...\\nand (主人公名) grew into an adult.",
-      "fr": "",
+      "fr": "Les années passèrent,\\net (主人公名) grandit.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0032:01",
@@ -134559,14 +134559,14 @@
       "pointer_address": "0x00123E",
       "ja": "時は流れ、\\n(主人公名)も成長した。",
       "en": "The years passed...\\nand (主人公名) grew into an adult.",
-      "fr": "",
+      "fr": "Les années passèrent,\\net (主人公名) grandit.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0032:02",
@@ -134575,14 +134575,14 @@
       "pointer_address": "0x001246",
       "ja": "時は流れ、\\n(主人公名)も成長した。",
       "en": "The years passed...\\nand (主人公名) grew into an adult.",
-      "fr": "",
+      "fr": "Les années passèrent,\\net (主人公名) grandit.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0032:03",
@@ -134591,14 +134591,14 @@
       "pointer_address": "0x00124E",
       "ja": "時は流れ、\\n(主人公名)も成長した。",
       "en": "The years passed...\\nand (主人公名) grew into an adult.",
-      "fr": "",
+      "fr": "Les années passèrent,\\net (主人公名) grandit.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0032:04",
@@ -134607,14 +134607,14 @@
       "pointer_address": "0x001256",
       "ja": "時は流れ、\\n(主人公名)も成長した。",
       "en": "The years passed...\\nand (主人公名) grew into an adult.",
-      "fr": "",
+      "fr": "Les années passèrent,\\net (主人公名) grandit.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0032:05",
@@ -134623,14 +134623,14 @@
       "pointer_address": "0x00125E",
       "ja": "時は流れ、\\n(主人公名)も成長した。",
       "en": "The years passed...\\nand (主人公名) grew into an adult.",
-      "fr": "",
+      "fr": "Les années passèrent,\\net (主人公名) grandit.",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0032:06",
@@ -134639,12 +134639,12 @@
       "pointer_address": "0x001266",
       "ja": "システムメッセージ",
       "en": "System Message",
-      "fr": "",
+      "fr": "Message système",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0033:00",
@@ -134653,12 +134653,12 @@
       "pointer_address": "0x001350",
       "ja": "秘宝『精霊の鏡』を手に入れた！",
       "en": "Relic \"Spirit Mirror\" obtained!",
-      "fr": "",
+      "fr": "Relique « Miroir des Esprits » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:dialogue",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0033:01",
@@ -134667,12 +134667,12 @@
       "pointer_address": "0x001358",
       "ja": "秘宝『精霊の鏡』を手に入れた！",
       "en": "Relic \"Spirit Mirror\" obtained!",
-      "fr": "",
+      "fr": "Relique « Miroir des Esprits » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:speaker",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0033:02",
@@ -134681,12 +134681,12 @@
       "pointer_address": "0x001360",
       "ja": "秘宝『精霊の鏡』を手に入れた！",
       "en": "Relic \"Spirit Mirror\" obtained!",
-      "fr": "",
+      "fr": "Relique « Miroir des Esprits » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:portrait_or_tag",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0033:03",
@@ -134695,12 +134695,12 @@
       "pointer_address": "0x001368",
       "ja": "秘宝『精霊の鏡』を手に入れた！",
       "en": "Relic \"Spirit Mirror\" obtained!",
-      "fr": "",
+      "fr": "Relique « Miroir des Esprits » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_3",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0033:04",
@@ -134709,12 +134709,12 @@
       "pointer_address": "0x001370",
       "ja": "秘宝『精霊の鏡』を手に入れた！",
       "en": "Relic \"Spirit Mirror\" obtained!",
-      "fr": "",
+      "fr": "Relique « Miroir des Esprits » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_4",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0033:05",
@@ -134723,12 +134723,12 @@
       "pointer_address": "0x001378",
       "ja": "秘宝『精霊の鏡』を手に入れた！",
       "en": "Relic \"Spirit Mirror\" obtained!",
-      "fr": "",
+      "fr": "Relique « Miroir des Esprits » obtenue !",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_5",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_000.mst:0033:06",
@@ -134737,12 +134737,12 @@
       "pointer_address": "0x001380",
       "ja": "システムメッセージ",
       "en": "System Message",
-      "fr": "",
+      "fr": "Message système",
       "control_codes": [],
       "display_limit": {},
       "context": "dmst:sub_6",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dmst:data/msg/world_001.mst:0000:00",

@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-21T19:04:43",
+  "generated_at": "2026-12-21T19:07:20",
   "version": "Alpha 04 (PoC)",
   "buckets": {
     "dmst": {
       "total_slots": 12361,
       "non_empty_ja": 12361,
-      "translated": 13,
+      "translated": 393,
       "ingame_verified": 0,
       "issues": 0
     },
@@ -19,7 +19,7 @@
     "dngc": {
       "total_slots": 7604,
       "non_empty_ja": 6908,
-      "translated": 32,
+      "translated": 792,
       "ingame_verified": 0,
       "issues": 0
     },
@@ -33,7 +33,7 @@
     "bin_tables": {
       "total_slots": 69,
       "non_empty_ja": 69,
-      "translated": 25,
+      "translated": 69,
       "ingame_verified": 0,
       "issues": 0
     }
@@ -42,12 +42,12 @@
     "identified": 25606,
     "extracted": 25606,
     "non_empty_ja": 24910,
-    "translated": 547,
+    "translated": 1731,
     "reinserted": 37,
     "ingame_verified": 0,
     "issues": 0,
     "unindexed_candidates": 3,
-    "known_translated_pct": 2.2,
+    "known_translated_pct": 6.95,
     "known_verified_pct": 0.0
   },
   "not_yet_extracted": {
