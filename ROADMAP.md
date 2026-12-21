@@ -23,7 +23,9 @@
 - [x] **Alpha 14 (`world_012`, `world_005`, `world_003`, `world_004`)** : **+960 entrées** (`0` résidu JP). **454 fichiers complets**, **17 fichiers `DMST` restants**, **`11 435` chaînes actives** (**`45,70 %`** structuré), patch `patches/saga2_fr_alpha14.xdelta` (`172 257` B, vérifié bit-à-bit).
 - [x] **Alpha 15 (`world_007`, `world_013` — Vénus & fin du jeu)** : **+824 entrées** (`0` résidu JP). **456 fichiers complets**, **15 fichiers `DMST` restants**, **`12 259` chaînes actives** (**`49,00 %`** structuré), patch `patches/saga2_fr_alpha15.xdelta` (`180 452` B, vérifié bit-à-bit).
 - [x] **Alpha 16 (`100 % du scénario principal` : `world_009`, `world_001`)** : **+1 022 entrées**. **Tous les `world_000..014.mst` terminés !** **458 fichiers complets**, **13 fichiers optionnels restants**, **`13 281` chaînes actives** (**`53,11 %`** structuré), patch `patches/saga2_fr_alpha16.xdelta` (`191 092` B, vérifié bit-à-bit).
-- [ ] **Alpha 17+** : 13 derniers fichiers `DMST` optionnels (`MUESE1/3`, `SUBEVENT1..11` = `7 788` entrées) et 37 fichiers graphiques (`NCGR`/`NCLR`/`NSCR`).
+- [x] **Alpha 17 (`MUESE3`, `SUBEVENT10`)** : **+740 entrées**. **460 fichiers complets**, **11 fichiers optionnels restants**, **`14 021` chaînes actives** (**`56,08 %`** structuré), patch `patches/saga2_fr_alpha17.xdelta` (`200 883` B, vérifié bit-à-bit).
+- [x] **Alpha 18 (`SUBEVENT11`, `SUBEVENT3`)** : **+1 009 entrées**. **462 fichiers complets**, **9 fichiers optionnels restants**, **`15 030` chaînes actives** (**`60,13 %`** structuré), patch `patches/saga2_fr_alpha18.xdelta` (`209 171` B, vérifié bit-à-bit).
+- [ ] **Alpha 19+** : 9 derniers fichiers `DMST` optionnels (`MUESE1`, `SUBEVENT1`, `SUBEVENT2`, `SUBEVENT4..9` = `6 039` entrées) et 37 fichiers graphiques (`NCGR`/`NCLR`/`NSCR`).
 - [ ] **Alpha 06+** : Traduction des 37 ressources graphiques (`NCGR`/`NCLR`/`NSCR`), quêtes secondaires, musées et scripts `DCPB`.
 - [ ] **Beta 01** : Totalité des textes identifiés traduite et réinsérée.
 - [ ] **Beta 02** : Audit exhaustif des textes manquants (chaînes JP/EN résiduelles, routines d'affichage, `team_name_table.bin`, textures 3D éventuelles).

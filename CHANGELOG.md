@@ -1,5 +1,13 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 18 (SUBEVENT11, SUBEVENT3) — 2026-12-21
+- Traduction complète de `data/msg/SUBEVENT11.mst` (**452 / 452**) et `data/msg/SUBEVENT3.mst` (**557 / 557**).
+- Total actif : **15 030 chaînes françaises** (**`14 978`** structurées = **`60,13 %`** + `46` ARM9 + `6` OV1) sur **463 fichiers** reconstruits.
+- Audit : **`462` fichiers complets**, **`9` fichiers optionnels restants** (`MUESE1`, `SUBEVENT1`, `SUBEVENT2`, `SUBEVENT4..9`).
+- Tests : `10 / 10 OK` (`0,207s`).
+- ROM `work/build/saga2_fr_alpha18.nds` (`126 846 152` B, SHA-256 : `1FCCB27556E05D4EF60197A9C8F8B83BE298D31D10DC875D7DEA2F94E84F7AD0`).
+- Patch `patches/saga2_fr_alpha18.xdelta` (`209 171` B, vérifié bit-à-bit).
+
 ## Alpha 17 (MUESE3, SUBEVENT10) — 2026-12-21
 - Traduction complète de `data/msg/MUESE3.mst` (**341 / 341** — Leïo, Erato, Uranie & les trois Moires) et `data/msg/SUBEVENT10.mst` (**399 / 399** — quête de Rônin / `Fusatsu-no-Tenkûmaru`).
 - Total actif : **14 021 chaînes françaises** (**`13 969`** structurées = **`56,08 %`** + `46` ARM9 + `6` OV1) sur **461 fichiers** reconstruits.
