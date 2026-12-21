@@ -1,31 +1,34 @@
-# Problèmes connus et limitations
+# Problèmes connus et limitations — SaGa 2 FR (`Beta 02`)
 
-## Validations récentes
+## État des validations
 
-- **Rendu Shift-JIS étendu `0x8540..0x856C` VALIDÉ en émulation** sur le dialogue d'ouverture (`iwa_min.NFTR`, capture utilisateur du 21/12/2026) : `Garde cette Relique « sacrée » : àâäæçéèêëîïôöœùûüÿ ÀÂÄÆÇÉÈÊËÎÏÔÖ` s'affiche proprement sans crash ni caractère corrompu.
-  - Les derniers caractères de la ligne de test (`ŒÙÛÜŸ.`) ont été tronqués uniquement à cause de la longueur excessive de la phrase de test sur une seule ligne.
-  - **Polissage visuel mineur prévu** : ajouter `+1 px` de chasse/espacement (`char_w`) sur `Æ`/`Œ` et recentrer légèrement les trémas de `ï` et `ÿ`.
+- **Rendu Shift-JIS étendu `0x8540..0x856C` VALIDÉ en émulation** sur le dialogue d'ouverture (`iwa_min.NFTR`, capture utilisateur du 21/12/2026) : les accents et caractères français s'affichent proprement sans crash ni caractère corrompu.
+- **Chaîne d'outils & tests automatisés (`10 / 10 OK`)** : round-trip bit-à-bit sur les 5 formats (`DMST`, `MSB`, `DNGC`, `DCPB`, `BIN`), codec français, polices `NFTR`, et patch `patches/saga2_fr_beta01.xdelta` (`292 442` B) vérifié bit-à-bit via `D:\Cartmod\tengai\xdelta.exe`.
+- **Audit `Beta 02`** : `471 / 471` fichiers textuels complets, **`0` fichier restant**, **`0` résidu japonais réel** (voir [docs/AUDIT_BETA02.md](docs/AUDIT_BETA02.md)).
 
-## Points à vérifier / compléter
+## Points restant à valider (pour `Beta 03` / `RC` / `v1.0`)
 
-1. **Test en émulation des autres écrans à compléter**
-   - `iwa_min.NFTR` est validé sur le dialogue d'ouverture. Reste à valider visuellement `system.NFTR` (menus, création de personnage, objets) et `btl88.NFTR` (combat).
+1. **Validation complète en émulateur (melonDS / DeSmuME)** — *non exécutée automatiquement*
+   - `iwa_min.NFTR` est validé sur l'ouverture ; il reste à vérifier visuellement :
+     - `system.NFTR` (9×9 — menus, création de personnage, objets, aide).
+     - `btl88.NFTR` (8×8 — noms et messages de combat).
+     - Clavier latin `overlay_0004.bin` (saisie du nom du héros et des compagnons).
+     - Parcours complet : démarrage, création de groupe, menus, combats, sauvegardes/chargements, quêtes secondaires, musées et fin du jeu (recherche de troncatures, débordements graphiques ou crashs).
 
-2. ~~`xdelta3` non installé dans `PATH`~~ — **Résolu** : `tools/make_patch.py` utilise `D:\Cartmod\tengai\xdelta.exe` (variable `XDELTA_BIN` ou option `--xdelta` également supportées). Patch `patches/saga2_fr_alpha04_poc.xdelta` généré et vérifié bit-à-bit.
+2. **Polissage visuel mineur des polices `NFTR`**
+   - Sur `iwa_min.NFTR`, ajuster au besoin la chasse (`char_w`) de `Æ`/`Œ` et le centrage des trémas sur `ï`/`ÿ` si nécessaire après test en jeu.
+   - Sur `system.NFTR` (9×9), vérifier la lisibilité des majuscules accentuées (`É`, `À`, `Ê`, …) et le contraste des contours sur `btl88.NFTR` (8×8).
 
-## Points techniques à investiguer (non bloquants pour PoC)
+3. **Ressources graphiques localisées en EN (37 fichiers `NCGR`/`NCLR`/`NSCR`)**
+   - Inventoriées dans [docs/AUDIT_BETA02.md](docs/AUDIT_BETA02.md) (`data/0_title`, `data/bgd`, `data/menu/bg1`, `data/menu/bg2`, `data/menu/logo`). Non encore extraites en PNG ni localisées en français.
 
-3. **Extraction `arm9.bin`, `overlay_0001.bin` et `overlay_0004.bin` non encore automatisée**
-   - Les 32 régions diff JP/EN d'ARM9, les messages de combat d'Overlay 1 (`0x037FE4..0x038108`) et le clavier de saisie d'Overlay 4 (`0x0202E0..0x0206A1`) sont repérés, mais l'extracteur/réinséreur dédié reste à développer en `Alpha 05`.
+4. **Zones binaires non modifiées à surveiller en jeu**
+   - `data/event/team_name_table.bin` (`948` B, `BIN\x00`, référencé dans `arm9.bin`, **non modifié par le patch EN**) : contient une table d'appariement de personnalités suivie de libellés japonais sur 12 octets (`0x17C..0x3B4`). Les noms affichés en jeu proviennent très probablement de `team_name_help.bin` (`DNGC`, déjà traduit à 100 %), mais un contrôle en jeu est recommandé.
+   - `data/test/menu/gaya/msg_gaya_female.bin` et `msg_gaya_male.bin` (`4 252` B chacun) : situés dans `data/test/`, classifiés comme fichiers de test développeur inutilisés.
 
-4. **Ressources graphiques localisées en EN (37 fichiers `NCGR`/`NCLR`/`NSCR`)**
-   - Non encore exportées en PNG ni traduites (`data/0_title`, `data/bgd`, `data/menu/bg1`, `data/menu/bg2`, `data/menu/logo`).
+## Points résolus depuis Alpha 04
 
-5. **Qualité visuelle à affiner dans `system.NFTR` (9×9)**
-   - Les majuscules accentuées (`É`, `À`, `Ê`, etc.) touchent la ligne supérieure de la cellule 9×9 ; vérifier en jeu si le rendu est lisible ou s'il faut réduire légèrement la hauteur de corps des majuscules accentuées.
-   - Sur `btl88.NFTR` (8×8), vérifier le rendu exact des couleurs de contour (palette en jeu).
-
-6. ~~Validation du comportement du moteur sur `0x85xx`~~ — **VALIDÉ en émulation** sur `iwa_min.NFTR` (21/12/2026). À vérifier encore sur `system.NFTR` et `btl88.NFTR`.
-
-7. **Fichiers candidats non indexés à auditer**
-   - `data/event/team_name_table.bin`, `test/menu/gaya/msg_gaya_female.bin`, `test/menu/gaya/msg_gaya_male.bin`.
+- ~~`xdelta3` absent de `PATH`~~ → Résolu (`D:\Cartmod\tengai\xdelta.exe` intégré dans `tools/make_patch.py`).
+- ~~Extraction/réinsertion `arm9.bin`, `overlay_0001.bin`, `overlay_0004.bin`~~ → Résolu (`tools/exec_strings.py`, `tools/patch_ov4_keyboard.py` ; `46` chaînes ARM9 + `6` OV1 + clavier latin).
+- ~~Terminologie `Méca`~~ → Remplacée partout par **`Robot`** / **`Robots`**.
+- ~~8 faux positifs japonais dans `audit_texts.py`~~ → Balises variables légitimes `(主人公名）` et `(仲間名１..３)` exclues ; **`0` résidu japonais réel**.
