@@ -20,4 +20,6 @@ def patch_ov4_keyboard(ov4_jp: bytes) -> bytes:
     out = bytearray(ov4_jp)
     out[0x0202E0:0x0206A4] = ov4_en[0x0202E0:0x0206A4]
     out[0x02175C:0x022578] = ov4_en[0x02175C:0x022578]
+    # Translate the keyboard "Confirm" button label (0x022570, 20-byte zero-padded buffer).
+    out[0x022570:0x022584] = b"Confirmer\x00".ljust(20, b"\x00")
     return bytes(out)
