@@ -1,5 +1,15 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 09 (100 % chain_help.bin) — 2026-12-21
+- Traduction complète de `data/item/chain_help.bin` (**722 / 722**, 343 noms d'attaques en Chaîne uniques, convertis en français demi-chasse propre).
+- Total actif : **5 281 chaînes françaises** (**`5 229`** structurées = **`20,99 %`** + `46` ARM9 + `6` OV1) sur **436 fichiers** reconstruits.
+- ROM `work/build/saga2_fr_alpha09_chain.nds` (`126 888 648` B, SHA-256 : `9ED22D197472C34357EAC547F6FA67C4496CBEFC3B453C678938FE27FAC8B8EB`).
+- Patch `patches/saga2_fr_alpha09_chain.xdelta` (`100 034` B, vérifié bit-à-bit).
+
+## Alpha 08 (100 % field_help.bin) — 2026-12-21
+- Traduction complète de `data/field/field_help.bin` (**818 / 818**, 0 caractère japonais résiduel).
+- Patch `patches/saga2_fr_alpha08_field.xdelta` (`95 993` B, vérifié bit-à-bit).
+
 ## Alpha 07 (100 % DCPB) — 2026-12-21
 - Traduction par clé japonaise unique de **100 % des chaînes joueur visibles dans `DCPB` (`.scripb`)** : **+1 202 entrées** traduites (`3 893` chemins/signaux moteur protégés en `skipped`), avec correction des décalages d'index et dates Excel présents dans le patch EN (`4-1` → `1-Apr`, `魂の暗域` ≠ `Castle of Fate`, `Fusatsu-no-Tenkûmaru`, `Ryûjin`).
 - Total actif : **3 741 chaînes françaises** (**`3 689`** structurées = **`14,81 %`** + `46` ARM9 + `6` OV1) sur **434 fichiers** reconstruits.
