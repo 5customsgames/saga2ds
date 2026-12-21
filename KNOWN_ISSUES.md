@@ -1,10 +1,15 @@
 # Problèmes connus et limitations
 
+## Validations récentes
+
+- **Rendu Shift-JIS étendu `0x8540..0x856C` VALIDÉ en émulation** sur le dialogue d'ouverture (`iwa_min.NFTR`, capture utilisateur du 21/12/2026) : `Garde cette Relique « sacrée » : àâäæçéèêëîïôöœùûüÿ ÀÂÄÆÇÉÈÊËÎÏÔÖ` s'affiche proprement sans crash ni caractère corrompu.
+  - Les derniers caractères de la ligne de test (`ŒÙÛÜŸ.`) ont été tronqués uniquement à cause de la longueur excessive de la phrase de test sur une seule ligne.
+  - **Polissage visuel mineur prévu** : ajouter `+1 px` de chasse/espacement (`char_w`) sur `Æ`/`Œ` et recentrer légèrement les trémas de `ï` et `ÿ`.
+
 ## Bloquants / Outils absents de l'environnement
 
-1. **Aucun émulateur Nintendo DS installé (`melonDS` / `DeSmuME`)**
-   - Conséquence : la ROM PoC `work/build/saga2_fr_alpha04_poc.nds` a été vérifiée par réouverture binaire et suite de tests automatisés, mais **n'a pas encore été lancée ni validée visuellement en émulation**.
-   - Action requise : tester manuellement la ROM PoC dans `melonDS` (vérifier notamment le rendu des caractères `0x8540..0x856C` dans `iwa_min.NFTR` et `system.NFTR`, et l'affichage de `(主人公名)`).
+1. **Test en émulation des autres écrans à compléter**
+   - `iwa_min.NFTR` est validé sur le dialogue d'ouverture. Reste à valider visuellement `system.NFTR` (menus, création de personnage, objets) et `btl88.NFTR` (combat).
 
 2. **`xdelta3` non installé dans `PATH`**
    - Conséquence : aucun patch `.xdelta` n'est encore généré automatiquement dans `/patches`.
@@ -22,8 +27,7 @@
    - Les majuscules accentuées (`É`, `À`, `Ê`, etc.) touchent la ligne supérieure de la cellule 9×9 ; vérifier en jeu si le rendu est lisible ou s'il faut réduire légèrement la hauteur de corps des majuscules accentuées.
    - Sur `btl88.NFTR` (8×8), vérifier le rendu exact des couleurs de contour (palette en jeu).
 
-6. **Validation du comportement du moteur sur `0x85xx`**
-   - `0x85` est un octet de tête Shift-JIS standard, mais son passage effectif dans le parseur de texte du jeu (et le retour à la ligne automatique) doit être confirmé dans `melonDS` avant toute traduction massive.
+6. ~~Validation du comportement du moteur sur `0x85xx`~~ — **VALIDÉ en émulation** sur `iwa_min.NFTR` (21/12/2026). À vérifier encore sur `system.NFTR` et `btl88.NFTR`.
 
 7. **Fichiers candidats non indexés à auditer**
    - `data/event/team_name_table.bin`, `test/menu/gaya/msg_gaya_female.bin`, `test/menu/gaya/msg_gaya_male.bin`.

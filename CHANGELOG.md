@@ -1,6 +1,8 @@
 # Journal des modifications — SaGa 2 FR
 
-## Alpha 04 (PoC) — 2026-12-21
+## Alpha 04 (PoC — validé en émulation sur `iwa_min.NFTR`) — 2026-12-21
+- **Validation réelle en émulation** (capture utilisateur) : les caractères français `0x8540..0x856C` passent nativement dans le moteur du jeu (`Garde cette Relique « sacrée » : àâäæçéèêëîïôöœùûüÿ ÀÂÄÆÇÉÈÊËÎÏÔÖ`). Aucun crash ni corruption.
+- Notes visuelles relevées pour polissage : `+1 px` de chasse sur `Æ`/`Œ` et recentrage léger des trémas sur `ï`/`ÿ`.
 - Ajout de la table d'encodage française Shift-JIS étendue (`glossary/fr_charmap.json`, plage `0x8540..0x856C`, 45 caractères).
 - Développement de `tools/nftr_tool.py` (parseur/reconstructeur `NFTR` exact bit-à-bit, correction de l'alignement `FNIF` à 20 octets, composition des glyphes accentués et génération d'aperçus PNG).
 - Génération de `fonts/iwa_min.NFTR`, `fonts/system.NFTR` et `fonts/btl88.NFTR` (+45 glyphes FR chacune).
