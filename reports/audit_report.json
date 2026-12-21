@@ -22,40 +22,7 @@
       "skipped": 30
     }
   },
-  "residual_jp_in_fr": [
-    {
-      "id": "dmst:data/msg/MUESE1.mst:0217:00",
-      "fr": "Uranie est revenue !\\pMerci (主人公名） !"
-    },
-    {
-      "id": "dmst:data/msg/SUBEVENT7.mst:0047:00",
-      "fr": "(仲間名３) et les autres ont trouvé\\nceci pour vous, Kai."
-    },
-    {
-      "id": "dmst:data/msg/SUBEVENT7.mst:0055:00",
-      "fr": "(仲間名３) et les autres ont trouvé\\nceci pour vous, Kai."
-    },
-    {
-      "id": "dmst:data/msg/SUBEVENT7.mst:0063:00",
-      "fr": "(仲間名３) et les autres ont trouvé\\nceci pour vous, Kai."
-    },
-    {
-      "id": "dmst:data/msg/SUBEVENT7.mst:0072:00",
-      "fr": "(仲間名３) et les autres ont trouvé\\nceci pour vous, Kai."
-    },
-    {
-      "id": "dmst:data/msg/world_001.mst:0028:00",
-      "fr": "Toi aussi tu pars, (仲間名１) ?\\nBon, vas-y…"
-    },
-    {
-      "id": "dmst:data/msg/world_001.mst:0030:00",
-      "fr": "(主人公名), prends soin\\nde (仲間名２) !"
-    },
-    {
-      "id": "dmst:data/msg/world_001.mst:0031:00",
-      "fr": "(仲間名３) ! Rentre avant le dîner !"
-    }
-  ],
+  "residual_jp_in_fr": [],
   "untranslated_files": [],
   "completed_files": [
     {
@@ -2416,5 +2383,5 @@
   ],
   "completed_files_count": 471,
   "untranslated_files_count": 0,
-  "residual_jp_in_fr_count": 8
+  "residual_jp_in_fr_count": 0
 }

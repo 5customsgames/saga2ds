@@ -30,8 +30,15 @@ def main():
             if st == "translated":
                 by_file[sf][1] += 1
                 fr = e.get("fr", "")
-                # Ignore intentional (主人公名) dynamic variable tag
-                fr_clean = fr.replace("(主人公名)", "").replace("（主人公名）", "")
+                # Ignore intentional dynamic variable tags
+                fr_clean = (
+                    fr.replace("(主人公名)", "")
+                    .replace("（主人公名）", "")
+                    .replace("(主人公名）", "")
+                    .replace("(仲間名１)", "")
+                    .replace("(仲間名２)", "")
+                    .replace("(仲間名３)", "")
+                )
                 if JP_RE.search(fr_clean):
                     audit["residual_jp_in_fr"].append({"id": e["id"], "fr": fr})
             elif st == "untranslated" and e.get("ja", "") != "":

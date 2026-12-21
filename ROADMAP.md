@@ -32,8 +32,8 @@
 - [x] **Alpha 23 (`MUESE1`)** : **+786 entrées**. **470 fichiers complets**, **1 fichier optionnel restant**, **`20 042` chaînes actives** (**`80,25 %`** structuré), patch `patches/saga2_fr_alpha23.xdelta` (`283 335` B, vérifié bit-à-bit).
 - [x] **Beta 01 (`SUBEVENT6` — 100 % des textes structurés !)** : **+1 027 entrées**. **`471 / 471` fichiers complets (`0` restant)**, **`21 069` chaînes actives** (`100 %` des textes joueur visibles), patch `patches/saga2_fr_beta01.xdelta` (`292 442` B, vérifié bit-à-bit).
 - [ ] **Alpha 06+** : Traduction des 37 ressources graphiques (`NCGR`/`NCLR`/`NSCR`), quêtes secondaires, musées et scripts `DCPB`.
-- [ ] **Beta 01** : Totalité des textes identifiés traduite et réinsérée.
-- [ ] **Beta 02** : Audit exhaustif des textes manquants (chaînes JP/EN résiduelles, routines d'affichage, `team_name_table.bin`, textures 3D éventuelles).
+- [x] **Beta 01** : Totalité des textes identifiés traduite et réinsérée (`21 069` chaînes FR actives, `471 / 471` fichiers).
+- [x] **Beta 02** : Audit exhaustif des textes manquants (`0` résidu JP réel, `team_name_table.bin` / `msg_gaya_*.bin` classifiés, 37 fichiers graphiques inventoriés — voir [docs/AUDIT_BETA02.md](docs/AUDIT_BETA02.md)).
 - [ ] **Beta 03** : Corrections techniques, linguistiques, césures et ajustements visuels des polices.
 - [ ] **RC** : Validation approfondie en émulateur (démarrage → fin du jeu, sauvegardes, combats, événements secondaires).
 - [ ] **Version 1.0** : Traduction finale validée + patch `xdelta3` publié + rapport final.

@@ -1,5 +1,11 @@
 # Journal des modifications — SaGa 2 FR
 
+## Beta 02 (Audit exhaustif des textes & zones suspectes) — 2026-12-21
+- Audit complet documenté dans [docs/AUDIT_BETA02.md](docs/AUDIT_BETA02.md).
+- `tools/audit_texts.py` mis à jour pour exclure les balises variables légitimes `(主人公名）`, `(仲間名１)`, `(仲間名２)`, `(仲間名３)` → **`0` résidu japonais réel**.
+- Classification des 3 fichiers non indexés : `data/event/team_name_table.bin` (*zone à investiguer*, non modifié par EN) et `data/test/menu/gaya/msg_gaya_{female,male}.bin` (*faux positifs / tests inutilisés*).
+- Inventaire complet des 37 fichiers graphiques (`NCGR`/`NCLR`/`NSCR`) modifiés par le patch EN.
+
 ## Beta 01 (100 % des textes structurés identifiés !) — 2026-12-21
 - Traduction complète de `data/msg/MUESE1.mst` (**786 / 786** — Alpha 23 : Calliope, Polynia, Eutère, Melmene ; correction EN `今、開けるよ！` ≠ *"hear"*, `緑色のこおに` = petit oni vert, terminologie **`Robot`**) et `data/msg/SUBEVENT6.mst` (**1 027 / 1 027** — Beta 01 : Bugyô / correction `Bugyン`, Donjon final, gobelin, 9 Joyaux).
 - **100 % des 471 fichiers textuels structurés et exécutables sont désormais traduits** (`0` fichier restant) :
