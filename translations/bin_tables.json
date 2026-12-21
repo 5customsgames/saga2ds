@@ -1065,7 +1065,7 @@
       "pointer_address": "0x0000B8",
       "ja": "メカ",
       "en": "Mecha",
-      "fr": "Méca",
+      "fr": "Robot",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 15

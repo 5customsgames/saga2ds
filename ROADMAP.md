@@ -11,7 +11,8 @@
   - **15 fichiers `DNGC` complets** (`legend_name`, `charamake_*`, `mainevent_title`, `memo_title`, `volunteer_top_help`, `map_ability_help*`, `moirai_*`, `unique_help`, `subevent_title*`, `tutorial_main_help`, `meatdic_race_help`, `team_name_help`)
   - **6 fichiers `DMST` complets** (`world_000`, `LDS_msg`, `PartyChat`, `System_msg`, `Apollon`, `Gimmick_msg`)
   - Patch `patches/saga2_fr_alpha05_lot10.xdelta` (`48 760` B, vérifié bit-à-bit).
-- [ ] **Alpha 06+** : Gros fichiers `DNGC` (`item_help`, `chara_help`, `field_help`, `chain_help`, `item_chain_word`, `mainevent_message`, `subevent_message`, `memo_message`, `tutorial_sub_*`), mondes `world_001.mst` → `world_014.mst`, `SUBEVENT1..12.mst`, `MUESE1..3.mst`, `NPC_msg.mst`, `Sraim.mst`, `tutorial.mst`, scripts `DCPB` et 37 fichiers graphiques.
+- [x] **Alpha 06 (lot 1)** : Remplacement terminologique global **`Méca` → `Robot`** (12 entrées + [GLOSSARY.md](GLOSSARY.md)), traduction complète de `tutorial_sub_help.bin` (72) et `mainevent_message.bin` (318 — correction `Tenchヴ-Gumi`, `Rンnin`, `Bugyン`, `Shンgun`, `ヲgosho`). Total : **2 173 chaînes actives** (**35 fichiers**), patch `patches/saga2_fr_alpha06_lot1.xdelta` (`54 978` B, vérifié bit-à-bit).
+- [ ] **Alpha 06 (suite)** : Gros fichiers `DNGC` (`memo_message`, `tutorial_sub_msg`, `item_help`, `chara_help`, `field_help`, `chain_help`, `item_chain_word`, `subevent_message`), mondes `world_001.mst` → `world_014.mst`, `SUBEVENT1..12.mst`, `MUESE1..3.mst`, `NPC_msg.mst`, `Sraim.mst`, `tutorial.mst`, scripts `DCPB` et 37 fichiers graphiques.
 - [ ] **Alpha 06+** : Traduction des 37 ressources graphiques (`NCGR`/`NCLR`/`NSCR`), quêtes secondaires, musées et scripts `DCPB`.
 - [ ] **Beta 01** : Totalité des textes identifiés traduite et réinsérée.
 - [ ] **Beta 02** : Audit exhaustif des textes manquants (chaînes JP/EN résiduelles, routines d'affichage, `team_name_table.bin`, textures 3D éventuelles).

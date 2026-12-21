@@ -1,5 +1,12 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 06 (lot 1) — 2026-12-21
+- Terminologie : remplacement global **`Méca` → `Robot`** (`msb`, `dngc`, `bin_tables` et `GLOSSARY.md` validé).
+- Traduction complète de `data/event/tutorial_sub_help.bin` (72/72) et `data/event/mainevent_message.bin` (318/318, correction des glyphes cassés du patch EN : `Tenchû-Gumi`, `Rônin`, `Shogun`, `Ôgosho`, `magistrat`).
+- Total actif : **2 173 chaînes françaises** (`2 121` structurées + `46` ARM9 + `6` OV1) sur **35 fichiers**.
+- ROM `work/build/saga2_fr_alpha06_lot1.nds` (`126 881 480` B, SHA-256 : `CA046726CAAEF3B8D939EC197838C3458B8ED344020731F84D305816553970C8`).
+- Patch `patches/saga2_fr_alpha06_lot1.xdelta` (`54 978` B, vérifié bit-à-bit).
+
 ## Alpha 05 (lots 3 → 10) — 2026-12-21
 - Traduction complète et validation de **+1 184 nouvelles chaînes** (`1 731` structurées + `46` ARM9 + `6` Overlay 1 = **1 783 chaînes actives** sur **33 fichiers**) :
   - **Lot 3** : `meatdic_race.bin` (44), `charamake_chara_help.bin`, `charamake_group_help.bin`, `mainevent_title.bin` (38), `memo_title.bin` (16), `volunteer_top_help.bin` (3).

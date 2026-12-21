@@ -8,7 +8,7 @@ Ce glossaire sera enrichi au fil de la localisation. Toutes les entrées initial
 | 女神 | Goddess | Déesse | Lore / Race | Proposé |
 | 人間 | Human | Humain | Race | Proposé |
 | エスパー | Esper | Ésper | Race | Proposé |
-| メカ | Mecha | Méca | Race | Proposé |
+| メカ | Mecha | Robot | Race | Validé (utilisateur) |
 | モンスター | Monster | Monstre | Race | Proposé |
 | ケロ | Kero | Kero | Monnaie | Proposé |
 | ミューズポイント | MP | PM (Points de Muse) | Mécanique | À confirmer |
