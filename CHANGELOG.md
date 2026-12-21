@@ -1,5 +1,13 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 21 (SUBEVENT4, SUBEVENT8) — 2026-12-21
+- Traduction complète de `data/msg/SUBEVENT4.mst` (**636 / 636** — Dieu Dragon, Haniwa / correction `dogヴ` → `dogû`, trésor d’Ashura) et `data/msg/SUBEVENT8.mst` (**657 / 657** — sosie du père, boîte noire, Larme lunaire).
+- Total actif : **18 568 chaînes françaises** (**`18 516`** structurées = **`74,33 %`** + `46` ARM9 + `6` OV1) sur **469 fichiers** reconstruits.
+- Audit : **`468` fichiers complets**, **`3` fichiers optionnels restants** (`SUBEVENT5`, `MUESE1`, `SUBEVENT6`).
+- Tests : `10 / 10 OK` (`0,208s`).
+- ROM `work/build/saga2_fr_alpha21.nds` (`126 802 120` B, SHA-256 : `ACD5075EDE00928CE2051558FA66C2B21F2EABE66DF8C09C454135D1D7AEF5D5`).
+- Patch `patches/saga2_fr_alpha21.xdelta` (`264 365` B, vérifié bit-à-bit).
+
 ## Alpha 20 (SUBEVENT7, SUBEVENT1) — 2026-12-21
 - Traduction complète de `data/msg/SUBEVENT7.mst` (**585 / 585** — Cristal solaire / Kai / Éclat de météore) et `data/msg/SUBEVENT1.mst` (**632 / 632** — Gardiens / Père / prison d’Ashura).
 - Correction automatique de 5 occurrences de la balise variable `(主人公名)` dans `SUBEVENT1.mst`.

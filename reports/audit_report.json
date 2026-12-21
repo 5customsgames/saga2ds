@@ -1,8 +1,8 @@
 {
   "buckets": {
     "dmst": {
-      "translated": 8567,
-      "untranslated": 3794
+      "translated": 9860,
+      "untranslated": 2501
     },
     "msb": {
       "translated": 477
@@ -62,12 +62,6 @@
     },
     {
       "bucket": "dmst",
-      "file": "data/msg/SUBEVENT4.mst",
-      "translated": 0,
-      "remaining": 636
-    },
-    {
-      "bucket": "dmst",
       "file": "data/msg/SUBEVENT5.mst",
       "translated": 0,
       "remaining": 688
@@ -77,12 +71,6 @@
       "file": "data/msg/SUBEVENT6.mst",
       "translated": 0,
       "remaining": 1027
-    },
-    {
-      "bucket": "dmst",
-      "file": "data/msg/SUBEVENT8.mst",
-      "translated": 0,
-      "remaining": 657
     }
   ],
   "completed_files": [
@@ -153,8 +141,18 @@
     },
     {
       "bucket": "dmst",
+      "file": "data/msg/SUBEVENT4.mst",
+      "translated": 636
+    },
+    {
+      "bucket": "dmst",
       "file": "data/msg/SUBEVENT7.mst",
       "translated": 585
+    },
+    {
+      "bucket": "dmst",
+      "file": "data/msg/SUBEVENT8.mst",
+      "translated": 657
     },
     {
       "bucket": "dmst",
@@ -2417,7 +2415,7 @@
       "translated": 6
     }
   ],
-  "completed_files_count": 466,
-  "untranslated_files_count": 5,
+  "completed_files_count": 468,
+  "untranslated_files_count": 3,
   "residual_jp_in_fr_count": 7
 }
