@@ -1,5 +1,14 @@
 # Journal des modifications — SaGa 2 FR
 
+## Beta 03 (Écran titre FR, intro défilante FR, bannière propre, audit crédits `ov2`) — 2026-12-21
+- **Écran titre (`data/0_title/op_logo.{NCGR,NSCR}`)** : logo français généré en 8bpp (`SaGa 2 / Légende des Reliques / GODDESS OF DESTINY`, palette d'origine, `88` tuiles uniques, `6 208` B).
+- **Intro défilante (`data/0_title/op_txt.{NCGR,NSCR}`)** : texte d'ouverture traduit fidèlement du japonais en 4bpp (`400` tuiles uniques, `13 376` B, même taille que EN).
+- **Bannière Nintendo DS** : retrait de la mention `(PoC)` dans `tools/rebuild_rom.py`.
+- **Audit des crédits de fin (`overlay_0002.bin`)** : confirmé **100 % identique entre JP et EN** (`171 584` B) ; les titres de postes (`Staff`, `Producer`, `Senior Producer`, `Executive Producer`, `Character Designer`, `Director`, `Composer`, `Musicians`, `Sound Design`, `Special Thanks`, etc.) sont déjà en anglais dans la ROM japonaise d'origine.
+- **Tests automatisés** : `10 / 10 OK` (`0,215s`).
+- ROM `work/build/saga2_fr_beta03.nds` (`126 778 056` B, SHA-256 : `08F42EDD4AA56AF061E8729EFC17A5451F6BD84E926F3945DCD6FB7936353857`).
+- Patch `patches/saga2_fr_beta03.xdelta` (`304 122` B, vérifié bit-à-bit).
+
 ## Beta 02 (Audit exhaustif des textes & zones suspectes) — 2026-12-21
 - Audit complet documenté dans [docs/AUDIT_BETA02.md](docs/AUDIT_BETA02.md).
 - `tools/audit_texts.py` mis à jour pour exclure les balises variables légitimes `(主人公名）`, `(仲間名１)`, `(仲間名２)`, `(仲間名３)` → **`0` résidu japonais réel**.

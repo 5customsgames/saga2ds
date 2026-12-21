@@ -7,12 +7,12 @@ Projet de localisation française professionnelle, outillée et reproductible de
 
 ## État actuel
 
-- **Version courante** : `Beta 02` — **21 069 chaînes françaises actives** (`21 017` structurées = **100 % des textes joueur visibles**, `84,37 %` brut incluant les 3 893 clés moteur `DCPB` protégées) sur **472 fichiers** + clavier latin `overlay_0004.bin` + 3 polices françaises `NFTR`.
+- **Version courante** : `Beta 03` — **21 069 chaînes françaises actives** (`21 017` structurées = **100 % des textes joueur visibles**) + **logo titre FR (`op_logo`)** + **intro défilante FR (`op_txt`)** + **bannière NDS propre** + clavier latin `overlay_0004.bin` + 3 polices françaises `NFTR`.
 - **Formats à 100 %** : `DMST` (`12 361/12 361`), `MSB` (`477/477`), `BIN` (`69/69`), `DCPB` joueur visibles (`1 202/1 202`), `exec_strings` (`52` traduits, `30` ignorés), `DNGC` (`6 908/6 908`, `696` ignorés).
 - **Audit** : **`471 / 471` fichiers complets**, **`0` fichier restant**, **`0` résidu japonais réel** ([docs/AUDIT_BETA02.md](docs/AUDIT_BETA02.md)).
 - **Tests automatisés** : `10 / 10 OK` (`tests/test_roundtrip.py`).
-- **Test en émulateur** : **validé** sur le dialogue d'ouverture (`iwa_min.NFTR`). Reste à valider `system.NFTR`, `btl88.NFTR`, clavier `overlay_0004.bin` et partie complète.
-- **Patch `xdelta3`** : `patches/saga2_fr_beta01.xdelta` (`292 442` B, vérifié bit-à-bit).
+- **Test en émulateur** : **validé** sur le dialogue d'ouverture (`iwa_min.NFTR`). Reste à valider `op_logo`, `op_txt`, `system.NFTR`, `btl88.NFTR`, clavier `overlay_0004.bin` et partie complète.
+- **Patch `xdelta3`** : `patches/saga2_fr_beta03.xdelta` (`304 122` B, vérifié bit-à-bit).
 
 ## Arborescence
 

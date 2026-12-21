@@ -34,6 +34,6 @@
 - [ ] **Alpha 06+** : Traduction des 37 ressources graphiques (`NCGR`/`NCLR`/`NSCR`), quêtes secondaires, musées et scripts `DCPB`.
 - [x] **Beta 01** : Totalité des textes identifiés traduite et réinsérée (`21 069` chaînes FR actives, `471 / 471` fichiers).
 - [x] **Beta 02** : Audit exhaustif des textes manquants (`0` résidu JP réel, `team_name_table.bin` / `msg_gaya_*.bin` classifiés, 37 fichiers graphiques inventoriés — voir [docs/AUDIT_BETA02.md](docs/AUDIT_BETA02.md)).
-- [ ] **Beta 03** : Corrections techniques, linguistiques, césures et ajustements visuels des polices.
+- [x] **Beta 03** : Logo titre FR (`op_logo`), intro défilante FR (`op_txt`), bannière NDS propre (sans `(PoC)`), audit des crédits de fin (`overlay_0002.bin`), patch `patches/saga2_fr_beta03.xdelta` (`304 122` B, vérifié bit-à-bit).
 - [ ] **RC** : Validation approfondie en émulateur (démarrage → fin du jeu, sauvegardes, combats, événements secondaires).
 - [ ] **Version 1.0** : Traduction finale validée + patch `xdelta3` publié + rapport final.
