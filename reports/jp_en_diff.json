@@ -1,0 +1,4188 @@
+{
+  "header_diff": {
+    "file_name": {
+      "jp": "saga2_jp.nds",
+      "en": "saga2_en.nds"
+    },
+    "file_size": {
+      "jp": 134217728,
+      "en": 125207004
+    },
+    "file_sha256": {
+      "jp": "A896E7596B0B5CC4EB3740DD566D32B75C0FF943129F55B67885DD95B9F703C3",
+      "en": "92529AF23D6F7DAE35C4343F7AF8F6CBE83069D94FCB73DB859AAB985E32C7B8"
+    },
+    "used_rom_size_header": {
+      "jp": 126870056,
+      "en": 125207004
+    },
+    "secure_area_crc": {
+      "jp": "0x9F17",
+      "en": "0xDA7C"
+    },
+    "header_crc": {
+      "jp": "0x01A1",
+      "en": "0xBE50"
+    },
+    "arm9_size": {
+      "jp": 1209592,
+      "en": 1209548
+    },
+    "arm9_sha256": {
+      "jp": "F5BACC84BD5375E2128920EF566BC4C4AC755CB238F2364BB96093C57897A19E",
+      "en": "18FD87BA7B1594C5112027AC4DEBC18961B62E4DB04248FD3AFC990EF030BFE4"
+    },
+    "arm9_post_data_size": {
+      "jp": 12,
+      "en": 24
+    },
+    "icon_banner_sha256": {
+      "jp": "DC38BF223A82F7CBED8A503EB55957AC2B9E1B3D06E09C4F698687CD6C3F2298",
+      "en": "EDF74C6419047102437C2B399E6B57FD576807D6D9A65711B808461C5C284C6C"
+    },
+    "banner_titles": {
+      "jp": {
+        "ja": "サガ2ひほうでんせつ\nGODDESS OF DESTINY\nSQUARE ENIX",
+        "en": "サガ2ひほうでんせつ\nGODDESS OF DESTINY\nSQUARE ENIX",
+        "fr": "サガ2ひほうでんせつ\nGODDESS OF DESTINY\nSQUARE ENIX",
+        "de": "サガ2ひほうでんせつ\nGODDESS OF DESTINY\nSQUARE ENIX",
+        "it": "サガ2ひほうでんせつ\nGODDESS OF DESTINY\nSQUARE ENIX",
+        "es": "サガ2ひほうでんせつ\nGODDESS OF DESTINY\nSQUARE ENIX"
+      },
+      "en": {
+        "ja": "SaGa 2: Legend of the Relics\nGODDESSES OF DESTINY\nSQUARE ENIX",
+        "en": "SaGa 2: Legend of the Relics\nGODDESSES OF DESTINY\nSQUARE ENIX",
+        "fr": "SaGa 2: Legend of the Relics\nGODDESSES OF DESTINY\nSQUARE ENIX",
+        "de": "SaGa 2: Legend of the Relics\nGODDESSES OF DESTINY\nSQUARE ENIX",
+        "it": "SaGa 2: Legend of the Relics\nGODDESSES OF DESTINY\nSQUARE ENIX",
+        "es": "SaGa 2: Legend of the Relics\nGODDESSES OF DESTINY\nSQUARE ENIX"
+      }
+    }
+  },
+  "arm9_changed": true,
+  "arm7_changed": false,
+  "banner_changed": true,
+  "overlays_arm9_changed": [
+    {
+      "overlay_id": 1,
+      "jp_size": 231712,
+      "en_size": 231712,
+      "jp_compressed": false,
+      "en_compressed": false,
+      "jp_ram_size": 231712,
+      "en_ram_size": 231712
+    },
+    {
+      "overlay_id": 4,
+      "jp_size": 148736,
+      "en_size": 148736,
+      "jp_compressed": false,
+      "en_compressed": false,
+      "jp_ram_size": 148736,
+      "en_ram_size": 148736
+    }
+  ],
+  "only_in_jp": [
+    {
+      "path": "data/menu/logo/logo_racjin.NCGR",
+      "size": 4160
+    },
+    {
+      "path": "data/menu/logo/logo_racjin.NCLR",
+      "size": 552
+    },
+    {
+      "path": "data/menu/logo/logo_racjin.NSCR",
+      "size": 1572
+    }
+  ],
+  "only_in_en": [
+    {
+      "path": "data/menu/logo/logo_racjin.ncgr",
+      "size": 23104
+    },
+    {
+      "path": "data/menu/logo/logo_racjin.nclr",
+      "size": 552
+    },
+    {
+      "path": "data/menu/logo/logo_racjin.nscr",
+      "size": 1572
+    }
+  ],
+  "changed_files": [
+    {
+      "path": "data/0_title/co_logo.NCGR",
+      "jp_size": 2656,
+      "en_size": 8768,
+      "delta": 6112,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/0_title/co_logo.NCLR",
+      "jp_size": 552,
+      "en_size": 552,
+      "delta": 0,
+      "jp_magic": "RLCN....",
+      "en_magic": "RLCN...."
+    },
+    {
+      "path": "data/0_title/co_logo.NSCR",
+      "jp_size": 1572,
+      "en_size": 1572,
+      "delta": 0,
+      "jp_magic": "RCSN....",
+      "en_magic": "RCSN...."
+    },
+    {
+      "path": "data/0_title/op_logo.NCGR",
+      "jp_size": 10304,
+      "en_size": 10304,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/0_title/op_logo.NSCR",
+      "jp_size": 396,
+      "en_size": 396,
+      "delta": 0,
+      "jp_magic": "RCSN....",
+      "en_magic": "RCSN...."
+    },
+    {
+      "path": "data/0_title/op_txt.NCGR",
+      "jp_size": 11328,
+      "en_size": 13376,
+      "delta": 2048,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/0_title/op_txt.NSCR",
+      "jp_size": 4132,
+      "en_size": 4132,
+      "delta": 0,
+      "jp_magic": "RCSN....",
+      "en_magic": "RCSN...."
+    },
+    {
+      "path": "data/bgd/0009.NCGR",
+      "jp_size": 49216,
+      "en_size": 49216,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/bgd/0010.NCGR",
+      "jp_size": 49216,
+      "en_size": 49216,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/bgd/0010.NSCR",
+      "jp_size": 1572,
+      "en_size": 1572,
+      "delta": 0,
+      "jp_magic": "RCSN....",
+      "en_magic": "RCSN...."
+    },
+    {
+      "path": "data/chara/chara_help.bin",
+      "jp_size": 19866,
+      "en_size": 23438,
+      "delta": 3572,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/chara/charamake_chara_help.bin",
+      "jp_size": 1590,
+      "en_size": 1404,
+      "delta": -186,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/chara/charamake_group_help.bin",
+      "jp_size": 342,
+      "en_size": 456,
+      "delta": 114,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/chara/meatdic_race.bin",
+      "jp_size": 1780,
+      "en_size": 1780,
+      "delta": 0,
+      "jp_magic": "BIN.....",
+      "en_magic": "BIN....."
+    },
+    {
+      "path": "data/chara/meatdic_race_help.bin",
+      "jp_size": 2526,
+      "en_size": 3524,
+      "delta": 998,
+      "jp_magic": "DNGC,...",
+      "en_magic": "DNGC,..."
+    },
+    {
+      "path": "data/event/mainevent_message.bin",
+      "jp_size": 12538,
+      "en_size": 16294,
+      "delta": 3756,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/event/mainevent_title.bin",
+      "jp_size": 1370,
+      "en_size": 1616,
+      "delta": 246,
+      "jp_magic": "DNGC&...",
+      "en_magic": "DNGC&..."
+    },
+    {
+      "path": "data/event/memo_message.bin",
+      "jp_size": 8598,
+      "en_size": 10342,
+      "delta": 1744,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/event/memo_title.bin",
+      "jp_size": 876,
+      "en_size": 882,
+      "delta": 6,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/event/subevent_message.bin",
+      "jp_size": 30560,
+      "en_size": 30080,
+      "delta": -480,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/event/subevent_title.bin",
+      "jp_size": 2486,
+      "en_size": 3276,
+      "delta": 790,
+      "jp_magic": "DNGCG...",
+      "en_magic": "DNGCG..."
+    },
+    {
+      "path": "data/event/subevent_title_close.bin",
+      "jp_size": 3648,
+      "en_size": 5286,
+      "delta": 1638,
+      "jp_magic": "DNGCG...",
+      "en_magic": "DNGCG..."
+    },
+    {
+      "path": "data/event/team_name_help.bin",
+      "jp_size": 3716,
+      "en_size": 5026,
+      "delta": 1310,
+      "jp_magic": "DNGC%...",
+      "en_magic": "DNGC%..."
+    },
+    {
+      "path": "data/event/tutorial_main_help.bin",
+      "jp_size": 830,
+      "en_size": 654,
+      "delta": -176,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/event/tutorial_sub_help.bin",
+      "jp_size": 3212,
+      "en_size": 3204,
+      "delta": -8,
+      "jp_magic": "DNGC$...",
+      "en_magic": "DNGC$..."
+    },
+    {
+      "path": "data/event/tutorial_sub_msg.bin",
+      "jp_size": 8684,
+      "en_size": 8342,
+      "delta": -342,
+      "jp_magic": "DNGC$...",
+      "en_magic": "DNGC$..."
+    },
+    {
+      "path": "data/event/volunteer_top_help.bin",
+      "jp_size": 158,
+      "en_size": 146,
+      "delta": -12,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/field/field_help.bin",
+      "jp_size": 16872,
+      "en_size": 18960,
+      "delta": 2088,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/field/map_ability_help.bin",
+      "jp_size": 1462,
+      "en_size": 1638,
+      "delta": 176,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/field/map_ability_help_up.bin",
+      "jp_size": 846,
+      "en_size": 866,
+      "delta": 20,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/font/btl88.NFTR",
+      "jp_size": 7232,
+      "en_size": 7232,
+      "delta": 0,
+      "jp_magic": "RTFN....",
+      "en_magic": "RTFN...."
+    },
+    {
+      "path": "data/font/iwa_min.NFTR",
+      "jp_size": 131244,
+      "en_size": 131244,
+      "delta": 0,
+      "jp_magic": "RTFN....",
+      "en_magic": "RTFN...."
+    },
+    {
+      "path": "data/font/system.NFTR",
+      "jp_size": 27664,
+      "en_size": 27664,
+      "delta": 0,
+      "jp_magic": "RTFN....",
+      "en_magic": "RTFN...."
+    },
+    {
+      "path": "data/item/chain_help.bin",
+      "jp_size": 10172,
+      "en_size": 17128,
+      "delta": 6956,
+      "jp_magic": "DNGCj...",
+      "en_magic": "DNGCj..."
+    },
+    {
+      "path": "data/item/item_chain_word.bin",
+      "jp_size": 11404,
+      "en_size": 9972,
+      "delta": -1432,
+      "jp_magic": "DNGCo...",
+      "en_magic": "DNGCo..."
+    },
+    {
+      "path": "data/item/item_help.bin",
+      "jp_size": 43414,
+      "en_size": 104346,
+      "delta": 60932,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/item/legend_name.bin",
+      "jp_size": 656,
+      "en_size": 680,
+      "delta": 24,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/menu/bg1/btn_ev0.NCGR",
+      "jp_size": 5184,
+      "en_size": 5184,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/d_font.NCGR",
+      "jp_size": 9792,
+      "en_size": 9792,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/info_00.NCGR",
+      "jp_size": 3136,
+      "en_size": 3136,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/info_00.NSCR",
+      "jp_size": 1572,
+      "en_size": 1572,
+      "delta": 0,
+      "jp_magic": "RCSN....",
+      "en_magic": "RCSN...."
+    },
+    {
+      "path": "data/menu/bg1/info_01.NCGR",
+      "jp_size": 3136,
+      "en_size": 3136,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/info_01.NSCR",
+      "jp_size": 1572,
+      "en_size": 1572,
+      "delta": 0,
+      "jp_magic": "RCSN....",
+      "en_magic": "RCSN...."
+    },
+    {
+      "path": "data/menu/bg1/m_muse.NCGR",
+      "jp_size": 1088,
+      "en_size": 1088,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/m_muse.NSCR",
+      "jp_size": 136,
+      "en_size": 136,
+      "delta": 0,
+      "jp_magic": "RCSN....",
+      "en_magic": "RCSN...."
+    },
+    {
+      "path": "data/menu/bg1/m_shop.NCGR",
+      "jp_size": 1088,
+      "en_size": 1088,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/m_shop.NSCR",
+      "jp_size": 136,
+      "en_size": 136,
+      "delta": 0,
+      "jp_magic": "RCSN....",
+      "en_magic": "RCSN...."
+    },
+    {
+      "path": "data/menu/bg1/p_ren1.NCGR",
+      "jp_size": 3136,
+      "en_size": 3136,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/p_ren2.NCGR",
+      "jp_size": 6208,
+      "en_size": 6208,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/p_ren2.NCLR",
+      "jp_size": 552,
+      "en_size": 552,
+      "delta": 0,
+      "jp_magic": "RLCN....",
+      "en_magic": "........"
+    },
+    {
+      "path": "data/menu/bg1/p_ren2.NSCR",
+      "jp_size": 536,
+      "en_size": 536,
+      "delta": 0,
+      "jp_magic": "RCSN....",
+      "en_magic": "RCSN...."
+    },
+    {
+      "path": "data/menu/bg1/renkei2.NCGR",
+      "jp_size": 800,
+      "en_size": 800,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/renkei3.NCGR",
+      "jp_size": 608,
+      "en_size": 608,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/renkei4.NCGR",
+      "jp_size": 1280,
+      "en_size": 1280,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/w_style.NCGR",
+      "jp_size": 2368,
+      "en_size": 2368,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/w_ttl15.NCGR",
+      "jp_size": 576,
+      "en_size": 576,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/w_ttl17.NCGR",
+      "jp_size": 672,
+      "en_size": 672,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/zenmetsu.NCGR",
+      "jp_size": 8256,
+      "en_size": 8256,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg1/zenmetsu.NSCR",
+      "jp_size": 1572,
+      "en_size": 1572,
+      "delta": 0,
+      "jp_magic": "RCSN....",
+      "en_magic": "RCSN...."
+    },
+    {
+      "path": "data/menu/bg2/bg_sl.NCGR",
+      "jp_size": 32832,
+      "en_size": 32832,
+      "delta": 0,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/bg2/bg_sl.NSCR",
+      "jp_size": 1572,
+      "en_size": 1572,
+      "delta": 0,
+      "jp_magic": "RCSN....",
+      "en_magic": "RCSN...."
+    },
+    {
+      "path": "data/menu/logo/co_logo.NCGR",
+      "jp_size": 6208,
+      "en_size": 8768,
+      "delta": 2560,
+      "jp_magic": "RGCN....",
+      "en_magic": "RGCN...."
+    },
+    {
+      "path": "data/menu/logo/co_logo.NCLR",
+      "jp_size": 552,
+      "en_size": 552,
+      "delta": 0,
+      "jp_magic": "RLCN....",
+      "en_magic": "RLCN...."
+    },
+    {
+      "path": "data/menu/logo/co_logo.NSCR",
+      "jp_size": 1572,
+      "en_size": 1572,
+      "delta": 0,
+      "jp_magic": "RCSN....",
+      "en_magic": "RCSN...."
+    },
+    {
+      "path": "data/msg/Apollon.mst",
+      "jp_size": 1600,
+      "en_size": 1739,
+      "delta": 139,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/Gimmick_msg.mst",
+      "jp_size": 3370,
+      "en_size": 3832,
+      "delta": 462,
+      "jp_magic": "DMST)...",
+      "en_magic": "DMST)..."
+    },
+    {
+      "path": "data/msg/LDS_msg.mst",
+      "jp_size": 688,
+      "en_size": 685,
+      "delta": -3,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/MUESE1.mst",
+      "jp_size": 34544,
+      "en_size": 32511,
+      "delta": -2033,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/MUESE2.mst",
+      "jp_size": 9292,
+      "en_size": 9928,
+      "delta": 636,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/MUESE3.mst",
+      "jp_size": 16902,
+      "en_size": 17816,
+      "delta": 914,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/NPC_msg.mst",
+      "jp_size": 4878,
+      "en_size": 4765,
+      "delta": -113,
+      "jp_magic": "DMST)...",
+      "en_magic": "DMST)..."
+    },
+    {
+      "path": "data/msg/PartyChat.mst",
+      "jp_size": 470,
+      "en_size": 326,
+      "delta": -144,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/SUBEVENT1.mst",
+      "jp_size": 36690,
+      "en_size": 36342,
+      "delta": -348,
+      "jp_magic": "DMSTp...",
+      "en_magic": "DMSTp..."
+    },
+    {
+      "path": "data/msg/SUBEVENT10.mst",
+      "jp_size": 22606,
+      "en_size": 28179,
+      "delta": 5573,
+      "jp_magic": "DMSTr...",
+      "en_magic": "DMSTr..."
+    },
+    {
+      "path": "data/msg/SUBEVENT11.mst",
+      "jp_size": 27586,
+      "en_size": 34851,
+      "delta": 7265,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/SUBEVENT12.mst",
+      "jp_size": 3940,
+      "en_size": 4437,
+      "delta": 497,
+      "jp_magic": "DMST:...",
+      "en_magic": "DMST:..."
+    },
+    {
+      "path": "data/msg/SUBEVENT2.mst",
+      "jp_size": 32398,
+      "en_size": 38172,
+      "delta": 5774,
+      "jp_magic": "DMST^...",
+      "en_magic": "DMST^..."
+    },
+    {
+      "path": "data/msg/SUBEVENT3.mst",
+      "jp_size": 27986,
+      "en_size": 32460,
+      "delta": 4474,
+      "jp_magic": "DMSTz...",
+      "en_magic": "DMSTz..."
+    },
+    {
+      "path": "data/msg/SUBEVENT4.mst",
+      "jp_size": 33625,
+      "en_size": 40446,
+      "delta": 6821,
+      "jp_magic": "DMST~...",
+      "en_magic": "DMST~..."
+    },
+    {
+      "path": "data/msg/SUBEVENT5.mst",
+      "jp_size": 36934,
+      "en_size": 46348,
+      "delta": 9414,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/SUBEVENT6.mst",
+      "jp_size": 47380,
+      "en_size": 56026,
+      "delta": 8646,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/SUBEVENT7.mst",
+      "jp_size": 34174,
+      "en_size": 35361,
+      "delta": 1187,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/SUBEVENT8.mst",
+      "jp_size": 48034,
+      "en_size": 53549,
+      "delta": 5515,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/SUBEVENT9.mst",
+      "jp_size": 30568,
+      "en_size": 38493,
+      "delta": 7925,
+      "jp_magic": "DMST|...",
+      "en_magic": "DMST|..."
+    },
+    {
+      "path": "data/msg/Sraim.mst",
+      "jp_size": 9354,
+      "en_size": 10091,
+      "delta": 737,
+      "jp_magic": "DMSTM...",
+      "en_magic": "DMSTM..."
+    },
+    {
+      "path": "data/msg/System_msg.mst",
+      "jp_size": 1830,
+      "en_size": 1779,
+      "delta": -51,
+      "jp_magic": "DMST)...",
+      "en_magic": "DMST)..."
+    },
+    {
+      "path": "data/msg/btl_static_msg.msb",
+      "jp_size": 4027,
+      "en_size": 4169,
+      "delta": 142,
+      "jp_magic": "........",
+      "en_magic": "........"
+    },
+    {
+      "path": "data/msg/camp_static_msg.msb",
+      "jp_size": 4558,
+      "en_size": 3993,
+      "delta": -565,
+      "jp_magic": "........",
+      "en_magic": "........"
+    },
+    {
+      "path": "data/msg/chara_race_name.msb",
+      "jp_size": 86,
+      "en_size": 82,
+      "delta": -4,
+      "jp_magic": "....0...",
+      "en_magic": "....0..."
+    },
+    {
+      "path": "data/msg/chara_type_name.msb",
+      "jp_size": 1064,
+      "en_size": 1127,
+      "delta": 63,
+      "jp_magic": "L...`...",
+      "en_magic": "L...`..."
+    },
+    {
+      "path": "data/msg/fld_static_msg.msb",
+      "jp_size": 999,
+      "en_size": 948,
+      "delta": -51,
+      "jp_magic": "\".......",
+      "en_magic": "\"......."
+    },
+    {
+      "path": "data/msg/tutorial.mst",
+      "jp_size": 12858,
+      "en_size": 12392,
+      "delta": -466,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/warning_static_msg.msb",
+      "jp_size": 2378,
+      "en_size": 2171,
+      "delta": -207,
+      "jp_magic": ":.......",
+      "en_magic": ":......."
+    },
+    {
+      "path": "data/msg/world_000.mst",
+      "jp_size": 5198,
+      "en_size": 5423,
+      "delta": 225,
+      "jp_magic": "DMST\"...",
+      "en_magic": "DMST\"..."
+    },
+    {
+      "path": "data/msg/world_001.mst",
+      "jp_size": 19597,
+      "en_size": 21348,
+      "delta": 1751,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/world_002.mst",
+      "jp_size": 6111,
+      "en_size": 6632,
+      "delta": 521,
+      "jp_magic": "DMST3...",
+      "en_magic": "DMST3..."
+    },
+    {
+      "path": "data/msg/world_003.mst",
+      "jp_size": 8772,
+      "en_size": 9145,
+      "delta": 373,
+      "jp_magic": "DMST9...",
+      "en_magic": "DMST9..."
+    },
+    {
+      "path": "data/msg/world_004.mst",
+      "jp_size": 11187,
+      "en_size": 12966,
+      "delta": 1779,
+      "jp_magic": "DMSTD...",
+      "en_magic": "DMSTD..."
+    },
+    {
+      "path": "data/msg/world_005.mst",
+      "jp_size": 8040,
+      "en_size": 8838,
+      "delta": 798,
+      "jp_magic": "DMST7...",
+      "en_magic": "DMST7..."
+    },
+    {
+      "path": "data/msg/world_006.mst",
+      "jp_size": 7308,
+      "en_size": 7948,
+      "delta": 640,
+      "jp_magic": "DMST)...",
+      "en_magic": "DMST)..."
+    },
+    {
+      "path": "data/msg/world_007.mst",
+      "jp_size": 13147,
+      "en_size": 14811,
+      "delta": 1664,
+      "jp_magic": "DMSTq...",
+      "en_magic": "DMSTq..."
+    },
+    {
+      "path": "data/msg/world_008.mst",
+      "jp_size": 9088,
+      "en_size": 10255,
+      "delta": 1167,
+      "jp_magic": "DMSTD...",
+      "en_magic": "DMSTD..."
+    },
+    {
+      "path": "data/msg/world_009.mst",
+      "jp_size": 16091,
+      "en_size": 18174,
+      "delta": 2083,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/world_010.mst",
+      "jp_size": 1403,
+      "en_size": 1579,
+      "delta": 176,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/msg/world_011.mst",
+      "jp_size": 7439,
+      "en_size": 7278,
+      "delta": -161,
+      "jp_magic": "DMST8...",
+      "en_magic": "DMST8..."
+    },
+    {
+      "path": "data/msg/world_012.mst",
+      "jp_size": 7228,
+      "en_size": 7833,
+      "delta": 605,
+      "jp_magic": "DMST0...",
+      "en_magic": "DMST0..."
+    },
+    {
+      "path": "data/msg/world_013.mst",
+      "jp_size": 14835,
+      "en_size": 16630,
+      "delta": 1795,
+      "jp_magic": "DMSTi...",
+      "en_magic": "DMSTi..."
+    },
+    {
+      "path": "data/msg/world_014.mst",
+      "jp_size": 3019,
+      "en_size": 3381,
+      "delta": 362,
+      "jp_magic": "DMST....",
+      "en_magic": "DMST...."
+    },
+    {
+      "path": "data/script/field/2ar.scripb",
+      "jp_size": 31579,
+      "en_size": 31559,
+      "delta": -20,
+      "jp_magic": "DCPB.z..",
+      "en_magic": "DCPB.z.."
+    },
+    {
+      "path": "data/script/field/2eu.scripb",
+      "jp_size": 33590,
+      "en_size": 33570,
+      "delta": -20,
+      "jp_magic": "DCPBx...",
+      "en_magic": "DCPBx..."
+    },
+    {
+      "path": "data/script/field/2me.scripb",
+      "jp_size": 33146,
+      "en_size": 33126,
+      "delta": -20,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/2po.scripb",
+      "jp_size": 34438,
+      "en_size": 34418,
+      "delta": -20,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/2ro.scripb",
+      "jp_size": 34382,
+      "en_size": 34362,
+      "delta": -20,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/2rp.scripb",
+      "jp_size": 37469,
+      "en_size": 37457,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/2ta.scripb",
+      "jp_size": 36026,
+      "en_size": 35993,
+      "delta": -33,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/2ur.scripb",
+      "jp_size": 35706,
+      "en_size": 35686,
+      "delta": -20,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/camp_atropos.scripb",
+      "jp_size": 31905,
+      "en_size": 31889,
+      "delta": -16,
+      "jp_magic": "DCPB.{..",
+      "en_magic": "DCPB.{.."
+    },
+    {
+      "path": "data/script/field/camp_clotho.scripb",
+      "jp_size": 45655,
+      "en_size": 45603,
+      "delta": -52,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/camp_helptalk.scripb",
+      "jp_size": 33931,
+      "en_size": 33919,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/camp_lakhesis.scripb",
+      "jp_size": 26187,
+      "en_size": 26175,
+      "delta": -12,
+      "jp_magic": "DCPB.e..",
+      "en_magic": "DCPB.e.."
+    },
+    {
+      "path": "data/script/field/e00.scripb",
+      "jp_size": 21773,
+      "en_size": 21763,
+      "delta": -10,
+      "jp_magic": "DCPB.T..",
+      "en_magic": "DCPB.T.."
+    },
+    {
+      "path": "data/script/field/e01.scripb",
+      "jp_size": 21639,
+      "en_size": 21617,
+      "delta": -22,
+      "jp_magic": "DCPB.S..",
+      "en_magic": "DCPB.S.."
+    },
+    {
+      "path": "data/script/field/e02.scripb",
+      "jp_size": 21783,
+      "en_size": 21762,
+      "delta": -21,
+      "jp_magic": "DCPB.T..",
+      "en_magic": "DCPB.T.."
+    },
+    {
+      "path": "data/script/field/e03.scripb",
+      "jp_size": 21469,
+      "en_size": 21445,
+      "delta": -24,
+      "jp_magic": "DCPBHS..",
+      "en_magic": "DCPBHS.."
+    },
+    {
+      "path": "data/script/field/eu1.scripb",
+      "jp_size": 73125,
+      "en_size": 73044,
+      "delta": -81,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/eve02.scripb",
+      "jp_size": 21288,
+      "en_size": 21276,
+      "delta": -12,
+      "jp_magic": "DCPB.R..",
+      "en_magic": "DCPB.R.."
+    },
+    {
+      "path": "data/script/field/eve03.scripb",
+      "jp_size": 87191,
+      "en_size": 87259,
+      "delta": 68,
+      "jp_magic": "DCPB8R..",
+      "en_magic": "DCPB8R.."
+    },
+    {
+      "path": "data/script/field/k02.scripb",
+      "jp_size": 44954,
+      "en_size": 44934,
+      "delta": -20,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/k03.scripb",
+      "jp_size": 40825,
+      "en_size": 40788,
+      "delta": -37,
+      "jp_magic": "DCPBH...",
+      "en_magic": "DCPBH..."
+    },
+    {
+      "path": "data/script/field/k04.scripb",
+      "jp_size": 23673,
+      "en_size": 23661,
+      "delta": -12,
+      "jp_magic": "DCPB.[..",
+      "en_magic": "DCPB.[.."
+    },
+    {
+      "path": "data/script/field/k05.scripb",
+      "jp_size": 42603,
+      "en_size": 42585,
+      "delta": -18,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/k06.scripb",
+      "jp_size": 33862,
+      "en_size": 33842,
+      "delta": -20,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/k07.scripb",
+      "jp_size": 39972,
+      "en_size": 39952,
+      "delta": -20,
+      "jp_magic": "DCPBH...",
+      "en_magic": "DCPBH..."
+    },
+    {
+      "path": "data/script/field/k09.scripb",
+      "jp_size": 69279,
+      "en_size": 69243,
+      "delta": -36,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/ka1.scripb",
+      "jp_size": 33826,
+      "en_size": 33806,
+      "delta": -20,
+      "jp_magic": "DCPBd...",
+      "en_magic": "DCPBd..."
+    },
+    {
+      "path": "data/script/field/m01.scripb",
+      "jp_size": 46036,
+      "en_size": 46007,
+      "delta": -29,
+      "jp_magic": "DCPBl...",
+      "en_magic": "DCPBl..."
+    },
+    {
+      "path": "data/script/field/m02.scripb",
+      "jp_size": 37174,
+      "en_size": 37162,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m03.scripb",
+      "jp_size": 29719,
+      "en_size": 29707,
+      "delta": -12,
+      "jp_magic": "DCPB.s..",
+      "en_magic": "DCPB.s.."
+    },
+    {
+      "path": "data/script/field/m04.scripb",
+      "jp_size": 42126,
+      "en_size": 42114,
+      "delta": -12,
+      "jp_magic": "DCPB ...",
+      "en_magic": "DCPB ..."
+    },
+    {
+      "path": "data/script/field/m05.scripb",
+      "jp_size": 45718,
+      "en_size": 45706,
+      "delta": -12,
+      "jp_magic": "DCPB(...",
+      "en_magic": "DCPB(..."
+    },
+    {
+      "path": "data/script/field/m06.scripb",
+      "jp_size": 29182,
+      "en_size": 29170,
+      "delta": -12,
+      "jp_magic": "DCPB.q..",
+      "en_magic": "DCPB.q.."
+    },
+    {
+      "path": "data/script/field/m07.scripb",
+      "jp_size": 31102,
+      "en_size": 31090,
+      "delta": -12,
+      "jp_magic": "DCPB.y..",
+      "en_magic": "DCPB.y.."
+    },
+    {
+      "path": "data/script/field/m08.scripb",
+      "jp_size": 67691,
+      "en_size": 67653,
+      "delta": -38,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m09.scripb",
+      "jp_size": 29594,
+      "en_size": 29582,
+      "delta": -12,
+      "jp_magic": "DCPB,s..",
+      "en_magic": "DCPB,s.."
+    },
+    {
+      "path": "data/script/field/m10.scripb",
+      "jp_size": 32448,
+      "en_size": 32436,
+      "delta": -12,
+      "jp_magic": "DCPB8~..",
+      "en_magic": "DCPB8~.."
+    },
+    {
+      "path": "data/script/field/m11.scripb",
+      "jp_size": 37634,
+      "en_size": 37622,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m12.scripb",
+      "jp_size": 35190,
+      "en_size": 35178,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m13.scripb",
+      "jp_size": 35326,
+      "en_size": 35314,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m14.scripb",
+      "jp_size": 36182,
+      "en_size": 36170,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m15.scripb",
+      "jp_size": 35550,
+      "en_size": 35538,
+      "delta": -12,
+      "jp_magic": "DCPBp...",
+      "en_magic": "DCPBp..."
+    },
+    {
+      "path": "data/script/field/m16.scripb",
+      "jp_size": 33490,
+      "en_size": 33478,
+      "delta": -12,
+      "jp_magic": "DCPBd...",
+      "en_magic": "DCPBd..."
+    },
+    {
+      "path": "data/script/field/m17.scripb",
+      "jp_size": 47858,
+      "en_size": 47846,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m18.scripb",
+      "jp_size": 39754,
+      "en_size": 39742,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m19.scripb",
+      "jp_size": 39678,
+      "en_size": 39666,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m20.scripb",
+      "jp_size": 41538,
+      "en_size": 41526,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m22.scripb",
+      "jp_size": 31746,
+      "en_size": 31683,
+      "delta": -63,
+      "jp_magic": "DCPB.y..",
+      "en_magic": "DCPB.y.."
+    },
+    {
+      "path": "data/script/field/m23.scripb",
+      "jp_size": 43282,
+      "en_size": 43270,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m24.scripb",
+      "jp_size": 44394,
+      "en_size": 44375,
+      "delta": -19,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m25.scripb",
+      "jp_size": 55386,
+      "en_size": 55374,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m26.scripb",
+      "jp_size": 79954,
+      "en_size": 79937,
+      "delta": -17,
+      "jp_magic": "DCPB.6..",
+      "en_magic": "DCPB.6.."
+    },
+    {
+      "path": "data/script/field/m27.scripb",
+      "jp_size": 90685,
+      "en_size": 90660,
+      "delta": -25,
+      "jp_magic": "DCPBD^..",
+      "en_magic": "DCPBD^.."
+    },
+    {
+      "path": "data/script/field/m28.scripb",
+      "jp_size": 70177,
+      "en_size": 70163,
+      "delta": -14,
+      "jp_magic": "DCPB0...",
+      "en_magic": "DCPB0..."
+    },
+    {
+      "path": "data/script/field/m29.scripb",
+      "jp_size": 86890,
+      "en_size": 86869,
+      "delta": -21,
+      "jp_magic": "DCPB.P..",
+      "en_magic": "DCPB.P.."
+    },
+    {
+      "path": "data/script/field/m30.scripb",
+      "jp_size": 41368,
+      "en_size": 41347,
+      "delta": -21,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m31.scripb",
+      "jp_size": 91721,
+      "en_size": 91689,
+      "delta": -32,
+      "jp_magic": "DCPB@c..",
+      "en_magic": "DCPB@c.."
+    },
+    {
+      "path": "data/script/field/m32.scripb",
+      "jp_size": 51676,
+      "en_size": 51650,
+      "delta": -26,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m33.scripb",
+      "jp_size": 44882,
+      "en_size": 44864,
+      "delta": -18,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m34.scripb",
+      "jp_size": 61931,
+      "en_size": 61914,
+      "delta": -17,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m37.scripb",
+      "jp_size": 41621,
+      "en_size": 41609,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m38.scripb",
+      "jp_size": 45956,
+      "en_size": 45910,
+      "delta": -46,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m39.scripb",
+      "jp_size": 57026,
+      "en_size": 57014,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m40.scripb",
+      "jp_size": 39058,
+      "en_size": 39037,
+      "delta": -21,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/m41.scripb",
+      "jp_size": 52920,
+      "en_size": 52899,
+      "delta": -21,
+      "jp_magic": "DCPB,...",
+      "en_magic": "DCPB,..."
+    },
+    {
+      "path": "data/script/field/m42.scripb",
+      "jp_size": 45764,
+      "en_size": 45741,
+      "delta": -23,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/me1.scripb",
+      "jp_size": 29615,
+      "en_size": 29603,
+      "delta": -12,
+      "jp_magic": "DCPBDs..",
+      "en_magic": "DCPBDs.."
+    },
+    {
+      "path": "data/script/field/pillar01.scripb",
+      "jp_size": 24482,
+      "en_size": 24470,
+      "delta": -12,
+      "jp_magic": "DCPB4_..",
+      "en_magic": "DCPB4_.."
+    },
+    {
+      "path": "data/script/field/po1.scripb",
+      "jp_size": 22763,
+      "en_size": 22751,
+      "delta": -12,
+      "jp_magic": "DCPB.X..",
+      "en_magic": "DCPB.X.."
+    },
+    {
+      "path": "data/script/field/po2.scripb",
+      "jp_size": 22307,
+      "en_size": 22295,
+      "delta": -12,
+      "jp_magic": "DCPB.V..",
+      "en_magic": "DCPB.V.."
+    },
+    {
+      "path": "data/script/field/po3.scripb",
+      "jp_size": 31523,
+      "en_size": 31503,
+      "delta": -20,
+      "jp_magic": "DCPB.z..",
+      "en_magic": "DCPB.z.."
+    },
+    {
+      "path": "data/script/field/reio00.scripb",
+      "jp_size": 15595,
+      "en_size": 15596,
+      "delta": 1,
+      "jp_magic": "DCPB$<..",
+      "en_magic": "DCPB$<.."
+    },
+    {
+      "path": "data/script/field/ro1.scripb",
+      "jp_size": 25683,
+      "en_size": 25671,
+      "delta": -12,
+      "jp_magic": "DCPB.c..",
+      "en_magic": "DCPB.c.."
+    },
+    {
+      "path": "data/script/field/ro2.scripb",
+      "jp_size": 33518,
+      "en_size": 33498,
+      "delta": -20,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/rp1.scripb",
+      "jp_size": 34935,
+      "en_size": 34915,
+      "delta": -20,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/s06.scripb",
+      "jp_size": 55382,
+      "en_size": 55387,
+      "delta": 5,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/ta1.scripb",
+      "jp_size": 64523,
+      "en_size": 64505,
+      "delta": -18,
+      "jp_magic": "DCPB ...",
+      "en_magic": "DCPB ..."
+    },
+    {
+      "path": "data/script/field/ur0.scripb",
+      "jp_size": 16685,
+      "en_size": 16673,
+      "delta": -12,
+      "jp_magic": "DCPB.@..",
+      "en_magic": "DCPB.@.."
+    },
+    {
+      "path": "data/script/field/ur1.scripb",
+      "jp_size": 28384,
+      "en_size": 28364,
+      "delta": -20,
+      "jp_magic": "DCPBDn..",
+      "en_magic": "DCPBDn.."
+    },
+    {
+      "path": "data/script/field/ura.scripb",
+      "jp_size": 24296,
+      "en_size": 24284,
+      "delta": -12,
+      "jp_magic": "DCPBl^..",
+      "en_magic": "DCPBl^.."
+    },
+    {
+      "path": "data/script/field/w01d01a03.scripb",
+      "jp_size": 34167,
+      "en_size": 34155,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w01d02a01.scripb",
+      "jp_size": 33092,
+      "en_size": 33087,
+      "delta": -5,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w01d02a02.scripb",
+      "jp_size": 22281,
+      "en_size": 22269,
+      "delta": -12,
+      "jp_magic": "DCPBXV..",
+      "en_magic": "DCPBXV.."
+    },
+    {
+      "path": "data/script/field/w01d02a03.scripb",
+      "jp_size": 36744,
+      "en_size": 36732,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w01d02a04.scripb",
+      "jp_size": 22273,
+      "en_size": 22261,
+      "delta": -12,
+      "jp_magic": "DCPBPV..",
+      "en_magic": "DCPBPV.."
+    },
+    {
+      "path": "data/script/field/w01d02a05.scripb",
+      "jp_size": 49070,
+      "en_size": 49058,
+      "delta": -12,
+      "jp_magic": "DCPBT...",
+      "en_magic": "DCPBT..."
+    },
+    {
+      "path": "data/script/field/w01d02a06.scripb",
+      "jp_size": 41849,
+      "en_size": 41913,
+      "delta": 64,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w01d03a03.scripb",
+      "jp_size": 29090,
+      "en_size": 29078,
+      "delta": -12,
+      "jp_magic": "DCPB.p..",
+      "en_magic": "DCPB.p.."
+    },
+    {
+      "path": "data/script/field/w01d03a04.scripb",
+      "jp_size": 27059,
+      "en_size": 27047,
+      "delta": -12,
+      "jp_magic": "DCPB.h..",
+      "en_magic": "DCPB.h.."
+    },
+    {
+      "path": "data/script/field/w01d03a06.scripb",
+      "jp_size": 46974,
+      "en_size": 46962,
+      "delta": -12,
+      "jp_magic": "DCPBh...",
+      "en_magic": "DCPBh..."
+    },
+    {
+      "path": "data/script/field/w01f02a01.scripb",
+      "jp_size": 46619,
+      "en_size": 46607,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w01f03a01.scripb",
+      "jp_size": 21060,
+      "en_size": 21048,
+      "delta": -12,
+      "jp_magic": "DCPB.Q..",
+      "en_magic": "DCPB.Q.."
+    },
+    {
+      "path": "data/script/field/w01f04a01.scripb",
+      "jp_size": 45104,
+      "en_size": 45092,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w01f05a01.scripb",
+      "jp_size": 20307,
+      "en_size": 20295,
+      "delta": -12,
+      "jp_magic": "DCPB.N..",
+      "en_magic": "DCPB.N.."
+    },
+    {
+      "path": "data/script/field/w01t01a01.scripb",
+      "jp_size": 26304,
+      "en_size": 26309,
+      "delta": 5,
+      "jp_magic": "DCPB.e..",
+      "en_magic": "DCPB.e.."
+    },
+    {
+      "path": "data/script/field/w01t01a02.scripb",
+      "jp_size": 42201,
+      "en_size": 42189,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w01t01a05.scripb",
+      "jp_size": 36612,
+      "en_size": 36600,
+      "delta": -12,
+      "jp_magic": "DCPBT...",
+      "en_magic": "DCPBT..."
+    },
+    {
+      "path": "data/script/field/w01t01a09.scripb",
+      "jp_size": 65121,
+      "en_size": 65137,
+      "delta": 16,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w01t02a01.scripb",
+      "jp_size": 38999,
+      "en_size": 38987,
+      "delta": -12,
+      "jp_magic": "DCPBp...",
+      "en_magic": "DCPBp..."
+    },
+    {
+      "path": "data/script/field/w01t02a05.scripb",
+      "jp_size": 22316,
+      "en_size": 22304,
+      "delta": -12,
+      "jp_magic": "DCPB.V..",
+      "en_magic": "DCPB.V.."
+    },
+    {
+      "path": "data/script/field/w01t04a01.scripb",
+      "jp_size": 38169,
+      "en_size": 38157,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w01t04a02.scripb",
+      "jp_size": 77776,
+      "en_size": 77753,
+      "delta": -23,
+      "jp_magic": "DCPBx,..",
+      "en_magic": "DCPBx,.."
+    },
+    {
+      "path": "data/script/field/w01t05a01.scripb",
+      "jp_size": 37038,
+      "en_size": 37026,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w02d01a01.scripb",
+      "jp_size": 30753,
+      "en_size": 30741,
+      "delta": -12,
+      "jp_magic": "DCPB0w..",
+      "en_magic": "DCPB0w.."
+    },
+    {
+      "path": "data/script/field/w02d01a03.scripb",
+      "jp_size": 22599,
+      "en_size": 22587,
+      "delta": -12,
+      "jp_magic": "DCPB.W..",
+      "en_magic": "DCPB.W.."
+    },
+    {
+      "path": "data/script/field/w02d01a04.scripb",
+      "jp_size": 28005,
+      "en_size": 27993,
+      "delta": -12,
+      "jp_magic": "DCPB.l..",
+      "en_magic": "DCPB.l.."
+    },
+    {
+      "path": "data/script/field/w02d01a05.scripb",
+      "jp_size": 81774,
+      "en_size": 81726,
+      "delta": -48,
+      "jp_magic": "DCPB.<..",
+      "en_magic": "DCPB.<.."
+    },
+    {
+      "path": "data/script/field/w02d01a06.scripb",
+      "jp_size": 31994,
+      "en_size": 31985,
+      "delta": -9,
+      "jp_magic": "DCPB.{..",
+      "en_magic": "DCPB.{.."
+    },
+    {
+      "path": "data/script/field/w02d01a10.scripb",
+      "jp_size": 21498,
+      "en_size": 21486,
+      "delta": -12,
+      "jp_magic": "DCPB.S..",
+      "en_magic": "DCPB.S.."
+    },
+    {
+      "path": "data/script/field/w02d01a21.scripb",
+      "jp_size": 46292,
+      "en_size": 46280,
+      "delta": -12,
+      "jp_magic": "DCPBd...",
+      "en_magic": "DCPBd..."
+    },
+    {
+      "path": "data/script/field/w02d01a23.scripb",
+      "jp_size": 28834,
+      "en_size": 28798,
+      "delta": -36,
+      "jp_magic": "DCPB.n..",
+      "en_magic": "DCPB.n.."
+    },
+    {
+      "path": "data/script/field/w02d01a24.scripb",
+      "jp_size": 42262,
+      "en_size": 42250,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w02d01a31.scripb",
+      "jp_size": 31454,
+      "en_size": 31425,
+      "delta": -29,
+      "jp_magic": "DCPB,y..",
+      "en_magic": "DCPB,y.."
+    },
+    {
+      "path": "data/script/field/w02d01a32.scripb",
+      "jp_size": 53578,
+      "en_size": 53565,
+      "delta": -13,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w02f01a01.scripb",
+      "jp_size": 42474,
+      "en_size": 42538,
+      "delta": 64,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w02f02a01.scripb",
+      "jp_size": 29602,
+      "en_size": 29678,
+      "delta": 76,
+      "jp_magic": "DCPBdr..",
+      "en_magic": "DCPBdr.."
+    },
+    {
+      "path": "data/script/field/w02t01a01.scripb",
+      "jp_size": 25331,
+      "en_size": 25319,
+      "delta": -12,
+      "jp_magic": "DCPB.a..",
+      "en_magic": "DCPB.a.."
+    },
+    {
+      "path": "data/script/field/w02t01a05.scripb",
+      "jp_size": 22288,
+      "en_size": 22276,
+      "delta": -12,
+      "jp_magic": "DCPB.U..",
+      "en_magic": "DCPB.U.."
+    },
+    {
+      "path": "data/script/field/w02t02a01.scripb",
+      "jp_size": 34105,
+      "en_size": 34093,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w02t03a01.scripb",
+      "jp_size": 29654,
+      "en_size": 29642,
+      "delta": -12,
+      "jp_magic": "DCPB<s..",
+      "en_magic": "DCPB<s.."
+    },
+    {
+      "path": "data/script/field/w03d01a01.scripb",
+      "jp_size": 19115,
+      "en_size": 19101,
+      "delta": -14,
+      "jp_magic": "DCPB0J..",
+      "en_magic": "DCPB0J.."
+    },
+    {
+      "path": "data/script/field/w03d01a03.scripb",
+      "jp_size": 35158,
+      "en_size": 35146,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w03d02a01.scripb",
+      "jp_size": 37677,
+      "en_size": 37655,
+      "delta": -22,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w03d02a02.scripb",
+      "jp_size": 29704,
+      "en_size": 29703,
+      "delta": -1,
+      "jp_magic": "DCPB.q..",
+      "en_magic": "DCPB.q.."
+    },
+    {
+      "path": "data/script/field/w03d02a03.scripb",
+      "jp_size": 14811,
+      "en_size": 14810,
+      "delta": -1,
+      "jp_magic": "DCPBp8..",
+      "en_magic": "DCPBp8.."
+    },
+    {
+      "path": "data/script/field/w03d02a04.scripb",
+      "jp_size": 15227,
+      "en_size": 15226,
+      "delta": -1,
+      "jp_magic": "DCPB.:..",
+      "en_magic": "DCPB.:.."
+    },
+    {
+      "path": "data/script/field/w03d02a05.scripb",
+      "jp_size": 15251,
+      "en_size": 15250,
+      "delta": -1,
+      "jp_magic": "DCPB(:..",
+      "en_magic": "DCPB(:.."
+    },
+    {
+      "path": "data/script/field/w03d02a06.scripb",
+      "jp_size": 15211,
+      "en_size": 15210,
+      "delta": -1,
+      "jp_magic": "DCPB.:..",
+      "en_magic": "DCPB.:.."
+    },
+    {
+      "path": "data/script/field/w03d02a07.scripb",
+      "jp_size": 15219,
+      "en_size": 15218,
+      "delta": -1,
+      "jp_magic": "DCPB.:..",
+      "en_magic": "DCPB.:.."
+    },
+    {
+      "path": "data/script/field/w03d02a08.scripb",
+      "jp_size": 27867,
+      "en_size": 27855,
+      "delta": -12,
+      "jp_magic": "DCPB.k..",
+      "en_magic": "DCPB.k.."
+    },
+    {
+      "path": "data/script/field/w03f01a01.scripb",
+      "jp_size": 21061,
+      "en_size": 21049,
+      "delta": -12,
+      "jp_magic": "DCPB.Q..",
+      "en_magic": "DCPB.Q.."
+    },
+    {
+      "path": "data/script/field/w03f02a01.scripb",
+      "jp_size": 57196,
+      "en_size": 57260,
+      "delta": 64,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w03t01a01.scripb",
+      "jp_size": 62012,
+      "en_size": 62003,
+      "delta": -9,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w03t01a02.scripb",
+      "jp_size": 32561,
+      "en_size": 32549,
+      "delta": -12,
+      "jp_magic": "DCPB.~..",
+      "en_magic": "DCPB.~.."
+    },
+    {
+      "path": "data/script/field/w03t01a03.scripb",
+      "jp_size": 32561,
+      "en_size": 32549,
+      "delta": -12,
+      "jp_magic": "DCPB.~..",
+      "en_magic": "DCPB.~.."
+    },
+    {
+      "path": "data/script/field/w03t01a04.scripb",
+      "jp_size": 32561,
+      "en_size": 32549,
+      "delta": -12,
+      "jp_magic": "DCPB.~..",
+      "en_magic": "DCPB.~.."
+    },
+    {
+      "path": "data/script/field/w03t01a05.scripb",
+      "jp_size": 22720,
+      "en_size": 22708,
+      "delta": -12,
+      "jp_magic": "DCPB.W..",
+      "en_magic": "DCPB.W.."
+    },
+    {
+      "path": "data/script/field/w03t01a06.scripb",
+      "jp_size": 24882,
+      "en_size": 24870,
+      "delta": -12,
+      "jp_magic": "DCPB.`..",
+      "en_magic": "DCPB.`.."
+    },
+    {
+      "path": "data/script/field/w03t01a07.scripb",
+      "jp_size": 17669,
+      "en_size": 17657,
+      "delta": -12,
+      "jp_magic": "DCPB.D..",
+      "en_magic": "DCPB.D.."
+    },
+    {
+      "path": "data/script/field/w03t02a01.scripb",
+      "jp_size": 29654,
+      "en_size": 29642,
+      "delta": -12,
+      "jp_magic": "DCPB<s..",
+      "en_magic": "DCPB<s.."
+    },
+    {
+      "path": "data/script/field/w04d01a05.scripb",
+      "jp_size": 23756,
+      "en_size": 23832,
+      "delta": 76,
+      "jp_magic": "DCPB.[..",
+      "en_magic": "DCPB.[.."
+    },
+    {
+      "path": "data/script/field/w04d01a10.scripb",
+      "jp_size": 32582,
+      "en_size": 32565,
+      "delta": -17,
+      "jp_magic": "DCPBh~..",
+      "en_magic": "DCPBh~.."
+    },
+    {
+      "path": "data/script/field/w04d01a11.scripb",
+      "jp_size": 32753,
+      "en_size": 32720,
+      "delta": -33,
+      "jp_magic": "DCPB }..",
+      "en_magic": "DCPB }.."
+    },
+    {
+      "path": "data/script/field/w04d02a04.scripb",
+      "jp_size": 3872,
+      "en_size": 3881,
+      "delta": 9,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w04d03a01.scripb",
+      "jp_size": 37331,
+      "en_size": 37335,
+      "delta": 4,
+      "jp_magic": "DCPBD...",
+      "en_magic": "DCPBD..."
+    },
+    {
+      "path": "data/script/field/w04f01a01.scripb",
+      "jp_size": 23724,
+      "en_size": 23812,
+      "delta": 88,
+      "jp_magic": "DCPB.[..",
+      "en_magic": "DCPB.[.."
+    },
+    {
+      "path": "data/script/field/w04f03a01.scripb",
+      "jp_size": 46053,
+      "en_size": 46129,
+      "delta": 76,
+      "jp_magic": "DCPB`...",
+      "en_magic": "DCPB`..."
+    },
+    {
+      "path": "data/script/field/w04f05a01.scripb",
+      "jp_size": 24004,
+      "en_size": 24092,
+      "delta": 88,
+      "jp_magic": "DCPB.\\..",
+      "en_magic": "DCPB.\\.."
+    },
+    {
+      "path": "data/script/field/w04t01a02.scripb",
+      "jp_size": 22293,
+      "en_size": 22281,
+      "delta": -12,
+      "jp_magic": "DCPB.V..",
+      "en_magic": "DCPB.V.."
+    },
+    {
+      "path": "data/script/field/w04t02a01.scripb",
+      "jp_size": 32210,
+      "en_size": 32198,
+      "delta": -12,
+      "jp_magic": "DCPB.}..",
+      "en_magic": "DCPB.}.."
+    },
+    {
+      "path": "data/script/field/w04t02a05.scripb",
+      "jp_size": 20662,
+      "en_size": 20650,
+      "delta": -12,
+      "jp_magic": "DCPB.O..",
+      "en_magic": "DCPB.O.."
+    },
+    {
+      "path": "data/script/field/w04t02a06.scripb",
+      "jp_size": 60369,
+      "en_size": 60357,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w04t03a01.scripb",
+      "jp_size": 36475,
+      "en_size": 36463,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w04t03a02.scripb",
+      "jp_size": 35235,
+      "en_size": 35223,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w04t03a05.scripb",
+      "jp_size": 19324,
+      "en_size": 19312,
+      "delta": -12,
+      "jp_magic": "DCPB.J..",
+      "en_magic": "DCPB.J.."
+    },
+    {
+      "path": "data/script/field/w04t04a01.scripb",
+      "jp_size": 29582,
+      "en_size": 29570,
+      "delta": -12,
+      "jp_magic": "DCPB.r..",
+      "en_magic": "DCPB.r.."
+    },
+    {
+      "path": "data/script/field/w05d01a01.scripb",
+      "jp_size": 33604,
+      "en_size": 33593,
+      "delta": -11,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w05d01a02.scripb",
+      "jp_size": 61868,
+      "en_size": 61835,
+      "delta": -33,
+      "jp_magic": "DCPBp...",
+      "en_magic": "DCPBp..."
+    },
+    {
+      "path": "data/script/field/w05d01a03.scripb",
+      "jp_size": 32972,
+      "en_size": 32961,
+      "delta": -11,
+      "jp_magic": "DCPB,...",
+      "en_magic": "DCPB,..."
+    },
+    {
+      "path": "data/script/field/w05d01a04.scripb",
+      "jp_size": 39304,
+      "en_size": 39292,
+      "delta": -12,
+      "jp_magic": "DCPB\\...",
+      "en_magic": "DCPB\\..."
+    },
+    {
+      "path": "data/script/field/w05d01a05.scripb",
+      "jp_size": 21071,
+      "en_size": 21059,
+      "delta": -12,
+      "jp_magic": "DCPB.Q..",
+      "en_magic": "DCPB.Q.."
+    },
+    {
+      "path": "data/script/field/w05d01a06.scripb",
+      "jp_size": 21303,
+      "en_size": 21291,
+      "delta": -12,
+      "jp_magic": "DCPB.R..",
+      "en_magic": "DCPB.R.."
+    },
+    {
+      "path": "data/script/field/w05d01a07.scripb",
+      "jp_size": 21087,
+      "en_size": 21075,
+      "delta": -12,
+      "jp_magic": "DCPB.Q..",
+      "en_magic": "DCPB.Q.."
+    },
+    {
+      "path": "data/script/field/w05d01a08.scripb",
+      "jp_size": 37427,
+      "en_size": 37410,
+      "delta": -17,
+      "jp_magic": "DCPBp...",
+      "en_magic": "DCPBp..."
+    },
+    {
+      "path": "data/script/field/w05d01a09.scripb",
+      "jp_size": 21055,
+      "en_size": 21043,
+      "delta": -12,
+      "jp_magic": "DCPB.Q..",
+      "en_magic": "DCPB.Q.."
+    },
+    {
+      "path": "data/script/field/w05d01a10.scripb",
+      "jp_size": 30968,
+      "en_size": 30956,
+      "delta": -12,
+      "jp_magic": "DCPB.w..",
+      "en_magic": "DCPB.w.."
+    },
+    {
+      "path": "data/script/field/w05d01a11.scripb",
+      "jp_size": 32305,
+      "en_size": 32293,
+      "delta": -12,
+      "jp_magic": "DCPB.}..",
+      "en_magic": "DCPB.}.."
+    },
+    {
+      "path": "data/script/field/w05f01a01.scripb",
+      "jp_size": 48846,
+      "en_size": 48911,
+      "delta": 65,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w05t01a01.scripb",
+      "jp_size": 38088,
+      "en_size": 38076,
+      "delta": -12,
+      "jp_magic": "DCPB$...",
+      "en_magic": "DCPB$..."
+    },
+    {
+      "path": "data/script/field/w05t02a01.scripb",
+      "jp_size": 30078,
+      "en_size": 30066,
+      "delta": -12,
+      "jp_magic": "DCPB.t..",
+      "en_magic": "DCPB.t.."
+    },
+    {
+      "path": "data/script/field/w06d01a02.scripb",
+      "jp_size": 20759,
+      "en_size": 20747,
+      "delta": -12,
+      "jp_magic": "DCPBxP..",
+      "en_magic": "DCPBxP.."
+    },
+    {
+      "path": "data/script/field/w06d01a03.scripb",
+      "jp_size": 21456,
+      "en_size": 21444,
+      "delta": -12,
+      "jp_magic": "DCPB.R..",
+      "en_magic": "DCPB.R.."
+    },
+    {
+      "path": "data/script/field/w06d01a04.scripb",
+      "jp_size": 21528,
+      "en_size": 21516,
+      "delta": -12,
+      "jp_magic": "DCPB.S..",
+      "en_magic": "DCPB.S.."
+    },
+    {
+      "path": "data/script/field/w06d01a06.scripb",
+      "jp_size": 24418,
+      "en_size": 24388,
+      "delta": -30,
+      "jp_magic": "DCPB.]..",
+      "en_magic": "DCPB.].."
+    },
+    {
+      "path": "data/script/field/w06d02a01.scripb",
+      "jp_size": 37209,
+      "en_size": 37197,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w06d02a02.scripb",
+      "jp_size": 25861,
+      "en_size": 25858,
+      "delta": -3,
+      "jp_magic": "DCPB.d..",
+      "en_magic": "DCPB.d.."
+    },
+    {
+      "path": "data/script/field/w06d02a03.scripb",
+      "jp_size": 27271,
+      "en_size": 27259,
+      "delta": -12,
+      "jp_magic": "DCPB.i..",
+      "en_magic": "DCPB.i.."
+    },
+    {
+      "path": "data/script/field/w06d02a04.scripb",
+      "jp_size": 37193,
+      "en_size": 37181,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w06d02a05.scripb",
+      "jp_size": 26999,
+      "en_size": 26987,
+      "delta": -12,
+      "jp_magic": "DCPB.h..",
+      "en_magic": "DCPB.h.."
+    },
+    {
+      "path": "data/script/field/w06d02a06.scripb",
+      "jp_size": 27047,
+      "en_size": 27035,
+      "delta": -12,
+      "jp_magic": "DCPB.h..",
+      "en_magic": "DCPB.h.."
+    },
+    {
+      "path": "data/script/field/w06d02a07.scripb",
+      "jp_size": 31234,
+      "en_size": 31231,
+      "delta": -3,
+      "jp_magic": "DCPB.x..",
+      "en_magic": "DCPB.x.."
+    },
+    {
+      "path": "data/script/field/w06f02a01.scripb",
+      "jp_size": 32787,
+      "en_size": 32863,
+      "delta": 76,
+      "jp_magic": "DCPB.~..",
+      "en_magic": "DCPB.~.."
+    },
+    {
+      "path": "data/script/field/w06f03a01.scripb",
+      "jp_size": 31149,
+      "en_size": 31225,
+      "delta": 76,
+      "jp_magic": "DCPBpx..",
+      "en_magic": "DCPBpx.."
+    },
+    {
+      "path": "data/script/field/w06t01a01.scripb",
+      "jp_size": 46369,
+      "en_size": 46357,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w06t01a05.scripb",
+      "jp_size": 19324,
+      "en_size": 19312,
+      "delta": -12,
+      "jp_magic": "DCPB.J..",
+      "en_magic": "DCPB.J.."
+    },
+    {
+      "path": "data/script/field/w06t01a08.scripb",
+      "jp_size": 18945,
+      "en_size": 18933,
+      "delta": -12,
+      "jp_magic": "DCPB.I..",
+      "en_magic": "DCPB.I.."
+    },
+    {
+      "path": "data/script/field/w06t01a09.scripb",
+      "jp_size": 41173,
+      "en_size": 41358,
+      "delta": 185,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w06t03a04.scripb",
+      "jp_size": 99080,
+      "en_size": 99068,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w06t04a01.scripb",
+      "jp_size": 29582,
+      "en_size": 29570,
+      "delta": -12,
+      "jp_magic": "DCPB.r..",
+      "en_magic": "DCPB.r.."
+    },
+    {
+      "path": "data/script/field/w07d01a01.scripb",
+      "jp_size": 38481,
+      "en_size": 38569,
+      "delta": 88,
+      "jp_magic": "DCPB@...",
+      "en_magic": "DCPB@..."
+    },
+    {
+      "path": "data/script/field/w07d01a04.scripb",
+      "jp_size": 33306,
+      "en_size": 33291,
+      "delta": -15,
+      "jp_magic": "DCPB`...",
+      "en_magic": "DCPB`..."
+    },
+    {
+      "path": "data/script/field/w07d01a05.scripb",
+      "jp_size": 23860,
+      "en_size": 23948,
+      "delta": 88,
+      "jp_magic": "DCPB8\\..",
+      "en_magic": "DCPB8\\.."
+    },
+    {
+      "path": "data/script/field/w07d02a01.scripb",
+      "jp_size": 29323,
+      "en_size": 29311,
+      "delta": -12,
+      "jp_magic": "DCPB.q..",
+      "en_magic": "DCPB.q.."
+    },
+    {
+      "path": "data/script/field/w07d02a02.scripb",
+      "jp_size": 23708,
+      "en_size": 23796,
+      "delta": 88,
+      "jp_magic": "DCPB.[..",
+      "en_magic": "DCPB.[.."
+    },
+    {
+      "path": "data/script/field/w07d02a03.scripb",
+      "jp_size": 19293,
+      "en_size": 19281,
+      "delta": -12,
+      "jp_magic": "DCPB.K..",
+      "en_magic": "DCPB.K.."
+    },
+    {
+      "path": "data/script/field/w07d02a06.scripb",
+      "jp_size": 22935,
+      "en_size": 22923,
+      "delta": -12,
+      "jp_magic": "DCPB.X..",
+      "en_magic": "DCPB.X.."
+    },
+    {
+      "path": "data/script/field/w07d02a07.scripb",
+      "jp_size": 35116,
+      "en_size": 35104,
+      "delta": -12,
+      "jp_magic": "DCPBT...",
+      "en_magic": "DCPBT..."
+    },
+    {
+      "path": "data/script/field/w07d02a09.scripb",
+      "jp_size": 39223,
+      "en_size": 39211,
+      "delta": -12,
+      "jp_magic": "DCPBp...",
+      "en_magic": "DCPBp..."
+    },
+    {
+      "path": "data/script/field/w07d02a10.scripb",
+      "jp_size": 39828,
+      "en_size": 39822,
+      "delta": -6,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w07f02a01.scripb",
+      "jp_size": 23708,
+      "en_size": 23796,
+      "delta": 88,
+      "jp_magic": "DCPB.[..",
+      "en_magic": "DCPB.[.."
+    },
+    {
+      "path": "data/script/field/w07t01a01.scripb",
+      "jp_size": 57027,
+      "en_size": 57015,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w07t01a02.scripb",
+      "jp_size": 33809,
+      "en_size": 33797,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w07t01a03.scripb",
+      "jp_size": 19924,
+      "en_size": 19912,
+      "delta": -12,
+      "jp_magic": "DCPB(M..",
+      "en_magic": "DCPB(M.."
+    },
+    {
+      "path": "data/script/field/w07t01a04.scripb",
+      "jp_size": 34857,
+      "en_size": 34845,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w07t01a06.scripb",
+      "jp_size": 27975,
+      "en_size": 27963,
+      "delta": -12,
+      "jp_magic": "DCPB.l..",
+      "en_magic": "DCPB.l.."
+    },
+    {
+      "path": "data/script/field/w07t01a10.scripb",
+      "jp_size": 44084,
+      "en_size": 44072,
+      "delta": -12,
+      "jp_magic": "DCPB8...",
+      "en_magic": "DCPB8..."
+    },
+    {
+      "path": "data/script/field/w07t02a01.scripb",
+      "jp_size": 29577,
+      "en_size": 29565,
+      "delta": -12,
+      "jp_magic": "DCPB<s..",
+      "en_magic": "DCPB<s.."
+    },
+    {
+      "path": "data/script/field/w07t02a03.scripb",
+      "jp_size": 19324,
+      "en_size": 19312,
+      "delta": -12,
+      "jp_magic": "DCPB.J..",
+      "en_magic": "DCPB.J.."
+    },
+    {
+      "path": "data/script/field/w07t02a06.scripb",
+      "jp_size": 101740,
+      "en_size": 101715,
+      "delta": -25,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w07t02a07.scripb",
+      "jp_size": 22462,
+      "en_size": 22450,
+      "delta": -12,
+      "jp_magic": "DCPBPW..",
+      "en_magic": "DCPBPW.."
+    },
+    {
+      "path": "data/script/field/w07t03a01.scripb",
+      "jp_size": 54504,
+      "en_size": 54492,
+      "delta": -12,
+      "jp_magic": "DCPB@...",
+      "en_magic": "DCPB@..."
+    },
+    {
+      "path": "data/script/field/w07t04a01.scripb",
+      "jp_size": 29582,
+      "en_size": 29570,
+      "delta": -12,
+      "jp_magic": "DCPB.r..",
+      "en_magic": "DCPB.r.."
+    },
+    {
+      "path": "data/script/field/w08d01a15.scripb",
+      "jp_size": 94382,
+      "en_size": 94370,
+      "delta": -12,
+      "jp_magic": "DCPB|j..",
+      "en_magic": "DCPB|j.."
+    },
+    {
+      "path": "data/script/field/w08f01a01.scripb",
+      "jp_size": 36753,
+      "en_size": 36841,
+      "delta": 88,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w08f02a01.scripb",
+      "jp_size": 36753,
+      "en_size": 36841,
+      "delta": 88,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w08t01a01.scripb",
+      "jp_size": 29582,
+      "en_size": 29570,
+      "delta": -12,
+      "jp_magic": "DCPB.r..",
+      "en_magic": "DCPB.r.."
+    },
+    {
+      "path": "data/script/field/w08t01a02.scripb",
+      "jp_size": 29582,
+      "en_size": 29570,
+      "delta": -12,
+      "jp_magic": "DCPB.r..",
+      "en_magic": "DCPB.r.."
+    },
+    {
+      "path": "data/script/field/w09d01a01.scripb",
+      "jp_size": 33998,
+      "en_size": 34038,
+      "delta": 40,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w09d01a03.scripb",
+      "jp_size": 35076,
+      "en_size": 35064,
+      "delta": -12,
+      "jp_magic": "DCPB,...",
+      "en_magic": "DCPB,..."
+    },
+    {
+      "path": "data/script/field/w09d01a07.scripb",
+      "jp_size": 23724,
+      "en_size": 23812,
+      "delta": 88,
+      "jp_magic": "DCPB.[..",
+      "en_magic": "DCPB.[.."
+    },
+    {
+      "path": "data/script/field/w09d01a09.scripb",
+      "jp_size": 35116,
+      "en_size": 35104,
+      "delta": -12,
+      "jp_magic": "DCPBT...",
+      "en_magic": "DCPBT..."
+    },
+    {
+      "path": "data/script/field/w09d01a13.scripb",
+      "jp_size": 23692,
+      "en_size": 23780,
+      "delta": 88,
+      "jp_magic": "DCPB.[..",
+      "en_magic": "DCPB.[.."
+    },
+    {
+      "path": "data/script/field/w09d01a16.scripb",
+      "jp_size": 36706,
+      "en_size": 36694,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w09f01a01.scripb",
+      "jp_size": 40620,
+      "en_size": 40696,
+      "delta": 76,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w09t01a01.scripb",
+      "jp_size": 41951,
+      "en_size": 41939,
+      "delta": -12,
+      "jp_magic": "DCPBx...",
+      "en_magic": "DCPBx..."
+    },
+    {
+      "path": "data/script/field/w09t01a05.scripb",
+      "jp_size": 21372,
+      "en_size": 21360,
+      "delta": -12,
+      "jp_magic": "DCPB.R..",
+      "en_magic": "DCPB.R.."
+    },
+    {
+      "path": "data/script/field/w09t02a01.scripb",
+      "jp_size": 29950,
+      "en_size": 29938,
+      "delta": -12,
+      "jp_magic": "DCPBdt..",
+      "en_magic": "DCPBdt.."
+    },
+    {
+      "path": "data/script/field/w09t02a02.scripb",
+      "jp_size": 29646,
+      "en_size": 29634,
+      "delta": -12,
+      "jp_magic": "DCPB4s..",
+      "en_magic": "DCPB4s.."
+    },
+    {
+      "path": "data/script/field/w10d01a05.scripb",
+      "jp_size": 38205,
+      "en_size": 38193,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w10d01a07.scripb",
+      "jp_size": 23724,
+      "en_size": 23812,
+      "delta": 88,
+      "jp_magic": "DCPB.[..",
+      "en_magic": "DCPB.[.."
+    },
+    {
+      "path": "data/script/field/w10d01a08.scripb",
+      "jp_size": 39181,
+      "en_size": 39169,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w10d02a01.scripb",
+      "jp_size": 18341,
+      "en_size": 18429,
+      "delta": 88,
+      "jp_magic": "DCPB.F..",
+      "en_magic": "DCPB.F.."
+    },
+    {
+      "path": "data/script/field/w10d02a02.scripb",
+      "jp_size": 60022,
+      "en_size": 60005,
+      "delta": -17,
+      "jp_magic": "DCPB4...",
+      "en_magic": "DCPB4..."
+    },
+    {
+      "path": "data/script/field/w10d02a03.scripb",
+      "jp_size": 43368,
+      "en_size": 43444,
+      "delta": 76,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w10t01a01.scripb",
+      "jp_size": 30967,
+      "en_size": 30955,
+      "delta": -12,
+      "jp_magic": "DCPBTx..",
+      "en_magic": "DCPBTx.."
+    },
+    {
+      "path": "data/script/field/w10t01a02.scripb",
+      "jp_size": 35637,
+      "en_size": 35625,
+      "delta": -12,
+      "jp_magic": "DCPB8...",
+      "en_magic": "DCPB8..."
+    },
+    {
+      "path": "data/script/field/w10t01a03.scripb",
+      "jp_size": 35637,
+      "en_size": 35625,
+      "delta": -12,
+      "jp_magic": "DCPB8...",
+      "en_magic": "DCPB8..."
+    },
+    {
+      "path": "data/script/field/w10t01a04.scripb",
+      "jp_size": 35789,
+      "en_size": 35777,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w10t01a05.scripb",
+      "jp_size": 36717,
+      "en_size": 36705,
+      "delta": -12,
+      "jp_magic": "DCPBp...",
+      "en_magic": "DCPBp..."
+    },
+    {
+      "path": "data/script/field/w10t01a06.scripb",
+      "jp_size": 48165,
+      "en_size": 48188,
+      "delta": 23,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w10t01a07.scripb",
+      "jp_size": 35725,
+      "en_size": 35713,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w10t01a08.scripb",
+      "jp_size": 35789,
+      "en_size": 35777,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w10t01a09.scripb",
+      "jp_size": 35725,
+      "en_size": 35713,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w10t01a10.scripb",
+      "jp_size": 36013,
+      "en_size": 36001,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w10t01a11.scripb",
+      "jp_size": 30358,
+      "en_size": 30346,
+      "delta": -12,
+      "jp_magic": "DCPB.u..",
+      "en_magic": "DCPB.u.."
+    },
+    {
+      "path": "data/script/field/w10t01a12.scripb",
+      "jp_size": 29654,
+      "en_size": 29642,
+      "delta": -12,
+      "jp_magic": "DCPB<s..",
+      "en_magic": "DCPB<s.."
+    },
+    {
+      "path": "data/script/field/w10t01a13.scripb",
+      "jp_size": 30214,
+      "en_size": 30202,
+      "delta": -12,
+      "jp_magic": "DCPBlu..",
+      "en_magic": "DCPBlu.."
+    },
+    {
+      "path": "data/script/field/w10t01a14.scripb",
+      "jp_size": 29582,
+      "en_size": 29570,
+      "delta": -12,
+      "jp_magic": "DCPB.r..",
+      "en_magic": "DCPB.r.."
+    },
+    {
+      "path": "data/script/field/w10t02a01.scripb",
+      "jp_size": 34030,
+      "en_size": 34018,
+      "delta": -12,
+      "jp_magic": "DCPB`...",
+      "en_magic": "DCPB`..."
+    },
+    {
+      "path": "data/script/field/w10t02a02.scripb",
+      "jp_size": 72695,
+      "en_size": 72691,
+      "delta": -4,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w11f01a01.scripb",
+      "jp_size": 80550,
+      "en_size": 80608,
+      "delta": 58,
+      "jp_magic": "DCPBt8..",
+      "en_magic": "DCPBt8.."
+    },
+    {
+      "path": "data/script/field/w11t02a01.scripb",
+      "jp_size": 29518,
+      "en_size": 29506,
+      "delta": -12,
+      "jp_magic": "DCPB.r..",
+      "en_magic": "DCPB.r.."
+    },
+    {
+      "path": "data/script/field/w12d01a01.scripb",
+      "jp_size": 39643,
+      "en_size": 39632,
+      "delta": -11,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w12d01a02.scripb",
+      "jp_size": 35127,
+      "en_size": 35113,
+      "delta": -14,
+      "jp_magic": "DCPB$...",
+      "en_magic": "DCPB$..."
+    },
+    {
+      "path": "data/script/field/w12d01a03.scripb",
+      "jp_size": 36411,
+      "en_size": 36398,
+      "delta": -13,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w12d01a04.scripb",
+      "jp_size": 42782,
+      "en_size": 42775,
+      "delta": -7,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w12d01a05.scripb",
+      "jp_size": 35414,
+      "en_size": 35402,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w12d01a06.scripb",
+      "jp_size": 27965,
+      "en_size": 27953,
+      "delta": -12,
+      "jp_magic": "DCPB.l..",
+      "en_magic": "DCPB.l.."
+    },
+    {
+      "path": "data/script/field/w12d01a07.scripb",
+      "jp_size": 28065,
+      "en_size": 28053,
+      "delta": -12,
+      "jp_magic": "DCPBTm..",
+      "en_magic": "DCPBTm.."
+    },
+    {
+      "path": "data/script/field/w12d01a08.scripb",
+      "jp_size": 43586,
+      "en_size": 43493,
+      "delta": -93,
+      "jp_magic": "DCPB<...",
+      "en_magic": "DCPB<..."
+    },
+    {
+      "path": "data/script/field/w12t01a05.scripb",
+      "jp_size": 19324,
+      "en_size": 19312,
+      "delta": -12,
+      "jp_magic": "DCPB.J..",
+      "en_magic": "DCPB.J.."
+    },
+    {
+      "path": "data/script/field/w12t01a06.scripb",
+      "jp_size": 36797,
+      "en_size": 36785,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w12t01a08.scripb",
+      "jp_size": 35433,
+      "en_size": 35421,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w12t02a01.scripb",
+      "jp_size": 29582,
+      "en_size": 29570,
+      "delta": -12,
+      "jp_magic": "DCPB.r..",
+      "en_magic": "DCPB.r.."
+    },
+    {
+      "path": "data/script/field/w13d01a14.scripb",
+      "jp_size": 23692,
+      "en_size": 23780,
+      "delta": 88,
+      "jp_magic": "DCPB.[..",
+      "en_magic": "DCPB.[.."
+    },
+    {
+      "path": "data/script/field/w13d01a15.scripb",
+      "jp_size": 34708,
+      "en_size": 34796,
+      "delta": 88,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w13d01a25.scripb",
+      "jp_size": 23724,
+      "en_size": 23812,
+      "delta": 88,
+      "jp_magic": "DCPB.[..",
+      "en_magic": "DCPB.[.."
+    },
+    {
+      "path": "data/script/field/w13d01a30.scripb",
+      "jp_size": 23780,
+      "en_size": 23868,
+      "delta": 88,
+      "jp_magic": "DCPB.[..",
+      "en_magic": "DCPB.[.."
+    },
+    {
+      "path": "data/script/field/w13d01a31.scripb",
+      "jp_size": 25072,
+      "en_size": 25055,
+      "delta": -17,
+      "jp_magic": "DCPBha..",
+      "en_magic": "DCPBha.."
+    },
+    {
+      "path": "data/script/field/w13f01a01.scripb",
+      "jp_size": 33878,
+      "en_size": 33874,
+      "delta": -4,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w13t01a01.scripb",
+      "jp_size": 29438,
+      "en_size": 29426,
+      "delta": -12,
+      "jp_magic": "DCPBdr..",
+      "en_magic": "DCPBdr.."
+    },
+    {
+      "path": "data/script/field/w14t01a06.scripb",
+      "jp_size": 29198,
+      "en_size": 29186,
+      "delta": -12,
+      "jp_magic": "DCPBdq..",
+      "en_magic": "DCPBdq.."
+    },
+    {
+      "path": "data/script/field/w14t01a07.scripb",
+      "jp_size": 29326,
+      "en_size": 29314,
+      "delta": -12,
+      "jp_magic": "DCPB.q..",
+      "en_magic": "DCPB.q.."
+    },
+    {
+      "path": "data/script/field/w14t01a08.scripb",
+      "jp_size": 29326,
+      "en_size": 29314,
+      "delta": -12,
+      "jp_magic": "DCPB.q..",
+      "en_magic": "DCPB.q.."
+    },
+    {
+      "path": "data/script/field/w15f01a01.scripb",
+      "jp_size": 25718,
+      "en_size": 25706,
+      "delta": -12,
+      "jp_magic": "DCPB.d..",
+      "en_magic": "DCPB.d.."
+    },
+    {
+      "path": "data/script/field/w15f02a01.scripb",
+      "jp_size": 39038,
+      "en_size": 39039,
+      "delta": 1,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w17f01a01.scripb",
+      "jp_size": 37971,
+      "en_size": 37944,
+      "delta": -27,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/field/w18f01a01.scripb",
+      "jp_size": 19197,
+      "en_size": 19185,
+      "delta": -12,
+      "jp_magic": "DCPB.J..",
+      "en_magic": "DCPB.J.."
+    },
+    {
+      "path": "data/script/field/w18f02a01.scripb",
+      "jp_size": 24162,
+      "en_size": 24150,
+      "delta": -12,
+      "jp_magic": "DCPB.]..",
+      "en_magic": "DCPB.].."
+    },
+    {
+      "path": "data/script/field/w18f02a02.scripb",
+      "jp_size": 24038,
+      "en_size": 24026,
+      "delta": -12,
+      "jp_magic": "DCPBH]..",
+      "en_magic": "DCPBH].."
+    },
+    {
+      "path": "data/script/moirai_chain_help.bin",
+      "jp_size": 158,
+      "en_size": 162,
+      "delta": 4,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/script/moirai_help.bin",
+      "jp_size": 204,
+      "en_size": 262,
+      "delta": 58,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/script/player/rm_trap.scripb",
+      "jp_size": 3810,
+      "en_size": 3802,
+      "delta": -8,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/scene/chain_free.scripb",
+      "jp_size": 2468,
+      "en_size": 2465,
+      "delta": -3,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/scene/es_fail.scripb",
+      "jp_size": 1786,
+      "en_size": 1788,
+      "delta": 2,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/scene/limit_drive.scripb",
+      "jp_size": 3196,
+      "en_size": 3194,
+      "delta": -2,
+      "jp_magic": "DCPB0...",
+      "en_magic": "DCPB0..."
+    },
+    {
+      "path": "data/script/scene/s285.scripb",
+      "jp_size": 3740,
+      "en_size": 3752,
+      "delta": 12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/scene/s286.scripb",
+      "jp_size": 4334,
+      "en_size": 4335,
+      "delta": 1,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/scene/s292.scripb",
+      "jp_size": 9360,
+      "en_size": 9367,
+      "delta": 7,
+      "jp_magic": "DCPBp$..",
+      "en_magic": "DCPBp$.."
+    },
+    {
+      "path": "data/script/scene/s297.scripb",
+      "jp_size": 6774,
+      "en_size": 6770,
+      "delta": -4,
+      "jp_magic": "DCPB8...",
+      "en_magic": "DCPB8..."
+    },
+    {
+      "path": "data/script/scene/s298.scripb",
+      "jp_size": 14679,
+      "en_size": 14672,
+      "delta": -7,
+      "jp_magic": "DCPB.8..",
+      "en_magic": "DCPB.8.."
+    },
+    {
+      "path": "data/script/scene/s299.scripb",
+      "jp_size": 36555,
+      "en_size": 36569,
+      "delta": 14,
+      "jp_magic": "DCPBx...",
+      "en_magic": "DCPBx..."
+    },
+    {
+      "path": "data/script/scene/s303.scripb",
+      "jp_size": 6402,
+      "en_size": 6404,
+      "delta": 2,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/scene/s304.scripb",
+      "jp_size": 13150,
+      "en_size": 13154,
+      "delta": 4,
+      "jp_magic": "DCPB.3..",
+      "en_magic": "DCPB.3.."
+    },
+    {
+      "path": "data/script/scene/scn_aatk.scripb",
+      "jp_size": 32834,
+      "en_size": 32834,
+      "delta": 0,
+      "jp_magic": "DCPB.~..",
+      "en_magic": "DCPB.~.."
+    },
+    {
+      "path": "data/script/scene/scn_con.scripb",
+      "jp_size": 30214,
+      "en_size": 30214,
+      "delta": 0,
+      "jp_magic": "DCPB.s..",
+      "en_magic": "DCPB.s.."
+    },
+    {
+      "path": "data/script/scene/scn_lds.scripb",
+      "jp_size": 67774,
+      "en_size": 67799,
+      "delta": 25,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/scene/scn_meuse.scripb",
+      "jp_size": 9492,
+      "en_size": 9499,
+      "delta": 7,
+      "jp_magic": "DCPB.#..",
+      "en_magic": "DCPB.#.."
+    },
+    {
+      "path": "data/script/scene/scn_muse.scripb",
+      "jp_size": 68920,
+      "en_size": 68988,
+      "delta": 68,
+      "jp_magic": "DCPBH...",
+      "en_magic": "DCPBH..."
+    },
+    {
+      "path": "data/script/scene/scn_rate.scripb",
+      "jp_size": 10928,
+      "en_size": 10938,
+      "delta": 10,
+      "jp_magic": "DCPB.)..",
+      "en_magic": "DCPB.).."
+    },
+    {
+      "path": "data/script/scene/srec.scripb",
+      "jp_size": 3438,
+      "en_size": 3459,
+      "delta": 21,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/scene/tanren.scripb",
+      "jp_size": 2316,
+      "en_size": 2330,
+      "delta": 14,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/275_0.scripb",
+      "jp_size": 35070,
+      "en_size": 35058,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/apollon.scripb",
+      "jp_size": 34569,
+      "en_size": 34551,
+      "delta": -18,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/arei.scripb",
+      "jp_size": 35387,
+      "en_size": 35388,
+      "delta": 1,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/arms700.scripb",
+      "jp_size": 20759,
+      "en_size": 20747,
+      "delta": -12,
+      "jp_magic": "DCPB.P..",
+      "en_magic": "DCPB.P.."
+    },
+    {
+      "path": "data/script/symbol/atn00.scripb",
+      "jp_size": 42544,
+      "en_size": 42532,
+      "delta": -12,
+      "jp_magic": "DCPB<...",
+      "en_magic": "DCPB<..."
+    },
+    {
+      "path": "data/script/symbol/bainin.scripb",
+      "jp_size": 23176,
+      "en_size": 23157,
+      "delta": -19,
+      "jp_magic": "DCPB.Y..",
+      "en_magic": "DCPB.Y.."
+    },
+    {
+      "path": "data/script/symbol/eute.scripb",
+      "jp_size": 35503,
+      "en_size": 35505,
+      "delta": 2,
+      "jp_magic": "DCPBT...",
+      "en_magic": "DCPBT..."
+    },
+    {
+      "path": "data/script/symbol/giyugun.scripb",
+      "jp_size": 26064,
+      "en_size": 26052,
+      "delta": -12,
+      "jp_magic": "DCPB.d..",
+      "en_magic": "DCPB.d.."
+    },
+    {
+      "path": "data/script/symbol/go_m_00.scripb",
+      "jp_size": 26680,
+      "en_size": 26663,
+      "delta": -17,
+      "jp_magic": "DCPB.g..",
+      "en_magic": "DCPB.g.."
+    },
+    {
+      "path": "data/script/symbol/go_mo1.scripb",
+      "jp_size": 35524,
+      "en_size": 35497,
+      "delta": -27,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/go_moira.scripb",
+      "jp_size": 40472,
+      "en_size": 40475,
+      "delta": 3,
+      "jp_magic": "DCPB4...",
+      "en_magic": "DCPB4..."
+    },
+    {
+      "path": "data/script/symbol/go_muse.scripb",
+      "jp_size": 27188,
+      "en_size": 27171,
+      "delta": -17,
+      "jp_magic": "DCPB.i..",
+      "en_magic": "DCPB.i.."
+    },
+    {
+      "path": "data/script/symbol/item301.scripb",
+      "jp_size": 24897,
+      "en_size": 24885,
+      "delta": -12,
+      "jp_magic": "DCPB.`..",
+      "en_magic": "DCPB.`.."
+    },
+    {
+      "path": "data/script/symbol/item401.scripb",
+      "jp_size": 24471,
+      "en_size": 24459,
+      "delta": -12,
+      "jp_magic": "DCPB.^..",
+      "en_magic": "DCPB.^.."
+    },
+    {
+      "path": "data/script/symbol/item700.scripb",
+      "jp_size": 20159,
+      "en_size": 20147,
+      "delta": -12,
+      "jp_magic": "DCPBPN..",
+      "en_magic": "DCPBPN.."
+    },
+    {
+      "path": "data/script/symbol/jamp0.scripb",
+      "jp_size": 39737,
+      "en_size": 39850,
+      "delta": 113,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/jamp1.scripb",
+      "jp_size": 21791,
+      "en_size": 21911,
+      "delta": 120,
+      "jp_magic": "DCPB.S..",
+      "en_magic": "DCPB.S.."
+    },
+    {
+      "path": "data/script/symbol/jamp2.scripb",
+      "jp_size": 23911,
+      "en_size": 24027,
+      "delta": 116,
+      "jp_magic": "DCPB<\\..",
+      "en_magic": "DCPB<\\.."
+    },
+    {
+      "path": "data/script/symbol/jamp3.scripb",
+      "jp_size": 21919,
+      "en_size": 22037,
+      "delta": 118,
+      "jp_magic": "DCPBlT..",
+      "en_magic": "DCPBlT.."
+    },
+    {
+      "path": "data/script/symbol/jamp4.scripb",
+      "jp_size": 21999,
+      "en_size": 22119,
+      "delta": 120,
+      "jp_magic": "DCPB.T..",
+      "en_magic": "DCPB.T.."
+    },
+    {
+      "path": "data/script/symbol/k08.scripb",
+      "jp_size": 53285,
+      "en_size": 53265,
+      "delta": -20,
+      "jp_magic": "DCPBx...",
+      "en_magic": "DCPBx..."
+    },
+    {
+      "path": "data/script/symbol/kai.scripb",
+      "jp_size": 35622,
+      "en_size": 35601,
+      "delta": -21,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/kari.scripb",
+      "jp_size": 34143,
+      "en_size": 34147,
+      "delta": 4,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/kari00.scripb",
+      "jp_size": 19893,
+      "en_size": 19881,
+      "delta": -12,
+      "jp_magic": "DCPB.M..",
+      "en_magic": "DCPB.M.."
+    },
+    {
+      "path": "data/script/symbol/m10_01.scripb",
+      "jp_size": 40549,
+      "en_size": 40505,
+      "delta": -44,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/m35.scripb",
+      "jp_size": 32233,
+      "en_size": 32216,
+      "delta": -17,
+      "jp_magic": "DCPBL}..",
+      "en_magic": "DCPBL}.."
+    },
+    {
+      "path": "data/script/symbol/m36.scripb",
+      "jp_size": 56314,
+      "en_size": 56267,
+      "delta": -47,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/meru.scripb",
+      "jp_size": 36003,
+      "en_size": 36006,
+      "delta": 3,
+      "jp_magic": "DCPBH...",
+      "en_magic": "DCPBH..."
+    },
+    {
+      "path": "data/script/symbol/muse01.scripb",
+      "jp_size": 24069,
+      "en_size": 24040,
+      "delta": -29,
+      "jp_magic": "DCPB.\\..",
+      "en_magic": "DCPB.\\.."
+    },
+    {
+      "path": "data/script/symbol/muse02.scripb",
+      "jp_size": 43493,
+      "en_size": 43474,
+      "delta": -19,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/muse03.scripb",
+      "jp_size": 33306,
+      "en_size": 33294,
+      "delta": -12,
+      "jp_magic": "DCPB.}..",
+      "en_magic": "DCPB.}.."
+    },
+    {
+      "path": "data/script/symbol/muse05.scripb",
+      "jp_size": 44955,
+      "en_size": 44943,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/muse08.scripb",
+      "jp_size": 56273,
+      "en_size": 56277,
+      "delta": 4,
+      "jp_magic": "DCPBL...",
+      "en_magic": "DCPBL..."
+    },
+    {
+      "path": "data/script/symbol/muse_twin.scripb",
+      "jp_size": 41845,
+      "en_size": 41743,
+      "delta": -102,
+      "jp_magic": "DCPB,...",
+      "en_magic": "DCPB,..."
+    },
+    {
+      "path": "data/script/symbol/muse_w.scripb",
+      "jp_size": 41845,
+      "en_size": 41743,
+      "delta": -102,
+      "jp_magic": "DCPB,...",
+      "en_magic": "DCPB,..."
+    },
+    {
+      "path": "data/script/symbol/new_npc.scripb",
+      "jp_size": 23026,
+      "en_size": 23014,
+      "delta": -12,
+      "jp_magic": "DCPB.Y..",
+      "en_magic": "DCPB.Y.."
+    },
+    {
+      "path": "data/script/symbol/pori.scripb",
+      "jp_size": 35715,
+      "en_size": 35718,
+      "delta": 3,
+      "jp_magic": "DCPB(...",
+      "en_magic": "DCPB(..."
+    },
+    {
+      "path": "data/script/symbol/pub101.scripb",
+      "jp_size": 8043,
+      "en_size": 8038,
+      "delta": -5,
+      "jp_magic": "DCPB$...",
+      "en_magic": "DCPB$..."
+    },
+    {
+      "path": "data/script/symbol/pub200.scripb",
+      "jp_size": 25506,
+      "en_size": 25489,
+      "delta": -17,
+      "jp_magic": "DCPB.b..",
+      "en_magic": "DCPB.b.."
+    },
+    {
+      "path": "data/script/symbol/pub300.scripb",
+      "jp_size": 37614,
+      "en_size": 37581,
+      "delta": -33,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/pub401.scripb",
+      "jp_size": 23046,
+      "en_size": 23038,
+      "delta": -8,
+      "jp_magic": "DCPBdY..",
+      "en_magic": "DCPBdY.."
+    },
+    {
+      "path": "data/script/symbol/pub402.scripb",
+      "jp_size": 24974,
+      "en_size": 24966,
+      "delta": -8,
+      "jp_magic": "DCPB.`..",
+      "en_magic": "DCPB.`.."
+    },
+    {
+      "path": "data/script/symbol/pub500.scripb",
+      "jp_size": 24362,
+      "en_size": 24347,
+      "delta": -15,
+      "jp_magic": "DCPB.^..",
+      "en_magic": "DCPB.^.."
+    },
+    {
+      "path": "data/script/symbol/pub600.scripb",
+      "jp_size": 20188,
+      "en_size": 20171,
+      "delta": -17,
+      "jp_magic": "DCPBTN..",
+      "en_magic": "DCPBTN.."
+    },
+    {
+      "path": "data/script/symbol/pub900.scripb",
+      "jp_size": 20260,
+      "en_size": 20243,
+      "delta": -17,
+      "jp_magic": "DCPB.N..",
+      "en_magic": "DCPB.N.."
+    },
+    {
+      "path": "data/script/symbol/pubS02.scripb",
+      "jp_size": 20574,
+      "en_size": 20560,
+      "delta": -14,
+      "jp_magic": "DCPB.O..",
+      "en_magic": "DCPB.O.."
+    },
+    {
+      "path": "data/script/symbol/reio.scripb",
+      "jp_size": 36167,
+      "en_size": 36166,
+      "delta": -1,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/reio00.scripb",
+      "jp_size": 19825,
+      "en_size": 19813,
+      "delta": -12,
+      "jp_magic": "DCPB.L..",
+      "en_magic": "DCPB.L.."
+    },
+    {
+      "path": "data/script/symbol/repu.scripb",
+      "jp_size": 36339,
+      "en_size": 36342,
+      "delta": 3,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/souko.scripb",
+      "jp_size": 22139,
+      "en_size": 22127,
+      "delta": -12,
+      "jp_magic": "DCPB.U..",
+      "en_magic": "DCPB.U.."
+    },
+    {
+      "path": "data/script/symbol/t100_01.scripb",
+      "jp_size": 25526,
+      "en_size": 25491,
+      "delta": -35,
+      "jp_magic": "DCPB.a..",
+      "en_magic": "DCPB.a.."
+    },
+    {
+      "path": "data/script/symbol/t501_01.scripb",
+      "jp_size": 20150,
+      "en_size": 20138,
+      "delta": -12,
+      "jp_magic": "DCPBHN..",
+      "en_magic": "DCPBHN.."
+    },
+    {
+      "path": "data/script/symbol/t600_01.scripb",
+      "jp_size": 29093,
+      "en_size": 29082,
+      "delta": -11,
+      "jp_magic": "DCPB.p..",
+      "en_magic": "DCPB.p.."
+    },
+    {
+      "path": "data/script/symbol/t600_02.scripb",
+      "jp_size": 34878,
+      "en_size": 34866,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/tS02_01.scripb",
+      "jp_size": 25299,
+      "en_size": 25282,
+      "delta": -17,
+      "jp_magic": "DCPB$b..",
+      "en_magic": "DCPB$b.."
+    },
+    {
+      "path": "data/script/symbol/tare.scripb",
+      "jp_size": 35115,
+      "en_size": 35117,
+      "delta": 2,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/tougi.scripb",
+      "jp_size": 26418,
+      "en_size": 26431,
+      "delta": 13,
+      "jp_magic": "DCPBPf..",
+      "en_magic": "DCPBPf.."
+    },
+    {
+      "path": "data/script/symbol/tougi_01.scripb",
+      "jp_size": 29034,
+      "en_size": 29047,
+      "delta": 13,
+      "jp_magic": "DCPB.p..",
+      "en_magic": "DCPB.p.."
+    },
+    {
+      "path": "data/script/symbol/tougi_02.scripb",
+      "jp_size": 28422,
+      "en_size": 28440,
+      "delta": 18,
+      "jp_magic": "DCPB0n..",
+      "en_magic": "DCPB0n.."
+    },
+    {
+      "path": "data/script/symbol/town000.scripb",
+      "jp_size": 21950,
+      "en_size": 21938,
+      "delta": -12,
+      "jp_magic": "DCPBPU..",
+      "en_magic": "DCPBPU.."
+    },
+    {
+      "path": "data/script/symbol/town001.scripb",
+      "jp_size": 3964,
+      "en_size": 3963,
+      "delta": -1,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/town101.scripb",
+      "jp_size": 34505,
+      "en_size": 34478,
+      "delta": -27,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/town102.scripb",
+      "jp_size": 25798,
+      "en_size": 25786,
+      "delta": -12,
+      "jp_magic": "DCPB<d..",
+      "en_magic": "DCPB<d.."
+    },
+    {
+      "path": "data/script/symbol/town103.scripb",
+      "jp_size": 24015,
+      "en_size": 24003,
+      "delta": -12,
+      "jp_magic": "DCPB0]..",
+      "en_magic": "DCPB0].."
+    },
+    {
+      "path": "data/script/symbol/town104.scripb",
+      "jp_size": 27884,
+      "en_size": 27864,
+      "delta": -20,
+      "jp_magic": "DCPB.k..",
+      "en_magic": "DCPB.k.."
+    },
+    {
+      "path": "data/script/symbol/town200.scripb",
+      "jp_size": 27340,
+      "en_size": 27328,
+      "delta": -12,
+      "jp_magic": "DCPB.i..",
+      "en_magic": "DCPB.i.."
+    },
+    {
+      "path": "data/script/symbol/town201.scripb",
+      "jp_size": 24030,
+      "en_size": 24018,
+      "delta": -12,
+      "jp_magic": "DCPB8]..",
+      "en_magic": "DCPB8].."
+    },
+    {
+      "path": "data/script/symbol/town300.scripb",
+      "jp_size": 40924,
+      "en_size": 40915,
+      "delta": -9,
+      "jp_magic": "DCPBT...",
+      "en_magic": "DCPBT..."
+    },
+    {
+      "path": "data/script/symbol/town400.scripb",
+      "jp_size": 5767,
+      "en_size": 5769,
+      "delta": 2,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/town401.scripb",
+      "jp_size": 28447,
+      "en_size": 28444,
+      "delta": -3,
+      "jp_magic": "DCPB4n..",
+      "en_magic": "DCPB4n.."
+    },
+    {
+      "path": "data/script/symbol/town402.scripb",
+      "jp_size": 22694,
+      "en_size": 22689,
+      "delta": -5,
+      "jp_magic": "DCPB X..",
+      "en_magic": "DCPB X.."
+    },
+    {
+      "path": "data/script/symbol/town500.scripb",
+      "jp_size": 22928,
+      "en_size": 22918,
+      "delta": -10,
+      "jp_magic": "DCPB.Y..",
+      "en_magic": "DCPB.Y.."
+    },
+    {
+      "path": "data/script/symbol/town501.scripb",
+      "jp_size": 8331,
+      "en_size": 8333,
+      "delta": 2,
+      "jp_magic": "DCPB@ ..",
+      "en_magic": "DCPB@ .."
+    },
+    {
+      "path": "data/script/symbol/town600.scripb",
+      "jp_size": 29578,
+      "en_size": 29567,
+      "delta": -11,
+      "jp_magic": "DCPB.s..",
+      "en_magic": "DCPB.s.."
+    },
+    {
+      "path": "data/script/symbol/town601.scripb",
+      "jp_size": 25463,
+      "en_size": 25451,
+      "delta": -12,
+      "jp_magic": "DCPB.b..",
+      "en_magic": "DCPB.b.."
+    },
+    {
+      "path": "data/script/symbol/town700.scripb",
+      "jp_size": 30994,
+      "en_size": 30987,
+      "delta": -7,
+      "jp_magic": "DCPBHx..",
+      "en_magic": "DCPBHx.."
+    },
+    {
+      "path": "data/script/symbol/town701.scripb",
+      "jp_size": 23994,
+      "en_size": 23982,
+      "delta": -12,
+      "jp_magic": "DCPB.]..",
+      "en_magic": "DCPB.].."
+    },
+    {
+      "path": "data/script/symbol/town702.scripb",
+      "jp_size": 17976,
+      "en_size": 17976,
+      "delta": 0,
+      "jp_magic": "DCPB.E..",
+      "en_magic": "DCPB.E.."
+    },
+    {
+      "path": "data/script/symbol/town703.scripb",
+      "jp_size": 20251,
+      "en_size": 20239,
+      "delta": -12,
+      "jp_magic": "DCPBPN..",
+      "en_magic": "DCPBPN.."
+    },
+    {
+      "path": "data/script/symbol/town704.scripb",
+      "jp_size": 21994,
+      "en_size": 21987,
+      "delta": -7,
+      "jp_magic": "DCPB.U..",
+      "en_magic": "DCPB.U.."
+    },
+    {
+      "path": "data/script/symbol/town705.scripb",
+      "jp_size": 34704,
+      "en_size": 34692,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/town900.scripb",
+      "jp_size": 25798,
+      "en_size": 25788,
+      "delta": -10,
+      "jp_magic": "DCPB<d..",
+      "en_magic": "DCPB<d.."
+    },
+    {
+      "path": "data/script/symbol/townS02.scripb",
+      "jp_size": 28778,
+      "en_size": 28768,
+      "delta": -10,
+      "jp_magic": "DCPB.o..",
+      "en_magic": "DCPB.o.."
+    },
+    {
+      "path": "data/script/symbol/urania.scripb",
+      "jp_size": 38700,
+      "en_size": 38702,
+      "delta": 2,
+      "jp_magic": "DCPBP...",
+      "en_magic": "DCPBP..."
+    },
+    {
+      "path": "data/script/symbol/vns.scripb",
+      "jp_size": 31560,
+      "en_size": 31548,
+      "delta": -12,
+      "jp_magic": "DCPBTz..",
+      "en_magic": "DCPBTz.."
+    },
+    {
+      "path": "data/script/symbol/w01.scripb",
+      "jp_size": 9324,
+      "en_size": 9318,
+      "delta": -6,
+      "jp_magic": "DCPB.#..",
+      "en_magic": "DCPB.#.."
+    },
+    {
+      "path": "data/script/symbol/w02.scripb",
+      "jp_size": 23814,
+      "en_size": 23808,
+      "delta": -6,
+      "jp_magic": "DCPB.Y..",
+      "en_magic": "DCPB.Y.."
+    },
+    {
+      "path": "data/script/symbol/w03.scripb",
+      "jp_size": 39383,
+      "en_size": 39372,
+      "delta": -11,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/w04.scripb",
+      "jp_size": 32648,
+      "en_size": 32642,
+      "delta": -6,
+      "jp_magic": "DCPB.w..",
+      "en_magic": "DCPB.w.."
+    },
+    {
+      "path": "data/script/symbol/w05.scripb",
+      "jp_size": 30877,
+      "en_size": 30871,
+      "delta": -6,
+      "jp_magic": "DCPBHs..",
+      "en_magic": "DCPBHs.."
+    },
+    {
+      "path": "data/script/symbol/w12_01.scripb",
+      "jp_size": 41332,
+      "en_size": 41320,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/w12_02.scripb",
+      "jp_size": 41332,
+      "en_size": 41320,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/w12_03.scripb",
+      "jp_size": 37473,
+      "en_size": 37461,
+      "delta": -12,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/symbol/world13.scripb",
+      "jp_size": 21738,
+      "en_size": 21726,
+      "delta": -12,
+      "jp_magic": "DCPBhT..",
+      "en_magic": "DCPBhT.."
+    },
+    {
+      "path": "data/script/treasure/appear.scripb",
+      "jp_size": 4622,
+      "en_size": 4632,
+      "delta": 10,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/treasure/open.scripb",
+      "jp_size": 11792,
+      "en_size": 11783,
+      "delta": -9,
+      "jp_magic": "DCPB.,..",
+      "en_magic": "DCPB.,.."
+    },
+    {
+      "path": "data/script/treasure/trap.scripb",
+      "jp_size": 6276,
+      "en_size": 6286,
+      "delta": 10,
+      "jp_magic": "DCPB....",
+      "en_magic": "DCPB...."
+    },
+    {
+      "path": "data/script/unique_help.bin",
+      "jp_size": 692,
+      "en_size": 740,
+      "delta": 48,
+      "jp_magic": "DNGC....",
+      "en_magic": "DNGC...."
+    },
+    {
+      "path": "data/sound/sound_musicbox.bin",
+      "jp_size": 1920,
+      "en_size": 1920,
+      "delta": 0,
+      "jp_magic": "BIN.....",
+      "en_magic": "BIN....."
+    }
+  ],
+  "identical_file_count": 5659
+}

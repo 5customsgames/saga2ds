@@ -1,0 +1,59 @@
+# SaGa 2 – Legend of the Relics: Goddess of Destiny (Traduction Française)
+
+Projet de localisation française professionnelle, outillée et reproductible de **SaGa 2 Hihou Densetsu: Goddess of Destiny** sur Nintendo DS (`CSGJ`).
+
+> [!IMPORTANT]
+> Ce dépôt **ne contient aucune ROM** (originale ou modifiée) ni aucune ressource propriétaire intégrale extraite. Il héberge uniquement les outils Python, les métadonnées/tables de traduction, la documentation technique, les tests automatisés et (à terme) les patchs `xdelta3`.
+
+## État actuel
+
+- **Version courante** : `Alpha 04 (PoC)` — chaîne d'extraction, polices françaises étendues (`NFTR`), validation automatique, réinsertion et reconstruction NDS **validées techniquement**.
+- **Textes structurés extraits** : **25 606 slots** (**24 910 non vides** en japonais) avec **650 / 650 fichiers** vérifiés bit-à-bit en aller-retour (`round-trip`).
+- **Tests automatisés** : `10 / 10 OK` (`tests/test_roundtrip.py`).
+- **Test en émulateur** : **non encore effectué** (`melonDS` et `DeSmuME` absents de l'environnement).
+- **Patch `xdelta3`** : **non généré** (`xdelta3` absent de l'environnement).
+
+## Arborescence
+
+```text
+/tools          Chaîne d'outils Python reproductible
+/extracted      Extractions de référence (JSON stables JA/EN)
+/translations   Fichiers de traduction de travail (JSON stables)
+/glossary       Table d'encodage française (fr_charmap.json) & glossaire
+/fonts          Polices NFTR françaises étendues + aperçus PNG
+/tests          Suite de tests automatisés (round-trip, codec, NFTR)
+/docs           Documentation complémentaire
+/reports        Rapports JSON (NitroFS, diff JP/EN, progression, build)
+/patches        Emplacement prévu des patchs xdelta3
+```
+
+## Utilisation rapide
+
+```powershell
+# 1. Extraire les systèmes de fichiers JP & EN et comparer
+python tools/extract_nitrofs.py
+python tools/analyze_diff.py
+
+# 2. Extraire tous les textes structurés (avec contrôle round-trip bit-à-bit)
+python tools/extract_all.py
+
+# 3. Générer les polices NFTR étendues (plage Shift-JIS inutilisée 0x8540..0x856C)
+python tools/nftr_tool.py
+
+# 4. Construire la ROM PoC française et valider
+python tools/poc_french_test.py
+
+# 5. Lancer les tests automatisés et mettre à jour le rapport
+python tests/test_roundtrip.py
+python tools/export_progress.py
+```
+
+## Documentation
+
+- [ROM_MAPPING.md](ROM_MAPPING.md) — Cartographie complète des ROMs, overlays, fichiers NitroFS et diff JP/EN.
+- [TECHNICAL_DOCUMENTATION.md](TECHNICAL_DOCUMENTATION.md) — Spécifications binaires vérifiées (`DMST`, `MSB`, `DNGC`, `DCPB`, `BIN`, `NFTR`) et encodage `0x85xx`.
+- [TRANSLATION_PROGRESS.md](TRANSLATION_PROGRESS.md) — Progression détaillée (distinction textes connus vs couverture réelle).
+- [GLOSSARY.md](GLOSSARY.md) — Glossaire terminologique initial.
+- [KNOWN_ISSUES.md](KNOWN_ISSUES.md) — Limitations actuelles et points bloquants.
+- [ROADMAP.md](ROADMAP.md) — Feuille de route jusqu'à la v1.0.
+- [CHANGELOG.md](CHANGELOG.md) — Historique des jalons.

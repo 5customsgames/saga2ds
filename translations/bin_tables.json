@@ -1,0 +1,1110 @@
+{
+  "format": "bin_tables",
+  "count": 69,
+  "entries": [
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0000",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x00007C",
+      "pointer_address": "0x000014",
+      "ja": "伝説は始まる",
+      "en": "The Legend Begins",
+      "fr": "La légende commence",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0001",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x0000C4",
+      "pointer_address": "0x000018",
+      "ja": "フューチャー・クエスト",
+      "en": "Future Quest",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0002",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x00010C",
+      "pointer_address": "0x00001C",
+      "ja": "燃える血潮",
+      "en": "Burning Blood",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0003",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x000154",
+      "pointer_address": "0x000020",
+      "ja": "Eat the meat",
+      "en": "Eat the Meat",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0004",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x00019C",
+      "pointer_address": "0x000024",
+      "ja": "あっ！！",
+      "en": "Ahh!!",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0005",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x0001E4",
+      "pointer_address": "0x000028",
+      "ja": "天の柱",
+      "en": "The Sky Pillars",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0006",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x00022C",
+      "pointer_address": "0x00002C",
+      "ja": "さまよえる魂",
+      "en": "Wandering Souls",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0007",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x000274",
+      "pointer_address": "0x000030",
+      "ja": "新しき神のテーマ",
+      "en": "Theme of the New God",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0008",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x0002BC",
+      "pointer_address": "0x000034",
+      "ja": "勇者のテーマ",
+      "en": "Heroes' Theme",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0009",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x000304",
+      "pointer_address": "0x000038",
+      "ja": "安らぎの大地",
+      "en": "Tranquil Lands",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0010",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x00034C",
+      "pointer_address": "0x00003C",
+      "ja": "Never give up",
+      "en": "Never Give Up",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0011",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x000394",
+      "pointer_address": "0x000040",
+      "ja": "秘宝を求めて",
+      "en": "Seeking the Relics",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0012",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x0003DC",
+      "pointer_address": "0x000044",
+      "ja": "異世界の地へ",
+      "en": "To Other Worlds",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0013",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x000424",
+      "pointer_address": "0x000048",
+      "ja": "秘宝の謎",
+      "en": "Mysteries of the Relics",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0014",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x00046C",
+      "pointer_address": "0x00004C",
+      "ja": "闇の狭間で",
+      "en": "In the Dark Chasm",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0015",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x0004B4",
+      "pointer_address": "0x000050",
+      "ja": "涙を拭いて",
+      "en": "Drying the Tears",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0016",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x0004FC",
+      "pointer_address": "0x000054",
+      "ja": "必殺の一撃",
+      "en": "Critical Hit",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0017",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x000544",
+      "pointer_address": "0x000058",
+      "ja": "死闘の果てに",
+      "en": "To the Death",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0018",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x00058C",
+      "pointer_address": "0x00005C",
+      "ja": "Save the world",
+      "en": "Save the World",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0019",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x0005D4",
+      "pointer_address": "0x000060",
+      "ja": "ドキッ！ 丸ごと敵だらけ",
+      "en": "Whoa! Surrounded",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0020",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x00061C",
+      "pointer_address": "0x000064",
+      "ja": "激闘のゆくえ",
+      "en": "The Battle's Course",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0021",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x000664",
+      "pointer_address": "0x000068",
+      "ja": "ミューズの楽園",
+      "en": "The Muses' Paradise",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0022",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x0006AC",
+      "pointer_address": "0x00006C",
+      "ja": "運命の女神",
+      "en": "The Goddesses of Fate",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0023",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x0006F4",
+      "pointer_address": "0x000070",
+      "ja": "エンディングテーマ１",
+      "en": "Ending Theme 1",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/sound/sound_musicbox.bin:0024",
+      "source_file": "data/sound/sound_musicbox.bin",
+      "offset": "0x00073C",
+      "pointer_address": "0x000074",
+      "ja": "エンディングテーマ２",
+      "en": "Ending Theme 2",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 63
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0000",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0000C8",
+      "pointer_address": "0x000014",
+      "ja": "悪魔",
+      "en": "Demon",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0001",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0000EC",
+      "pointer_address": "0x000018",
+      "ja": "岩",
+      "en": "Rock",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0002",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000110",
+      "pointer_address": "0x00001C",
+      "ja": "馬",
+      "en": "Horse",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0003",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000134",
+      "pointer_address": "0x000020",
+      "ja": "狼男",
+      "en": "Wolfman",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0004",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000158",
+      "pointer_address": "0x000024",
+      "ja": "鬼",
+      "en": "Oni",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0005",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x00017C",
+      "pointer_address": "0x000028",
+      "ja": "骸骨",
+      "en": "Skeleton",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0006",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0001A0",
+      "pointer_address": "0x00002C",
+      "ja": "カエル",
+      "en": "Frog",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0007",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0001C4",
+      "pointer_address": "0x000030",
+      "ja": "カニ",
+      "en": "Crab",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0008",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0001E8",
+      "pointer_address": "0x000034",
+      "ja": "亀",
+      "en": "Turtle",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0009",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x00020C",
+      "pointer_address": "0x000038",
+      "ja": "木",
+      "en": "Tree",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0010",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000230",
+      "pointer_address": "0x00003C",
+      "ja": "茸",
+      "en": "Mushroom",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0011",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000254",
+      "pointer_address": "0x000040",
+      "ja": "キメラ",
+      "en": "Chimera",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0012",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000278",
+      "pointer_address": "0x000044",
+      "ja": "恐竜",
+      "en": "Dinosaur",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0013",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x00029C",
+      "pointer_address": "0x000048",
+      "ja": "蜘蛛",
+      "en": "Spider",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0014",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0002C0",
+      "pointer_address": "0x00004C",
+      "ja": "剣",
+      "en": "Sword",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0015",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0002E4",
+      "pointer_address": "0x000050",
+      "ja": "甲虫",
+      "en": "Beetle",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0016",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000308",
+      "pointer_address": "0x000054",
+      "ja": "ゴーレム",
+      "en": "Golem",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0017",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x00032C",
+      "pointer_address": "0x000058",
+      "ja": "昆虫人間",
+      "en": "Bugman",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0018",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000350",
+      "pointer_address": "0x00005C",
+      "ja": "魚",
+      "en": "Fish",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0019",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000374",
+      "pointer_address": "0x000060",
+      "ja": "スライム",
+      "en": "Slime",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0020",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000398",
+      "pointer_address": "0x000064",
+      "ja": "ゾンビ",
+      "en": "Zombie",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0021",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0003BC",
+      "pointer_address": "0x000068",
+      "ja": "タコ",
+      "en": "Octopus",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0022",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0003E0",
+      "pointer_address": "0x00006C",
+      "ja": "蝶",
+      "en": "Butterfly",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0023",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000404",
+      "pointer_address": "0x000070",
+      "ja": "とかげ",
+      "en": "Lizard",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0024",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000428",
+      "pointer_address": "0x000074",
+      "ja": "虎",
+      "en": "Tiger",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0025",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x00044C",
+      "pointer_address": "0x000078",
+      "ja": "ドラゴン",
+      "en": "Dragon",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0026",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000470",
+      "pointer_address": "0x00007C",
+      "ja": "鳥",
+      "en": "Bird",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0027",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000494",
+      "pointer_address": "0x000080",
+      "ja": "鳥人間",
+      "en": "Birdman",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0028",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0004B8",
+      "pointer_address": "0x000084",
+      "ja": "花",
+      "en": "Flower",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0029",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0004DC",
+      "pointer_address": "0x000088",
+      "ja": "蛇",
+      "en": "Snake",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0030",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000500",
+      "pointer_address": "0x00008C",
+      "ja": "蛇女",
+      "en": "Naga",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0031",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000524",
+      "pointer_address": "0x000090",
+      "ja": "ミミズ",
+      "en": "Worm",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0032",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000548",
+      "pointer_address": "0x000094",
+      "ja": "目玉",
+      "en": "Eyeball",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0033",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x00056C",
+      "pointer_address": "0x000098",
+      "ja": "幽霊",
+      "en": "Ghost",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0034",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000590",
+      "pointer_address": "0x00009C",
+      "ja": "妖精",
+      "en": "Fairy",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0035",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0005B4",
+      "pointer_address": "0x0000A0",
+      "ja": "翼竜",
+      "en": "Pterosaur",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0036",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0005D8",
+      "pointer_address": "0x0000A4",
+      "ja": "ウイルス",
+      "en": "Virus",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0037",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0005FC",
+      "pointer_address": "0x0000A8",
+      "ja": "アメーバ",
+      "en": "Amoeba",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0038",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000620",
+      "pointer_address": "0x0000AC",
+      "ja": "ボス",
+      "en": "Boss",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0039",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000644",
+      "pointer_address": "0x0000B0",
+      "ja": "人間",
+      "en": "Human",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0040",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x000668",
+      "pointer_address": "0x0000B4",
+      "ja": "エスパー",
+      "en": "Esper",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0041",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x00068C",
+      "pointer_address": "0x0000B8",
+      "ja": "メカ",
+      "en": "Mecha",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0042",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0006B0",
+      "pointer_address": "0x0000BC",
+      "ja": "神",
+      "en": "God",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    },
+    {
+      "id": "bin:data/chara/meatdic_race.bin:0043",
+      "source_file": "data/chara/meatdic_race.bin",
+      "offset": "0x0006D4",
+      "pointer_address": "0x0000C0",
+      "ja": "ミューズ",
+      "en": "Muse",
+      "fr": "",
+      "control_codes": [],
+      "display_limit": {
+        "max_bytes_excl_nul": 15
+      },
+      "context": "bin:fixed_table",
+      "translation_status": "untranslated",
+      "validation_status": "untested"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Never commit original/modified ROMs or full extracted copyrighted resources
+work/
+*.nds
+*.sav
+*.dsv
+*.bak
+__pycache__/
+*.pyc
+.pytest_cache/
+*.tmp
+
+# Keep tool outputs that are reports/metadata, ignore raw extracted binaries
+extracted/**/*.bin
+extracted/**/*.dat
+extracted/**/*.pac
+extracted/**/*.arc
+fonts/*.NFTR
