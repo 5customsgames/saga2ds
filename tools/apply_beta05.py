@@ -18,6 +18,7 @@ ROOT = Path(r"C:\Users\UniKennY\.gemini\antigravity\scratch\saga2-fr")
 TR_DIR = ROOT / "translations"
 TITLE_FR_DIR = ROOT / "fonts/title_fr"
 MENU_BG1_FR_DIR = ROOT / "fonts/menu_bg1_fr"
+BGD_FR_DIR = ROOT / "fonts/bgd_fr"
 
 TITLE_FILES = (
     "op_logo.NCGR", "op_logo.NSCR",
@@ -104,6 +105,15 @@ def main() -> None:
         rom.files[fid] = new_data
         menu_replaced.append({"file": rel, "fid": fid, "size": len(new_data)})
 
+    # Inject French full-screen title logos (data/bgd/0009 & 0010)
+    bgd_replaced = []
+    for name in ("0009.NCGR", "0009.NSCR", "0010.NCGR", "0010.NSCR"):
+        rel = f"data/bgd/{name}"
+        fid = ci[rel.lower()]
+        new_data = (BGD_FR_DIR / name).read_bytes()
+        rom.files[fid] = new_data
+        bgd_replaced.append({"file": rel, "fid": fid, "size": len(new_data)})
+
     rom.saveToFile(str(out_rom))
 
     rep["ov1_patched_strings"] = n_ov1
@@ -112,6 +122,7 @@ def main() -> None:
     rep["ov4_confirm_label"] = "Confirmer"
     rep["title_gfx_replaced"] = len(gfx_replaced)
     rep["menu_bg1_gfx_replaced"] = len(menu_replaced)
+    rep["bgd_title_gfx_replaced"] = len(bgd_replaced)
     rep["output_size"] = out_rom.stat().st_size
     rep["output_sha256"] = rebuild_rom.sha256_file(out_rom)
     (ROOT / f"reports/build_{tag}.json").write_text(json.dumps(rep, indent=2, ensure_ascii=False), encoding="utf-8")
