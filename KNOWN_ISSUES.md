@@ -6,14 +6,12 @@
   - Les derniers caractères de la ligne de test (`ŒÙÛÜŸ.`) ont été tronqués uniquement à cause de la longueur excessive de la phrase de test sur une seule ligne.
   - **Polissage visuel mineur prévu** : ajouter `+1 px` de chasse/espacement (`char_w`) sur `Æ`/`Œ` et recentrer légèrement les trémas de `ï` et `ÿ`.
 
-## Bloquants / Outils absents de l'environnement
+## Points à vérifier / compléter
 
 1. **Test en émulation des autres écrans à compléter**
    - `iwa_min.NFTR` est validé sur le dialogue d'ouverture. Reste à valider visuellement `system.NFTR` (menus, création de personnage, objets) et `btl88.NFTR` (combat).
 
-2. **`xdelta3` non installé dans `PATH`**
-   - Conséquence : aucun patch `.xdelta` n'est encore généré automatiquement dans `/patches`.
-   - Action requise : installer `xdelta3` ou fournir le chemin vers l'exécutable.
+2. ~~`xdelta3` non installé dans `PATH`~~ — **Résolu** : `tools/make_patch.py` utilise `D:\Cartmod\tengai\xdelta.exe` (variable `XDELTA_BIN` ou option `--xdelta` également supportées). Patch `patches/saga2_fr_alpha04_poc.xdelta` généré et vérifié bit-à-bit.
 
 ## Points techniques à investiguer (non bloquants pour PoC)
 

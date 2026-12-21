@@ -10,8 +10,8 @@ Projet de localisation française professionnelle, outillée et reproductible de
 - **Version courante** : `Alpha 04 (PoC)` — chaîne d'extraction, polices françaises étendues (`NFTR`), validation automatique, réinsertion et reconstruction NDS **validées techniquement**.
 - **Textes structurés extraits** : **25 606 slots** (**24 910 non vides** en japonais) avec **650 / 650 fichiers** vérifiés bit-à-bit en aller-retour (`round-trip`).
 - **Tests automatisés** : `10 / 10 OK` (`tests/test_roundtrip.py`).
-- **Test en émulateur** : **non encore effectué** (`melonDS` et `DeSmuME` absents de l'environnement).
-- **Patch `xdelta3`** : **non généré** (`xdelta3` absent de l'environnement).
+- **Test en émulateur** : **validé** sur le dialogue d'ouverture (`iwa_min.NFTR`). Reste à valider `system.NFTR` et `btl88.NFTR`.
+- **Patch `xdelta3`** : `patches/saga2_fr_alpha04_poc.xdelta` (`12 129` B, vérifié bit-à-bit).
 
 ## Arborescence
 
