@@ -1,5 +1,13 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 22 (SUBEVENT5) — 2026-12-21
+- Traduction complète de `data/msg/SUBEVENT5.mst` (**688 / 688** — tempête du désert, Ruines des Géants, Base d’Ashura, sirène, égouts ; correction EN `まさか、そうそうお宝が見つかるかよ！`).
+- Total actif : **19 256 chaînes françaises** (**`19 204`** structurées = **`77,09 %`** + `46` ARM9 + `6` OV1) sur **470 fichiers** reconstruits.
+- Audit : **`469` fichiers complets**, **`2` fichiers optionnels restants** (`MUESE1`, `SUBEVENT6`).
+- Tests : `10 / 10 OK` (`0,206s`).
+- ROM `work/build/saga2_fr_alpha22.nds` (`126 793 416` B, SHA-256 : `9CD58C107B622C29A1C7D0D12F9025A52A0B3257650690E3B30D1238A6C51351`).
+- Patch `patches/saga2_fr_alpha22.xdelta` (`272 842` B, vérifié bit-à-bit).
+
 ## Alpha 21 (SUBEVENT4, SUBEVENT8) — 2026-12-21
 - Traduction complète de `data/msg/SUBEVENT4.mst` (**636 / 636** — Dieu Dragon, Haniwa / correction `dogヴ` → `dogû`, trésor d’Ashura) et `data/msg/SUBEVENT8.mst` (**657 / 657** — sosie du père, boîte noire, Larme lunaire).
 - Total actif : **18 568 chaînes françaises** (**`18 516`** structurées = **`74,33 %`** + `46` ARM9 + `6` OV1) sur **469 fichiers** reconstruits.
