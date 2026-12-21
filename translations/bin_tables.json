@@ -25,14 +25,14 @@
       "pointer_address": "0x000018",
       "ja": "フューチャー・クエスト",
       "en": "Future Quest",
-      "fr": "",
+      "fr": "Quête du futur",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0002",
@@ -41,14 +41,14 @@
       "pointer_address": "0x00001C",
       "ja": "燃える血潮",
       "en": "Burning Blood",
-      "fr": "",
+      "fr": "Sang brûlant",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0003",
@@ -57,14 +57,14 @@
       "pointer_address": "0x000020",
       "ja": "Eat the meat",
       "en": "Eat the Meat",
-      "fr": "",
+      "fr": "Mange la viande",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0004",
@@ -73,14 +73,14 @@
       "pointer_address": "0x000024",
       "ja": "あっ！！",
       "en": "Ahh!!",
-      "fr": "",
+      "fr": "Ah !!",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0005",
@@ -89,14 +89,14 @@
       "pointer_address": "0x000028",
       "ja": "天の柱",
       "en": "The Sky Pillars",
-      "fr": "",
+      "fr": "Les Piliers célestes",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0006",
@@ -105,14 +105,14 @@
       "pointer_address": "0x00002C",
       "ja": "さまよえる魂",
       "en": "Wandering Souls",
-      "fr": "",
+      "fr": "Âmes errantes",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0007",
@@ -121,14 +121,14 @@
       "pointer_address": "0x000030",
       "ja": "新しき神のテーマ",
       "en": "Theme of the New God",
-      "fr": "",
+      "fr": "Thème du Nouveau Dieu",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0008",
@@ -137,14 +137,14 @@
       "pointer_address": "0x000034",
       "ja": "勇者のテーマ",
       "en": "Heroes' Theme",
-      "fr": "",
+      "fr": "Thème des héros",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0009",
@@ -153,14 +153,14 @@
       "pointer_address": "0x000038",
       "ja": "安らぎの大地",
       "en": "Tranquil Lands",
-      "fr": "",
+      "fr": "Terres paisibles",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0010",
@@ -169,14 +169,14 @@
       "pointer_address": "0x00003C",
       "ja": "Never give up",
       "en": "Never Give Up",
-      "fr": "",
+      "fr": "N’abandonne jamais",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0011",
@@ -185,14 +185,14 @@
       "pointer_address": "0x000040",
       "ja": "秘宝を求めて",
       "en": "Seeking the Relics",
-      "fr": "",
+      "fr": "À la recherche des Reliques",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0012",
@@ -201,14 +201,14 @@
       "pointer_address": "0x000044",
       "ja": "異世界の地へ",
       "en": "To Other Worlds",
-      "fr": "",
+      "fr": "Vers d’autres mondes",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0013",
@@ -217,14 +217,14 @@
       "pointer_address": "0x000048",
       "ja": "秘宝の謎",
       "en": "Mysteries of the Relics",
-      "fr": "",
+      "fr": "Mystère des Reliques",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0014",
@@ -233,14 +233,14 @@
       "pointer_address": "0x00004C",
       "ja": "闇の狭間で",
       "en": "In the Dark Chasm",
-      "fr": "",
+      "fr": "Dans l’abîme obscur",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0015",
@@ -249,14 +249,14 @@
       "pointer_address": "0x000050",
       "ja": "涙を拭いて",
       "en": "Drying the Tears",
-      "fr": "",
+      "fr": "Sèche tes larmes",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0016",
@@ -265,14 +265,14 @@
       "pointer_address": "0x000054",
       "ja": "必殺の一撃",
       "en": "Critical Hit",
-      "fr": "",
+      "fr": "Coup critique",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0017",
@@ -281,14 +281,14 @@
       "pointer_address": "0x000058",
       "ja": "死闘の果てに",
       "en": "To the Death",
-      "fr": "",
+      "fr": "À l’issue du combat",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0018",
@@ -297,14 +297,14 @@
       "pointer_address": "0x00005C",
       "ja": "Save the world",
       "en": "Save the World",
-      "fr": "",
+      "fr": "Sauver le monde",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0019",
@@ -313,14 +313,14 @@
       "pointer_address": "0x000060",
       "ja": "ドキッ！ 丸ごと敵だらけ",
       "en": "Whoa! Surrounded",
-      "fr": "",
+      "fr": "Oups ! Encerclés !",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0020",
@@ -329,14 +329,14 @@
       "pointer_address": "0x000064",
       "ja": "激闘のゆくえ",
       "en": "The Battle's Course",
-      "fr": "",
+      "fr": "Issue de la bataille",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0021",
@@ -345,14 +345,14 @@
       "pointer_address": "0x000068",
       "ja": "ミューズの楽園",
       "en": "The Muses' Paradise",
-      "fr": "",
+      "fr": "Paradis des Muses",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0022",
@@ -361,14 +361,14 @@
       "pointer_address": "0x00006C",
       "ja": "運命の女神",
       "en": "The Goddesses of Fate",
-      "fr": "",
+      "fr": "Déesse du Destin",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0023",
@@ -377,14 +377,14 @@
       "pointer_address": "0x000070",
       "ja": "エンディングテーマ１",
       "en": "Ending Theme 1",
-      "fr": "",
+      "fr": "Thème de fin 1",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/sound/sound_musicbox.bin:0024",
@@ -393,14 +393,14 @@
       "pointer_address": "0x000074",
       "ja": "エンディングテーマ２",
       "en": "Ending Theme 2",
-      "fr": "",
+      "fr": "Thème de fin 2",
       "control_codes": [],
       "display_limit": {
         "max_bytes_excl_nul": 63
       },
       "context": "bin:fixed_table",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "bin:data/chara/meatdic_race.bin:0000",

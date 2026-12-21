@@ -1,6 +1,6 @@
 # Progression de la traduction — SaGa 2 FR
 
-Dernière mise à jour : `2026-12-21T10:26:46` — Version : **Alpha 04 (PoC)**
+Dernière mise à jour : `2026-12-21T19:03:04` — Version : **Alpha 04 (PoC)**
 
 ## Synthèse
 
@@ -9,12 +9,12 @@ Dernière mise à jour : `2026-12-21T10:26:46` — Version : **Alpha 04 (PoC)**
 | Textes structurés identifiés (slots) | 25606 |
 | Textes structurés non vides (JA) | 24910 |
 | Textes extraits (JSON stables) | 25606 |
-| Textes traduits (PoC) | 37 |
+| Textes traduits (PoC) | 120 |
 | Textes réinsérés dans la ROM PoC | 37 |
 | Textes validés en jeu (émulateur) | 0 |
 | Candidats non indexés à auditer | 3 |
 | Bugs connus / bloquants | 0 |
-| **% traduction (textes structurés connus)** | **0.15 %** |
+| **% traduction (textes structurés connus)** | **0.48 %** |
 | **% validation en jeu** | **0.0 %** |
 
 > [!IMPORTANT]
@@ -30,7 +30,7 @@ Dernière mise à jour : `2026-12-21T10:26:46` — Version : **Alpha 04 (PoC)**
 | Format | Slots totaux | Entrées JA non vides | Traduites | Validées en jeu | Problèmes |
 |---|---:|---:|---:|---:|---:|
 | `dmst` | 12361 | 12361 | 13 | 0 | 0 |
-| `msb` | 477 | 477 | 16 | 0 | 0 |
-| `dngc` | 7604 | 6908 | 7 | 0 | 0 |
+| `msb` | 477 | 477 | 50 | 0 | 0 |
+| `dngc` | 7604 | 6908 | 32 | 0 | 0 |
 | `dcpb` | 5095 | 5095 | 0 | 0 | 0 |
-| `bin_tables` | 69 | 69 | 1 | 0 | 0 |
+| `bin_tables` | 69 | 69 | 25 | 0 | 0 |

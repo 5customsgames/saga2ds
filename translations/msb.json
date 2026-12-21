@@ -5449,12 +5449,12 @@
       "pointer_address": "0x000004",
       "ja": "からっぽだ",
       "en": "It's empty.",
-      "fr": "",
+      "fr": "C’est vide.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0001",
@@ -5463,14 +5463,14 @@
       "pointer_address": "0x00000C",
       "ja": "『%s』を手に入れた！",
       "en": "\"%s\" obtained!",
-      "fr": "",
+      "fr": "Vous obtenez « %s » !",
       "control_codes": [
         "%s"
       ],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0002",
@@ -5479,14 +5479,14 @@
       "pointer_address": "0x000014",
       "ja": "秘宝 『%s』を手に入れた",
       "en": "Relic \"%s\" obtained!",
-      "fr": "",
+      "fr": "Relique « %s » obtenue !",
       "control_codes": [
         "%s"
       ],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0003",
@@ -5495,12 +5495,12 @@
       "pointer_address": "0x00001C",
       "ja": "トラップを解除した！！",
       "en": "Trap disarmed!!",
-      "fr": "",
+      "fr": "Piège désamorcé !!",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0004",
@@ -5509,12 +5509,12 @@
       "pointer_address": "0x000024",
       "ja": "爆発宝箱だった！！",
       "en": "Exploding chest!!",
-      "fr": "",
+      "fr": "Coffre explosif !!",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0005",
@@ -5523,12 +5523,12 @@
       "pointer_address": "0x00002C",
       "ja": "モンスターがひそんでいた！！",
       "en": "Hidden monsters!!",
-      "fr": "",
+      "fr": "Des monstres étaient cachés !!",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0006",
@@ -5537,12 +5537,12 @@
       "pointer_address": "0x000034",
       "ja": "商品を買います",
       "en": "Buy goods",
-      "fr": "",
+      "fr": "Acheter des marchandises.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0007",
@@ -5551,12 +5551,12 @@
       "pointer_address": "0x00003C",
       "ja": "アイテムを売ります",
       "en": "Sell items",
-      "fr": "",
+      "fr": "Vendre des objets.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0008",
@@ -5565,12 +5565,12 @@
       "pointer_address": "0x000044",
       "ja": "売買をやめます",
       "en": "Cancel trade",
-      "fr": "",
+      "fr": "Quitter la boutique.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0009",
@@ -5579,12 +5579,12 @@
       "pointer_address": "0x00004C",
       "ja": "商品を買いますか？",
       "en": "Will you buy goods?",
-      "fr": "",
+      "fr": "Que souhaitez-vous acheter ?",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0010",
@@ -5593,12 +5593,12 @@
       "pointer_address": "0x000054",
       "ja": "アイテムを売りますか？",
       "en": "Will you sell items?",
-      "fr": "",
+      "fr": "Que souhaitez-vous vendre ?",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0011",
@@ -5607,12 +5607,12 @@
       "pointer_address": "0x00005C",
       "ja": "１ケロ／１ＨＰで宿屋に泊まって、ＨＰ、特殊能力、アビリティ使用回数を回復します",
       "en": "Stay at the inn for 1 Kero per every 1 HP. HP, special abilities, and number of Map Ability uses will be restored.",
-      "fr": "",
+      "fr": "Séjourner à l’auberge (1 Kero / 1 PV). Restaure PV, capacités spéciales et usages de carte.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0012",
@@ -5621,12 +5621,12 @@
       "pointer_address": "0x000064",
       "ja": "宿屋に泊まるのをやめます",
       "en": "Cancel stay",
-      "fr": "",
+      "fr": "Ne pas séjourner à l’auberge.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0013",
@@ -5635,12 +5635,12 @@
       "pointer_address": "0x00006C",
       "ja": "アイテムを倉庫に預けたり、取りだすことができます",
       "en": "Deposit your unused items into the warehouse. You can retrieve them later.",
-      "fr": "",
+      "fr": "Déposer ou retirer des objets de votre entrepôt.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0014",
@@ -5649,12 +5649,12 @@
       "pointer_address": "0x000074",
       "ja": "アイテムの整理をやめます",
       "en": "Cancel sorting",
-      "fr": "",
+      "fr": "Annuler le rangement.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0015",
@@ -5663,12 +5663,12 @@
       "pointer_address": "0x00007C",
       "ja": "－未使用－",
       "en": "-unused-",
-      "fr": "",
+      "fr": "-inutilisé-",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0016",
@@ -5677,12 +5677,12 @@
       "pointer_address": "0x000084",
       "ja": "ミューズの世界にジャンプします",
       "en": "Jump to the Muses' World",
-      "fr": "",
+      "fr": "Se rendre dans le Monde des Muses.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0017",
@@ -5691,12 +5691,12 @@
       "pointer_address": "0x00008C",
       "ja": "チュートリアルを起動します",
       "en": "Launch the tutorial",
-      "fr": "",
+      "fr": "Lancer le tutoriel.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0018",
@@ -5705,12 +5705,12 @@
       "pointer_address": "0x000094",
       "ja": "ミューズの世界にジャンプします",
       "en": "Jump to the Muses' World",
-      "fr": "",
+      "fr": "Se rendre dans le Monde des Muses.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0019",
@@ -5719,12 +5719,12 @@
       "pointer_address": "0x00009C",
       "ja": "ミューズ奉納を開始します",
       "en": "Start Muse offering",
-      "fr": "",
+      "fr": "Commencer une offrande aux Muses.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0020",
@@ -5733,12 +5733,12 @@
       "pointer_address": "0x0000A4",
       "ja": "このアイテムを奉納します",
       "en": "Offer this item",
-      "fr": "",
+      "fr": "Offrir cet objet.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0021",
@@ -5747,14 +5747,14 @@
       "pointer_address": "0x0000AC",
       "ja": "ミューズポイント %d 手に入れた",
       "en": "%d MP obtained",
-      "fr": "",
+      "fr": "%d PM obtenus !",
       "control_codes": [
         "%d"
       ],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0022",
@@ -5763,14 +5763,14 @@
       "pointer_address": "0x0000B4",
       "ja": "この世界にある秘宝の数は　あと　%d　個",
       "en": "There are %d Relics remaining in this world.",
-      "fr": "",
+      "fr": "Reliques restantes dans ce monde : %d",
       "control_codes": [
         "%d"
       ],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0023",
@@ -5779,12 +5779,12 @@
       "pointer_address": "0x0000BC",
       "ja": "１曲きくごとに１ケロ必要となりますが、なかには０ケロの曲もあります",
       "en": "Playing a song one time costs 1 Kero. Some songs can be played for free.",
-      "fr": "",
+      "fr": "Écouter un morceau coûte 1 Kero. Certains titres sont gratuits.",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0024",
@@ -5793,12 +5793,12 @@
       "pointer_address": "0x0000C4",
       "ja": "買う",
       "en": "Buy",
-      "fr": "",
+      "fr": "Acheter",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0025",
@@ -5807,12 +5807,12 @@
       "pointer_address": "0x0000CC",
       "ja": "売る",
       "en": "Sell",
-      "fr": "",
+      "fr": "Vendre",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0026",
@@ -5821,12 +5821,12 @@
       "pointer_address": "0x0000D4",
       "ja": "やめる",
       "en": "Cancel",
-      "fr": "",
+      "fr": "Annuler",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0027",
@@ -5835,12 +5835,12 @@
       "pointer_address": "0x0000DC",
       "ja": "泊まる",
       "en": "Stay",
-      "fr": "",
+      "fr": "Dormir",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0028",
@@ -5849,12 +5849,12 @@
       "pointer_address": "0x0000E4",
       "ja": "やめる",
       "en": "Cancel",
-      "fr": "",
+      "fr": "Annuler",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0029",
@@ -5863,12 +5863,12 @@
       "pointer_address": "0x0000EC",
       "ja": "整理する",
       "en": "Sort",
-      "fr": "",
+      "fr": "Ranger",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0030",
@@ -5877,12 +5877,12 @@
       "pointer_address": "0x0000F4",
       "ja": "やめる",
       "en": "Cancel",
-      "fr": "",
+      "fr": "Annuler",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0031",
@@ -5891,12 +5891,12 @@
       "pointer_address": "0x0000FC",
       "ja": "－未使用－",
       "en": "-unused-",
-      "fr": "",
+      "fr": "-inutilisé-",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0032",
@@ -5905,14 +5905,14 @@
       "pointer_address": "0x000104",
       "ja": "%06dケロ",
       "en": "%06d Kero",
-      "fr": "",
+      "fr": "%06d Kero",
       "control_codes": [
         "%06d"
       ],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/fld_static_msg.msb:0033",
@@ -5921,12 +5921,12 @@
       "pointer_address": "0x00010C",
       "ja": "【新】",
       "en": "(New) ",
-      "fr": "",
+      "fr": "[Nouv.] ",
       "control_codes": [],
       "display_limit": {},
       "context": "msb:static_ui",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "msb:data/msg/warning_static_msg.msb:0000",

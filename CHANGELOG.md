@@ -1,5 +1,18 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 05 (lot 1) — 2026-12-21
+- Cartographie exacte des `58` pointeurs de chaînes repointés dans `arm9.bin`, des `24` chaînes d'`overlay_0001.bin` et de la grille clavier d'`overlay_0004.bin` (`tools/inspect_exec_strings.py`, `reports/exec_strings_map.json`).
+- Création de `tools/exec_strings.py` (extraction + réinsertion sécurisée par pool de chaînes réutilisable, sans dépassement mémoire).
+- Création de `tools/edit_translations.py` (stats, filtrage, export/import CSV UTF-8).
+- Polissage `tools/nftr_tool.py` (`+1 px` de chasse sur `Æ`/`Œ`, recentrage de `î`/`ï`).
+- Traduction française complète de :
+  - `data/item/legend_name.bin` (30/30 Reliques)
+  - `data/sound/sound_musicbox.bin` (25/25 pistes)
+  - `data/msg/fld_static_msg.msb` (34/34 messages de terrain/boutique/auberge)
+  - `overlay_0001.bin` (6/6 messages de fin de combat)
+  - `data/msg/world_000.mst:0002:00` (dialogue d'ouverture naturel)
+- Génération et vérification bit-à-bit de `patches/saga2_fr_alpha05.xdelta` (`29 668` B, ROM cible SHA-256 : `47AAEB079B45AE1D891F4C8B804E28FCF5748873915DB237184C931CCFF4E4B1`).
+
 ## Alpha 04 (PoC — validé en émulation sur `iwa_min.NFTR`) — 2026-12-21
 - **Validation réelle en émulation** (capture utilisateur) : les caractères français `0x8540..0x856C` passent nativement dans le moteur du jeu (`Garde cette Relique « sacrée » : àâäæçéèêëîïôöœùûüÿ ÀÂÄÆÇÉÈÊËÎÏÔÖ`). Aucun crash ni corruption.
 - Notes visuelles relevées pour polissage : `+1 px` de chasse sur `Æ`/`Œ` et recentrage léger des trémas sur `ï`/`ÿ`.

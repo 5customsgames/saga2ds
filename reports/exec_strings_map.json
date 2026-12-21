@@ -1,0 +1,686 @@
+{
+  "arm9_repointed_strings": [
+    {
+      "ptr_off": "0x0350F8",
+      "ptr_ram": "0x020350F8",
+      "jp_str_off": "0x100F78",
+      "ja": "プレイヤー１",
+      "en_str_off": "0x0F5E24",
+      "en": "Player 1"
+    },
+    {
+      "ptr_off": "0x035100",
+      "ptr_ram": "0x02035100",
+      "jp_str_off": "0x100F88",
+      "ja": "プレイヤー２",
+      "en_str_off": "0x0FBF54",
+      "en": "Player 2"
+    },
+    {
+      "ptr_off": "0x035104",
+      "ptr_ram": "0x02035104",
+      "jp_str_off": "0x100F98",
+      "ja": "プレイヤー３",
+      "en_str_off": "0x0FBF60",
+      "en": "Player 3"
+    },
+    {
+      "ptr_off": "0x035108",
+      "ptr_ram": "0x02035108",
+      "jp_str_off": "0x100FA8",
+      "ja": "プレイヤー４",
+      "en_str_off": "0x0FBF6C",
+      "en": "Player 4"
+    },
+    {
+      "ptr_off": "0x0382B8",
+      "ptr_ram": "0x020382B8",
+      "jp_str_off": "0x101A58",
+      "ja": "ダメージ削除",
+      "en_str_off": "0x0FBF78",
+      "en": "Damage deletion"
+    },
+    {
+      "ptr_off": "0x039E38",
+      "ptr_ram": "0x02039E38",
+      "jp_str_off": "0x101AA4",
+      "ja": "カメラ削除ステップ(FIELD)",
+      "en_str_off": "0x0FBF88",
+      "en": "Camera deletion step (field)"
+    },
+    {
+      "ptr_off": "0x039E40",
+      "ptr_ram": "0x02039E40",
+      "jp_str_off": "0x101AC0",
+      "ja": "カメラ削除ＯＫ(FIELD)！",
+      "en_str_off": "0x0FBFA8",
+      "en": "Camera deletion OK (field)!"
+    },
+    {
+      "ptr_off": "0x039E48",
+      "ptr_ram": "0x02039E48",
+      "jp_str_off": "0x101B04",
+      "ja": "ダメージ削除",
+      "en_str_off": "0x0FBF78",
+      "en": "Damage deletion"
+    },
+    {
+      "ptr_off": "0x039E4C",
+      "ptr_ram": "0x02039E4C",
+      "jp_str_off": "0x101B14",
+      "ja": "カメラ削除ステップ",
+      "en_str_off": "0x0FBFC4",
+      "en": "Camera deletion step"
+    },
+    {
+      "ptr_off": "0x039E50",
+      "ptr_ram": "0x02039E50",
+      "jp_str_off": "0x101B28",
+      "ja": "カメラ削除ＯＫ！",
+      "en_str_off": "0x0FBFDC",
+      "en": "Camera deletion OK"
+    },
+    {
+      "ptr_off": "0x03DBE4",
+      "ptr_ram": "0x0203DBE4",
+      "jp_str_off": "0x101BAC",
+      "ja": "シンプルメッセージウィンドウ削除リクエスト！",
+      "en_str_off": "0x0FBFF0",
+      "en": "Simple message window deletion request!"
+    },
+    {
+      "ptr_off": "0x03DCAC",
+      "ptr_ram": "0x0203DCAC",
+      "jp_str_off": "0x101BF8",
+      "ja": "『%s』を手に入れた！",
+      "en_str_off": "0x0FC018",
+      "en": "\"%s\" obtained!"
+    },
+    {
+      "ptr_off": "0x03DCB0",
+      "ptr_ram": "0x0203DCB0",
+      "jp_str_off": "0x101C10",
+      "ja": "からっぽだ",
+      "en_str_off": "0x0FC028",
+      "en": "It's empty"
+    },
+    {
+      "ptr_off": "0x040C34",
+      "ptr_ram": "0x02040C34",
+      "jp_str_off": "0x101C1C",
+      "ja": "まずは第１戦目。",
+      "en_str_off": "0x0FC034",
+      "en": "First off, fight number 1."
+    },
+    {
+      "ptr_off": "0x040C3C",
+      "ptr_ram": "0x02040C3C",
+      "jp_str_off": "0x101C58",
+      "ja": "まだ終わりじゃないぜ。\\n次は、第３戦目だ！",
+      "en_str_off": "0x0FC050",
+      "en": "It's not over yet.\\nNext up: fight 3!"
+    },
+    {
+      "ptr_off": "0x040C40",
+      "ptr_ram": "0x02040C40",
+      "jp_str_off": "0x101C84",
+      "ja": "まだ戦う力は残っているだろうな。\\n次は、第４戦目だ！",
+      "en_str_off": "0x101C58",
+      "en": "I wonder if you have any fighting\\nstrength left. Next is fight number 4!"
+    },
+    {
+      "ptr_off": "0x040C44",
+      "ptr_ram": "0x02040C44",
+      "jp_str_off": "0x101CBC",
+      "ja": "最後の力をふりしぼる時だぜ。\\n次が、最終戦だ！",
+      "en_str_off": "0x101CA4",
+      "en": "This is the last strain on your\\nstrength. The final fight is next!"
+    },
+    {
+      "ptr_off": "0x04EA38",
+      "ptr_ram": "0x0204EA38",
+      "jp_str_off": "0x103B08",
+      "ja": "○ダメージ",
+      "en_str_off": "0x0FC078",
+      "en": "○Ｄａｍａｇｅ"
+    },
+    {
+      "ptr_off": "0x04EA3C",
+      "ptr_ram": "0x0204EA3C",
+      "jp_str_off": "0x103B14",
+      "ja": "○すべて",
+      "en_str_off": "0x0FC088",
+      "en": "○Ａｌｌ"
+    },
+    {
+      "ptr_off": "0x04EA40",
+      "ptr_ram": "0x0204EA40",
+      "jp_str_off": "0x103B20",
+      "ja": "○ほのお",
+      "en_str_off": "0x0FC094",
+      "en": "○Ｆｌａｍｅ"
+    },
+    {
+      "ptr_off": "0x04EA44",
+      "ptr_ram": "0x0204EA44",
+      "jp_str_off": "0x103B2C",
+      "ja": "○れいき",
+      "en_str_off": "0x100F78",
+      "en": "○Ｃｏｌｄ"
+    },
+    {
+      "ptr_off": "0x04EA48",
+      "ptr_ram": "0x0204EA48",
+      "jp_str_off": "0x103B38",
+      "ja": "○でんき",
+      "en_str_off": "0x100F84",
+      "en": "○Ｅｌｅｃｔｒｉｃｉｔｙ"
+    },
+    {
+      "ptr_off": "0x04EA4C",
+      "ptr_ram": "0x0204EA4C",
+      "jp_str_off": "0x103B44",
+      "ja": "○どく",
+      "en_str_off": "0x100FA0",
+      "en": "○Ｐｏｉｓｏｎ"
+    },
+    {
+      "ptr_off": "0x04EA50",
+      "ptr_ram": "0x0204EA50",
+      "jp_str_off": "0x103B4C",
+      "ja": "○マヒ",
+      "en_str_off": "0x101AA4",
+      "en": "○Ｐａｒａｌｙｓｉｓ"
+    },
+    {
+      "ptr_off": "0x04EA54",
+      "ptr_ram": "0x0204EA54",
+      "jp_str_off": "0x103B54",
+      "ja": "○せきか",
+      "en_str_off": "0x101A58",
+      "en": "○Ｓｔｏｎｅ"
+    },
+    {
+      "ptr_off": "0x04EA58",
+      "ptr_ram": "0x0204EA58",
+      "jp_str_off": "0x103B60",
+      "ja": "○ダウン",
+      "en_str_off": "0x101ABC",
+      "en": "○Ｄｏｗｎ"
+    },
+    {
+      "ptr_off": "0x04EA5C",
+      "ptr_ram": "0x0204EA5C",
+      "jp_str_off": "0x103B6C",
+      "ja": "ぞくせいガード",
+      "en_str_off": "0x101AC8",
+      "en": "Ｉｍｍｕｎｅ"
+    },
+    {
+      "ptr_off": "0x04EA60",
+      "ptr_ram": "0x0204EA60",
+      "jp_str_off": "0x103B7C",
+      "ja": "そくし",
+      "en_str_off": "0x101B04",
+      "en": "Ｄｅａｔｈ"
+    },
+    {
+      "ptr_off": "0x04EA64",
+      "ptr_ram": "0x0204EA64",
+      "jp_str_off": "0x103B84",
+      "ja": "しらはどり",
+      "en_str_off": "0x101B10",
+      "en": "Ｃａｔｃｈ"
+    },
+    {
+      "ptr_off": "0x04EA68",
+      "ptr_ram": "0x0204EA68",
+      "jp_str_off": "0x103B90",
+      "ja": "クリティカル！",
+      "en_str_off": "0x101B1C",
+      "en": "Ｃｒｉｔｉｃａｌ！"
+    },
+    {
+      "ptr_off": "0x04EA6C",
+      "ptr_ram": "0x0204EA6C",
+      "jp_str_off": "0x103BA0",
+      "ja": "すいみん",
+      "en_str_off": "0x101B30",
+      "en": "Ｓｌｅｅｐ"
+    },
+    {
+      "ptr_off": "0x04EA70",
+      "ptr_ram": "0x0204EA70",
+      "jp_str_off": "0x103BAC",
+      "ja": "どく",
+      "en_str_off": "0x101BAC",
+      "en": "Ｐｏｉｓｏｎ"
+    },
+    {
+      "ptr_off": "0x04EA74",
+      "ptr_ram": "0x0204EA74",
+      "jp_str_off": "0x103BB4",
+      "ja": "こんらん",
+      "en_str_off": "0x101BBC",
+      "en": "Ｃｈａｒｍ"
+    },
+    {
+      "ptr_off": "0x04EA78",
+      "ptr_ram": "0x0204EA78",
+      "jp_str_off": "0x103BC0",
+      "ja": "くらやみ",
+      "en_str_off": "0x101BC8",
+      "en": "Ｂｌｉｎｄ"
+    },
+    {
+      "ptr_off": "0x04EA7C",
+      "ptr_ram": "0x0204EA7C",
+      "jp_str_off": "0x103BCC",
+      "ja": "のろい",
+      "en_str_off": "0x101BF8",
+      "en": "Ｃｕｒｓｅ"
+    },
+    {
+      "ptr_off": "0x04EA80",
+      "ptr_ram": "0x0204EA80",
+      "jp_str_off": "0x103BD4",
+      "ja": "せきか",
+      "en_str_off": "0x101C04",
+      "en": "Ｓｔｏｎｅ"
+    },
+    {
+      "ptr_off": "0x04EA84",
+      "ptr_ram": "0x0204EA84",
+      "jp_str_off": "0x103BDC",
+      "ja": "スタン",
+      "en_str_off": "0x101C10",
+      "en": "Ｓｔｕｎ"
+    },
+    {
+      "ptr_off": "0x04EA88",
+      "ptr_ram": "0x0204EA88",
+      "jp_str_off": "0x103BE4",
+      "ja": "マヒ",
+      "en_str_off": "0x101C1C",
+      "en": "Ｐａｒａｌｙｓｉｓ"
+    },
+    {
+      "ptr_off": "0x04EA8C",
+      "ptr_ram": "0x0204EA8C",
+      "jp_str_off": "0x103BEC",
+      "ja": "ちからアップ",
+      "en_str_off": "0x102EAC",
+      "en": "ＳＴＲ　ＵＰ"
+    },
+    {
+      "ptr_off": "0x04EC08",
+      "ptr_ram": "0x0204EC08",
+      "jp_str_off": "0x103BFC",
+      "ja": "ちからダウン",
+      "en_str_off": "0x102EBC",
+      "en": "ＳＴＲ　ＤＮ"
+    },
+    {
+      "ptr_off": "0x04EC0C",
+      "ptr_ram": "0x0204EC0C",
+      "jp_str_off": "0x103C0C",
+      "ja": "すばやさアップ",
+      "en_str_off": "0x102ECC",
+      "en": "ＡＧＬ　ＵＰ"
+    },
+    {
+      "ptr_off": "0x04EC10",
+      "ptr_ram": "0x0204EC10",
+      "jp_str_off": "0x103C1C",
+      "ja": "すばやさダウン",
+      "en_str_off": "0x102EDC",
+      "en": "ＡＧＬ　ＤＮ"
+    },
+    {
+      "ptr_off": "0x04EC14",
+      "ptr_ram": "0x0204EC14",
+      "jp_str_off": "0x103C2C",
+      "ja": "まりょくアップ",
+      "en_str_off": "0x102EEC",
+      "en": "ＳＰＲＴ　ＵＰ"
+    },
+    {
+      "ptr_off": "0x04EC18",
+      "ptr_ram": "0x0204EC18",
+      "jp_str_off": "0x103C3C",
+      "ja": "まりょくダウン",
+      "en_str_off": "0x102EFC",
+      "en": "ＳＰＲＴ　ＤＮ"
+    },
+    {
+      "ptr_off": "0x04EC1C",
+      "ptr_ram": "0x0204EC1C",
+      "jp_str_off": "0x103C4C",
+      "ja": "ぼうぎょアップ",
+      "en_str_off": "0x103B08",
+      "en": "ＤＥＦ　ＵＰ"
+    },
+    {
+      "ptr_off": "0x04EC20",
+      "ptr_ram": "0x0204EC20",
+      "jp_str_off": "0x103C5C",
+      "ja": "ぼうぎょダウン",
+      "en_str_off": "0x103B18",
+      "en": "ＤＥＦ　ＤＮ"
+    },
+    {
+      "ptr_off": "0x04EC24",
+      "ptr_ram": "0x0204EC24",
+      "jp_str_off": "0x103C6C",
+      "ja": "ガード",
+      "en_str_off": "0x103B28",
+      "en": "Ｇｕａｒｄ"
+    },
+    {
+      "ptr_off": "0x04EC28",
+      "ptr_ram": "0x0204EC28",
+      "jp_str_off": "0x103C74",
+      "ja": "ミス",
+      "en_str_off": "0x103B34",
+      "en": "Ｍｉｓｓ"
+    },
+    {
+      "ptr_off": "0x04EC30",
+      "ptr_ram": "0x0204EC30",
+      "jp_str_off": "0x103C80",
+      "ja": "【%s】",
+      "en_str_off": "0x0F5E30",
+      "en": "【%s】"
+    },
+    {
+      "ptr_off": "0x04EDD4",
+      "ptr_ram": "0x0204EDD4",
+      "jp_str_off": "0x0FBF54",
+      "ja": "回",
+      "en_str_off": "0x0FC0A4",
+      "en": "×"
+    },
+    {
+      "ptr_off": "0x051EBC",
+      "ptr_ram": "0x02051EBC",
+      "jp_str_off": "0x104CF0",
+      "ja": "にげる",
+      "en_str_off": "0x103B40",
+      "en": "Ｒｕｎ　ａｗａｙ"
+    },
+    {
+      "ptr_off": "0x0A0D58",
+      "ptr_ram": "0x020A0D58",
+      "jp_str_off": "0x116158",
+      "ja": "無し",
+      "en_str_off": "0x103B54",
+      "en": "Ｎｏｔｈｉｎｇ"
+    },
+    {
+      "ptr_off": "0x0B1310",
+      "ptr_ram": "0x020B1310",
+      "jp_str_off": "0x11B828",
+      "ja": "最大ＨＰ",
+      "en_str_off": "0x100FB0",
+      "en": "Max HP"
+    },
+    {
+      "ptr_off": "0x0B57DC",
+      "ptr_ram": "0x020B57DC",
+      "jp_str_off": "0x11E0FC",
+      "ja": "%s%s",
+      "en_str_off": "0x101BD4",
+      "en": "%s%s"
+    },
+    {
+      "ptr_off": "0x0B57F4",
+      "ptr_ram": "0x020B57F4",
+      "jp_str_off": "0x11E114",
+      "ja": "キャンセル",
+      "en_str_off": "0x103B64",
+      "en": "Cancel"
+    },
+    {
+      "ptr_off": "0x0B5C80",
+      "ptr_ram": "0x020B5C80",
+      "jp_str_off": "0x0F5E24",
+      "ja": "１２３４５６７８",
+      "en_str_off": "0x103B6C",
+      "en": "１２３４５６７８"
+    },
+    {
+      "ptr_off": "0x0B5C98",
+      "ptr_ram": "0x020B5C98",
+      "jp_str_off": "0x11E138",
+      "ja": "%s%s",
+      "en_str_off": "0x101BD4",
+      "en": "%s%s"
+    },
+    {
+      "ptr_off": "0x0B6574",
+      "ptr_ram": "0x020B6574",
+      "jp_str_off": "0x11E194",
+      "ja": "%s%s",
+      "en_str_off": "0x101BD4",
+      "en": "%s%s"
+    }
+  ],
+  "overlay1_strings": [
+    {
+      "offset": "0x037FE0",
+      "ram": "0x021749A0",
+      "len": 6,
+      "refs": [
+        "0x02BA48"
+      ],
+      "ja": "%d%s！"
+    },
+    {
+      "offset": "0x037FE8",
+      "ram": "0x021749A8",
+      "len": 6,
+      "refs": [
+        "0x02BA4C"
+      ],
+      "ja": "%d%s！"
+    },
+    {
+      "offset": "0x037FF0",
+      "ram": "0x021749B0",
+      "len": 19,
+      "refs": [
+        "0x02C828"
+      ],
+      "ja": "vector length error"
+    },
+    {
+      "offset": "0x038004",
+      "ram": "0x021749C4",
+      "len": 54,
+      "refs": [
+        "0x02C82C"
+      ],
+      "ja": "!std::exception!!std::logic_error!!std::length_error!!"
+    },
+    {
+      "offset": "0x03803C",
+      "ram": "0x021749FC",
+      "len": 4,
+      "refs": [
+        "0x02E540"
+      ],
+      "ja": "%d%s"
+    },
+    {
+      "offset": "0x038044",
+      "ram": "0x02174A04",
+      "len": 4,
+      "refs": [
+        "0x02E780"
+      ],
+      "ja": "%s%s"
+    },
+    {
+      "offset": "0x03804C",
+      "ram": "0x02174A0C",
+      "len": 4,
+      "refs": [
+        "0x02E854"
+      ],
+      "ja": "%s%s"
+    },
+    {
+      "offset": "0x038054",
+      "ram": "0x02174A14",
+      "len": 4,
+      "refs": [
+        "0x02E858"
+      ],
+      "ja": "%s%s"
+    },
+    {
+      "offset": "0x03805C",
+      "ram": "0x02174A1C",
+      "len": 4,
+      "refs": [
+        "0x02E8D8"
+      ],
+      "ja": "%s%s"
+    },
+    {
+      "offset": "0x038064",
+      "ram": "0x02174A24",
+      "len": 2,
+      "refs": [
+        "0x02E98C"
+      ],
+      "ja": "%s"
+    },
+    {
+      "offset": "0x038068",
+      "ram": "0x02174A28",
+      "len": 2,
+      "refs": [
+        "0x02E990"
+      ],
+      "ja": "%s"
+    },
+    {
+      "offset": "0x03806C",
+      "ram": "0x02174A2C",
+      "len": 6,
+      "refs": [
+        "0x02F224"
+      ],
+      "ja": "%s%s%s"
+    },
+    {
+      "offset": "0x038074",
+      "ram": "0x02174A34",
+      "len": 4,
+      "refs": [
+        "0x02F230"
+      ],
+      "ja": "%s%s"
+    },
+    {
+      "offset": "0x03807C",
+      "ram": "0x02174A3C",
+      "len": 2,
+      "refs": [
+        "0x02F234"
+      ],
+      "ja": "%s"
+    },
+    {
+      "offset": "0x038080",
+      "ram": "0x02174A40",
+      "len": 2,
+      "refs": [
+        "0x02F2DC"
+      ],
+      "ja": "%s"
+    },
+    {
+      "offset": "0x038084",
+      "ram": "0x02174A44",
+      "len": 18,
+      "refs": [
+        "0x02F328"
+      ],
+      "ja": "「%s」をおぼえた！"
+    },
+    {
+      "offset": "0x038098",
+      "ram": "0x02174A58",
+      "len": 2,
+      "refs": [
+        "0x02F374"
+      ],
+      "ja": "%s"
+    },
+    {
+      "offset": "0x03809C",
+      "ram": "0x02174A5C",
+      "len": 26,
+      "refs": [
+        "0x02F3C0"
+      ],
+      "ja": "かわりに「%s」をわすれた！"
+    },
+    {
+      "offset": "0x0380B8",
+      "ram": "0x02174A78",
+      "len": 12,
+      "refs": [
+        "0x02F4F4"
+      ],
+      "ja": "%dケロ入手！"
+    },
+    {
+      "offset": "0x0380C8",
+      "ram": "0x02174A88",
+      "len": 4,
+      "refs": [
+        "0x02F5B0"
+      ],
+      "ja": "%s%s"
+    },
+    {
+      "offset": "0x0380D0",
+      "ram": "0x02174A90",
+      "len": 16,
+      "refs": [
+        "0x02F630"
+      ],
+      "ja": "%dＭＰも入手！！"
+    },
+    {
+      "offset": "0x0380E4",
+      "ram": "0x02174AA4",
+      "len": 10,
+      "refs": [
+        "0x02F634"
+      ],
+      "ja": "%dＭＰ入手"
+    },
+    {
+      "offset": "0x0380F0",
+      "ram": "0x02174AB0",
+      "len": 14,
+      "refs": [
+        "0x02F638"
+      ],
+      "ja": "%dＭＰ入手……"
+    },
+    {
+      "offset": "0x038100",
+      "ram": "0x02174AC0",
+      "len": 20,
+      "refs": [
+        "0x02FB70"
+      ],
+      "ja": "./data/script/scene/"
+    }
+  ]
+}

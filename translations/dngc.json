@@ -105844,12 +105844,12 @@
       "pointer_address": "0x00001C",
       "ja": "氷のマギ",
       "en": "Ice Crystal",
-      "fr": "",
+      "fr": "Cristal de Glace",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0005:1",
@@ -105872,12 +105872,12 @@
       "pointer_address": "0x000020",
       "ja": "稲妻のマギ",
       "en": "Lightning Crystal",
-      "fr": "",
+      "fr": "Cristal de Foudre",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0006:1",
@@ -105900,12 +105900,12 @@
       "pointer_address": "0x000024",
       "ja": "毒のマギ",
       "en": "Poison Crystal",
-      "fr": "",
+      "fr": "Cristal de Poison",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0007:1",
@@ -105928,12 +105928,12 @@
       "pointer_address": "0x000028",
       "ja": "マサムネ",
       "en": "Masamune",
-      "fr": "",
+      "fr": "Masamune",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0008:1",
@@ -105956,12 +105956,12 @@
       "pointer_address": "0x00002C",
       "ja": "イージスの盾",
       "en": "Aegis Shield",
-      "fr": "",
+      "fr": "Bouclier Égide",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0009:1",
@@ -105984,12 +105984,12 @@
       "pointer_address": "0x000030",
       "ja": "女神の心臓",
       "en": "Goddess' Heart",
-      "fr": "",
+      "fr": "Cœur de la Déesse",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0010:1",
@@ -106012,12 +106012,12 @@
       "pointer_address": "0x000034",
       "ja": "精霊の鏡",
       "en": "Spirit Mirror",
-      "fr": "",
+      "fr": "Miroir des Esprits",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0011:1",
@@ -106040,12 +106040,12 @@
       "pointer_address": "0x000038",
       "ja": "天使の翼",
       "en": "Angel Wings",
-      "fr": "",
+      "fr": "Ailes d’Ange",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0012:1",
@@ -106068,12 +106068,12 @@
       "pointer_address": "0x00003C",
       "ja": "かまいたちの鎌",
       "en": "Kamaitachi Sickle",
-      "fr": "",
+      "fr": "Faucille Kamaitachi",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0013:1",
@@ -106096,12 +106096,12 @@
       "pointer_address": "0x000040",
       "ja": "巨人のつるはし",
       "en": "Giant's Pickaxe",
-      "fr": "",
+      "fr": "Pioche du Géant",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0014:1",
@@ -106124,12 +106124,12 @@
       "pointer_address": "0x000044",
       "ja": "竜の角笛",
       "en": "Dragon Horn",
-      "fr": "",
+      "fr": "Cor du Dragon",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0015:1",
@@ -106152,12 +106152,12 @@
       "pointer_address": "0x000048",
       "ja": "幻惑のお香",
       "en": "Bewitching Incense",
-      "fr": "",
+      "fr": "Encens envoûtant",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0016:1",
@@ -106180,12 +106180,12 @@
       "pointer_address": "0x00004C",
       "ja": "聖なるお守り",
       "en": "Holy Amulet",
-      "fr": "",
+      "fr": "Amulette sacrée",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0017:1",
@@ -106208,12 +106208,12 @@
       "pointer_address": "0x000050",
       "ja": "妖精の鱗粉",
       "en": "Fairy Scales",
-      "fr": "",
+      "fr": "Poudre de Fée",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0018:1",
@@ -106236,12 +106236,12 @@
       "pointer_address": "0x000054",
       "ja": "大地の身体",
       "en": "Clay Doll",
-      "fr": "",
+      "fr": "Corps d’Argile",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0019:1",
@@ -106264,12 +106264,12 @@
       "pointer_address": "0x000058",
       "ja": "月兎の耳",
       "en": "Moon Rabbit Ears",
-      "fr": "",
+      "fr": "Oreilles du Lapin lunaire",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0020:1",
@@ -106292,12 +106292,12 @@
       "pointer_address": "0x00005C",
       "ja": "不死鳥の目",
       "en": "Phoenix Eye",
-      "fr": "",
+      "fr": "Œil du Phénix",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0021:1",
@@ -106320,12 +106320,12 @@
       "pointer_address": "0x000060",
       "ja": "大樹の葉",
       "en": "World Tree Leaf",
-      "fr": "",
+      "fr": "Feuille d’Yggdrasil",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0022:1",
@@ -106348,12 +106348,12 @@
       "pointer_address": "0x000064",
       "ja": "太陽の松明",
       "en": "Sun Torch",
-      "fr": "",
+      "fr": "Torche solaire",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0023:1",
@@ -106376,12 +106376,12 @@
       "pointer_address": "0x000068",
       "ja": "小人の勾玉",
       "en": "Dwarven Magatama",
-      "fr": "",
+      "fr": "Magatama des Nains",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0024:1",
@@ -106404,12 +106404,12 @@
       "pointer_address": "0x00006C",
       "ja": "真実の眼",
       "en": "Eye of Truth",
-      "fr": "",
+      "fr": "Œil de Vérité",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0025:1",
@@ -106432,12 +106432,12 @@
       "pointer_address": "0x000070",
       "ja": "風の道標",
       "en": "Wind Vane",
-      "fr": "",
+      "fr": "Girouette des Vents",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0026:1",
@@ -106460,12 +106460,12 @@
       "pointer_address": "0x000074",
       "ja": "奇跡の羅針盤",
       "en": "Miracle Compass",
-      "fr": "",
+      "fr": "Boussole miraculeuse",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0027:1",
@@ -106488,12 +106488,12 @@
       "pointer_address": "0x000078",
       "ja": "犬神の像",
       "en": "Inugami Statue",
-      "fr": "",
+      "fr": "Statue d’Inugami",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0028:1",
@@ -106516,12 +106516,12 @@
       "pointer_address": "0x00007C",
       "ja": "神木の杖",
       "en": "Divine Tree Rod",
-      "fr": "",
+      "fr": "Bâton de l’Arbre divin",
       "control_codes": [],
       "display_limit": {},
       "context": "dngc:name_or_title",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "dngc:data/item/legend_name.bin:0029:1",

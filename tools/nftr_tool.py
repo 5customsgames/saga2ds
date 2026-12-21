@@ -357,10 +357,11 @@ def build_special_glyph(ch: str, font: NftrFont, cmap: dict[int, int], fg: int, 
                 if row_on <= 2 and y + 1 < h and sum(1 for v in g[y + 1] if v > 0) == 0:
                     for x in range(w):
                         g[y][x] = 0
-            # Shift narrow 'i' right by 1px so wide accents (î, ï) stay centered and unclipped
+            # Shift narrow 'i' right by 1px (2px in large font) so wide accents (î, ï) stay centered
             ix0, ix1 = bbox_x(g, fg_min)
-            if ix0 == 0 and ix1 + 2 < w:
-                g = copy_shift(g, 1, 0)
+            shift_i = 2 if (h >= 12 and ix0 == 0 and ix1 + 3 < w) else (1 if (ix0 == 0 and ix1 + 2 < w) else 0)
+            if shift_i:
+                g = copy_shift(g, shift_i, 0)
         # Same for narrow uppercase 'I' in large font
         if base_c == "I" and h >= 12:
             ix0, ix1 = bbox_x(g, fg_min)
@@ -487,8 +488,9 @@ def add_french_glyphs(font: NftrFont, font_name: str) -> tuple[NftrFont, list[tu
         # Shift left bearing by 0 and add 1px spacing for proportional rendering
         left = 0
         gw = max(1, bw + (1 if bx0 > 0 else 0))
-        # Keep tight natural spacing matching EN font
-        char_w = min(font.cell_w, bx0 + bw + 1)
+        # Keep tight natural spacing matching EN font (+1px breathing room on wide Æ/Œ ligatures)
+        extra = 1 if ch in ("Æ", "Œ") else 0
+        char_w = min(font.cell_w, bx0 + bw + 1 + extra)
         if font_name == "btl88.NFTR":
             char_w = min(font.cell_w, bw + 1)
             gw = min(font.cell_w, bw + 1)

@@ -132312,7 +132312,7 @@
       "pointer_address": "0x0001D2",
       "ja": "お父さんは、\\n旅に出なければならない。\\p(主人公名)に\\n預けておきたい物がある。",
       "en": "I'm going to be away for a while.\\p(主人公名), there's something \\nI want you to have.",
-      "fr": "(主人公名), je pars en voyage,\\nà l’autre bout de l’île.\\pGarde cette Relique « sacrée » :\\nàâäæçéèêëîïôöœùûüÿ ÀÂÄÆÇÉÈÊËÎÏÔÖŒÙÛÜŸ.",
+      "fr": "Je dois partir en voyage,\\n(主人公名).\\pIl y a quelque chose que\\nje veux te confier.",
       "control_codes": [
         "\\n",
         "\\p",
