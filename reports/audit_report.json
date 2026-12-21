@@ -1,8 +1,8 @@
 {
   "buckets": {
     "dmst": {
-      "translated": 1767,
-      "untranslated": 10594
+      "translated": 2727,
+      "untranslated": 9634
     },
     "msb": {
       "translated": 477
@@ -111,24 +111,6 @@
     },
     {
       "bucket": "dmst",
-      "file": "data/msg/world_003.mst",
-      "translated": 0,
-      "remaining": 243
-    },
-    {
-      "bucket": "dmst",
-      "file": "data/msg/world_004.mst",
-      "translated": 0,
-      "remaining": 269
-    },
-    {
-      "bucket": "dmst",
-      "file": "data/msg/world_005.mst",
-      "translated": 0,
-      "remaining": 225
-    },
-    {
-      "bucket": "dmst",
       "file": "data/msg/world_007.mst",
       "translated": 0,
       "remaining": 411
@@ -138,12 +120,6 @@
       "file": "data/msg/world_009.mst",
       "translated": 0,
       "remaining": 437
-    },
-    {
-      "bucket": "dmst",
-      "file": "data/msg/world_012.mst",
-      "translated": 0,
-      "remaining": 223
     },
     {
       "bucket": "dmst",
@@ -215,6 +191,21 @@
     },
     {
       "bucket": "dmst",
+      "file": "data/msg/world_003.mst",
+      "translated": 243
+    },
+    {
+      "bucket": "dmst",
+      "file": "data/msg/world_004.mst",
+      "translated": 269
+    },
+    {
+      "bucket": "dmst",
+      "file": "data/msg/world_005.mst",
+      "translated": 225
+    },
+    {
+      "bucket": "dmst",
       "file": "data/msg/world_006.mst",
       "translated": 197
     },
@@ -232,6 +223,11 @@
       "bucket": "dmst",
       "file": "data/msg/world_011.mst",
       "translated": 181
+    },
+    {
+      "bucket": "dmst",
+      "file": "data/msg/world_012.mst",
+      "translated": 223
     },
     {
       "bucket": "dmst",
@@ -2404,7 +2400,7 @@
       "translated": 6
     }
   ],
-  "completed_files_count": 450,
-  "untranslated_files_count": 21,
+  "completed_files_count": 454,
+  "untranslated_files_count": 17,
   "residual_jp_in_fr_count": 0
 }

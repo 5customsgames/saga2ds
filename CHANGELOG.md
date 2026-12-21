@@ -1,5 +1,18 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 14 (world_012, world_005, world_003, world_004) — 2026-12-21
+- Traduction complète de 4 fichiers `DMST` majeurs (**+960 entrées**) :
+  - `data/msg/world_012.mst` (**223 / 223** — Apollon & révélation de la 78e Relique),
+  - `data/msg/world_005.mst` (**225 / 225** — Ville et base secrète des Gardiens),
+  - `data/msg/world_003.mst` (**243 / 243** — Ville des Géants & retrouvailles avec Père),
+  - `data/msg/world_004.mst` (**269 / 269** — Temple d’Apollon, Ville de Lin & Grotte de la montagne).
+- Correction validée automatiquement : suppression d'une balise `(主人公名)` absente du japonais dans `world_004.mst:0037:03`.
+- Total actif : **11 435 chaînes françaises** (**`11 383`** structurées = **`45,70 %`** + `46` ARM9 + `6` OV1) sur **455 fichiers** reconstruits.
+- Audit : **`454` fichiers complets**, **`17` fichiers `DMST` restants**, **`0` résidu japonais**.
+- Tests : `10 / 10 OK` (`0,202s`).
+- ROM `work/build/saga2_fr_alpha14.nds` (`126 876 872` B, SHA-256 : `316C79EF2D6D91AC49F396EFBBB5F218A4D4DE27C928ECAEB40A066CE1665015`).
+- Patch `patches/saga2_fr_alpha14.xdelta` (`172 257` B, vérifié bit-à-bit).
+
 ## Alpha 13 (MUESE2, world_011, world_006, world_008) — 2026-12-21
 - Traduction complète de 4 fichiers `DMST` (**+745 entrées**) :
   - `data/msg/MUESE2.mst` (**168 / 168** — Thalie & Repsira),

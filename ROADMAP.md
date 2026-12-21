@@ -20,7 +20,8 @@
 - [x] **Alpha 11 (`100 % DNGC` !)** : **+3 820 entrées** (`subevent_message`, `chara_help`, `item_chain_word`, `item_help`). **100 % des formats `MSB`, `BIN`, `DCPB`, `exec_strings` et `DNGC` terminés.** **442 fichiers complets**, **29 fichiers `DMST` restants**, **`9 288` chaînes actives** (**`37,08 %`** structuré), patch `patches/saga2_fr_alpha11.xdelta` (`142 362` B, vérifié bit-à-bit).
 - [x] **Alpha 12 (`SUBEVENT12`, `world_014`, `tutorial`, `world_002`)** : **+442 entrées** (`0` résidu JP, correction `氷のマギ` → `Magi Glace`). **446 fichiers complets**, **25 fichiers `DMST` restants**, **`9 730` chaînes actives** (**`38,85 %`** structuré), patch `patches/saga2_fr_alpha12.xdelta` (`151 253` B, vérifié bit-à-bit).
 - [x] **Alpha 13 (`MUESE2`, `world_011`, `world_006`, `world_008`)** : **+745 entrées** (`0` résidu JP). **450 fichiers complets**, **21 fichiers `DMST` restants**, **`10 475` chaînes actives** (**`41,84 %`** structuré), patch `patches/saga2_fr_alpha13.xdelta` (`161 499` B, vérifié bit-à-bit).
-- [ ] **Alpha 14+** : 21 derniers fichiers `DMST` (`10 594` entrées) et 37 fichiers graphiques (`NCGR`/`NCLR`/`NSCR`).
+- [x] **Alpha 14 (`world_012`, `world_005`, `world_003`, `world_004`)** : **+960 entrées** (`0` résidu JP). **454 fichiers complets**, **17 fichiers `DMST` restants**, **`11 435` chaînes actives** (**`45,70 %`** structuré), patch `patches/saga2_fr_alpha14.xdelta` (`172 257` B, vérifié bit-à-bit).
+- [ ] **Alpha 15+** : 17 derniers fichiers `DMST` (`9 634` entrées) et 37 fichiers graphiques (`NCGR`/`NCLR`/`NSCR`).
 - [ ] **Alpha 06+** : Traduction des 37 ressources graphiques (`NCGR`/`NCLR`/`NSCR`), quêtes secondaires, musées et scripts `DCPB`.
 - [ ] **Beta 01** : Totalité des textes identifiés traduite et réinsérée.
 - [ ] **Beta 02** : Audit exhaustif des textes manquants (chaînes JP/EN résiduelles, routines d'affichage, `team_name_table.bin`, textures 3D éventuelles).
