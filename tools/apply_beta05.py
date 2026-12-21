@@ -67,6 +67,10 @@ def main() -> None:
         if e["id"] == "ov1:0x03809C" and len(codec.encode_text(e["fr"])) > 25:
             e["fr"] = "Oubli de « %s » !"
     n_ov1 = exec_strings.patch_binary_strings(ov1_data, exec_strings.OV_BASE, ov1_reps, pool_ov1)
+    # Hardcoded battle start button label (ov1 0x038810, 12-byte buffer: "バトル開始")
+    start_btn = b"Combattre !\x00"
+    assert len(start_btn) == 12
+    ov1_data[0x038810:0x03881C] = start_btn
     rom.files[1] = bytes(ov1_data)
 
     # Patch arm9.bin
@@ -76,6 +80,10 @@ def main() -> None:
         (0x100F78, 0x100FB8), (0x101BF8, 0x101C34), (0x101C58, 0x101CE8), (0x103B08, 0x103C7E),
     ]
     n_a9 = exec_strings.patch_binary_strings(a9_data, exec_strings.A9_BASE, a9_reps, pool_a9)
+    # Hardcoded battle command "なにもしない" (arm9 0x104cf8, 28-byte buffer, strict 2-byte full-width SJIS like EN)
+    nothing_fw = "Ｎｅ　ｒｉｅｎ　ｆａｉｒｅ".encode("cp932")
+    assert len(nothing_fw) == 26
+    a9_data[0x104CF8:0x104D14] = nothing_fw + b"\x00\x00"
     rom.arm9 = bytes(a9_data)
 
     # Patch overlay_0004.bin Latin keyboard + Confirm -> Confirmer
