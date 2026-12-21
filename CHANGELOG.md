@@ -1,5 +1,14 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 20 (SUBEVENT7, SUBEVENT1) — 2026-12-21
+- Traduction complète de `data/msg/SUBEVENT7.mst` (**585 / 585** — Cristal solaire / Kai / Éclat de météore) et `data/msg/SUBEVENT1.mst` (**632 / 632** — Gardiens / Père / prison d’Ashura).
+- Correction automatique de 5 occurrences de la balise variable `(主人公名)` dans `SUBEVENT1.mst`.
+- Total actif : **17 275 chaînes françaises** (**`17 223`** structurées = **`69,14 %`** + `46` ARM9 + `6` OV1) sur **467 fichiers** reconstruits.
+- Audit : **`466` fichiers complets**, **`5` fichiers optionnels restants** (`MUESE1`, `SUBEVENT4`, `SUBEVENT5`, `SUBEVENT6`, `SUBEVENT8`).
+- Tests : `10 / 10 OK` (`0,207s`).
+- ROM `work/build/saga2_fr_alpha20.nds` (`126 828 744` B, SHA-256 : `41D39FF00B502F7E714D4F9E8C0BBB109F70A15159CC19A9EC7D645DB032DA3B`).
+- Patch `patches/saga2_fr_alpha20.xdelta` (`246 408` B, vérifié bit-à-bit).
+
 ## Alpha 19 (SUBEVENT9, SUBEVENT2) — 2026-12-21
 - Traduction complète de `data/msg/SUBEVENT9.mst` (**504 / 504** — Livre de 0 / Encensoir perle de Lin) et `data/msg/SUBEVENT2.mst` (**524 / 524** — séismes & note des Gardiens / Rônin ; correction EN `肉が落ちた` ≠ *"dropped some weight"*).
 - Total actif : **16 058 chaînes françaises** (**`16 006`** structurées = **`64,26 %`** + `46` ARM9 + `6` OV1) sur **465 fichiers** reconstruits.

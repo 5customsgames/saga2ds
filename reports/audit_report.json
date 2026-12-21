@@ -1,8 +1,8 @@
 {
   "buckets": {
     "dmst": {
-      "translated": 7350,
-      "untranslated": 5011
+      "translated": 8567,
+      "untranslated": 3794
     },
     "msb": {
       "translated": 477
@@ -25,6 +25,22 @@
   },
   "residual_jp_in_fr": [
     {
+      "id": "dmst:data/msg/SUBEVENT7.mst:0047:00",
+      "fr": "(仲間名３) et les autres ont trouvé\\nceci pour vous, Kai."
+    },
+    {
+      "id": "dmst:data/msg/SUBEVENT7.mst:0055:00",
+      "fr": "(仲間名３) et les autres ont trouvé\\nceci pour vous, Kai."
+    },
+    {
+      "id": "dmst:data/msg/SUBEVENT7.mst:0063:00",
+      "fr": "(仲間名３) et les autres ont trouvé\\nceci pour vous, Kai."
+    },
+    {
+      "id": "dmst:data/msg/SUBEVENT7.mst:0072:00",
+      "fr": "(仲間名３) et les autres ont trouvé\\nceci pour vous, Kai."
+    },
+    {
       "id": "dmst:data/msg/world_001.mst:0028:00",
       "fr": "Toi aussi tu pars, (仲間名１) ?\\nBon, vas-y…"
     },
@@ -46,12 +62,6 @@
     },
     {
       "bucket": "dmst",
-      "file": "data/msg/SUBEVENT1.mst",
-      "translated": 0,
-      "remaining": 632
-    },
-    {
-      "bucket": "dmst",
       "file": "data/msg/SUBEVENT4.mst",
       "translated": 0,
       "remaining": 636
@@ -67,12 +77,6 @@
       "file": "data/msg/SUBEVENT6.mst",
       "translated": 0,
       "remaining": 1027
-    },
-    {
-      "bucket": "dmst",
-      "file": "data/msg/SUBEVENT7.mst",
-      "translated": 0,
-      "remaining": 585
     },
     {
       "bucket": "dmst",
@@ -119,6 +123,11 @@
     },
     {
       "bucket": "dmst",
+      "file": "data/msg/SUBEVENT1.mst",
+      "translated": 632
+    },
+    {
+      "bucket": "dmst",
       "file": "data/msg/SUBEVENT10.mst",
       "translated": 399
     },
@@ -141,6 +150,11 @@
       "bucket": "dmst",
       "file": "data/msg/SUBEVENT3.mst",
       "translated": 557
+    },
+    {
+      "bucket": "dmst",
+      "file": "data/msg/SUBEVENT7.mst",
+      "translated": 585
     },
     {
       "bucket": "dmst",
@@ -2403,7 +2417,7 @@
       "translated": 6
     }
   ],
-  "completed_files_count": 464,
-  "untranslated_files_count": 7,
-  "residual_jp_in_fr_count": 3
+  "completed_files_count": 466,
+  "untranslated_files_count": 5,
+  "residual_jp_in_fr_count": 7
 }

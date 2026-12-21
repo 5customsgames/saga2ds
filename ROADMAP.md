@@ -26,7 +26,8 @@
 - [x] **Alpha 17 (`MUESE3`, `SUBEVENT10`)** : **+740 entrées**. **460 fichiers complets**, **11 fichiers optionnels restants**, **`14 021` chaînes actives** (**`56,08 %`** structuré), patch `patches/saga2_fr_alpha17.xdelta` (`200 883` B, vérifié bit-à-bit).
 - [x] **Alpha 18 (`SUBEVENT11`, `SUBEVENT3`)** : **+1 009 entrées**. **462 fichiers complets**, **9 fichiers optionnels restants**, **`15 030` chaînes actives** (**`60,13 %`** structuré), patch `patches/saga2_fr_alpha18.xdelta` (`209 171` B, vérifié bit-à-bit).
 - [x] **Alpha 19 (`SUBEVENT9`, `SUBEVENT2`)** : **+1 028 entrées**. **464 fichiers complets**, **7 fichiers optionnels restants**, **`16 058` chaînes actives** (**`64,26 %`** structuré), patch `patches/saga2_fr_alpha19.xdelta` (`228 962` B, vérifié bit-à-bit).
-- [ ] **Alpha 20+** : 7 derniers fichiers `DMST` optionnels (`MUESE1`, `SUBEVENT1`, `SUBEVENT4..8` = `5 011` entrées) et 37 fichiers graphiques (`NCGR`/`NCLR`/`NSCR`).
+- [x] **Alpha 20 (`SUBEVENT7`, `SUBEVENT1`)** : **+1 217 entrées**. **466 fichiers complets**, **5 fichiers optionnels restants**, **`17 275` chaînes actives** (**`69,14 %`** structuré), patch `patches/saga2_fr_alpha20.xdelta` (`246 408` B, vérifié bit-à-bit).
+- [ ] **Alpha 21+** : 5 derniers fichiers `DMST` optionnels (`MUESE1`, `SUBEVENT4`, `SUBEVENT5`, `SUBEVENT6`, `SUBEVENT8` = `3 794` entrées) et 37 fichiers graphiques (`NCGR`/`NCLR`/`NSCR`).
 - [ ] **Alpha 06+** : Traduction des 37 ressources graphiques (`NCGR`/`NCLR`/`NSCR`), quêtes secondaires, musées et scripts `DCPB`.
 - [ ] **Beta 01** : Totalité des textes identifiés traduite et réinsérée.
 - [ ] **Beta 02** : Audit exhaustif des textes manquants (chaînes JP/EN résiduelles, routines d'affichage, `team_name_table.bin`, textures 3D éventuelles).
