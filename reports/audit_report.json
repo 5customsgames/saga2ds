@@ -8,9 +8,8 @@
       "translated": 477
     },
     "dngc": {
-      "untranslated": 3820,
-      "skipped": 696,
-      "translated": 3088
+      "translated": 6908,
+      "skipped": 696
     },
     "dcpb": {
       "skipped": 3893,
@@ -199,30 +198,6 @@
       "file": "data/msg/world_014.mst",
       "translated": 0,
       "remaining": 88
-    },
-    {
-      "bucket": "dngc",
-      "file": "data/chara/chara_help.bin",
-      "translated": 0,
-      "remaining": 903
-    },
-    {
-      "bucket": "dngc",
-      "file": "data/event/subevent_message.bin",
-      "translated": 0,
-      "remaining": 810
-    },
-    {
-      "bucket": "dngc",
-      "file": "data/item/item_chain_word.bin",
-      "translated": 0,
-      "remaining": 623
-    },
-    {
-      "bucket": "dngc",
-      "file": "data/item/item_help.bin",
-      "translated": 0,
-      "remaining": 1484
     }
   ],
   "completed_files": [
@@ -303,6 +278,11 @@
     },
     {
       "bucket": "dngc",
+      "file": "data/chara/chara_help.bin",
+      "translated": 903
+    },
+    {
+      "bucket": "dngc",
       "file": "data/chara/charamake_chara_help.bin",
       "translated": 46
     },
@@ -335,6 +315,11 @@
       "bucket": "dngc",
       "file": "data/event/memo_title.bin",
       "translated": 32
+    },
+    {
+      "bucket": "dngc",
+      "file": "data/event/subevent_message.bin",
+      "translated": 810
     },
     {
       "bucket": "dngc",
@@ -390,6 +375,16 @@
       "bucket": "dngc",
       "file": "data/item/chain_help.bin",
       "translated": 722
+    },
+    {
+      "bucket": "dngc",
+      "file": "data/item/item_chain_word.bin",
+      "translated": 623
+    },
+    {
+      "bucket": "dngc",
+      "file": "data/item/item_help.bin",
+      "translated": 1484
     },
     {
       "bucket": "dngc",
@@ -2417,7 +2412,7 @@
       "translated": 6
     }
   ],
-  "completed_files_count": 438,
-  "untranslated_files_count": 33,
+  "completed_files_count": 442,
+  "untranslated_files_count": 29,
   "residual_jp_in_fr_count": 0
 }

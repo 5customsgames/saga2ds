@@ -1,0 +1,13 @@
+{
+  "xdelta_bin": "D:\\Cartmod\\tengai\\xdelta.exe",
+  "base_rom": "C:\\Users\\UniKennY\\.gemini\\antigravity\\scratch\\saga2-fr\\work\\roms\\saga2_jp.nds",
+  "base_sha256": "A896E7596B0B5CC4EB3740DD566D32B75C0FF943129F55B67885DD95B9F703C3",
+  "target_rom": "C:\\Users\\UniKennY\\.gemini\\antigravity\\scratch\\saga2-fr\\work\\build\\saga2_fr_alpha11.nds",
+  "target_size": 126883016,
+  "target_sha256": "403598397A063B5D72FBE016B9E5FF73AA61835EF6F4BA652BBD62BB365B4FE7",
+  "patch_file": "C:\\Users\\UniKennY\\.gemini\\antigravity\\scratch\\saga2-fr\\patches\\saga2_fr_alpha11.xdelta",
+  "patch_size": 142362,
+  "patch_sha256": "A3793F4C7F031B9F2BF99235CA5571F354842C0A816183F224BC2F2ACEE1857A",
+  "verify_apply_sha256": "403598397A063B5D72FBE016B9E5FF73AA61835EF6F4BA652BBD62BB365B4FE7",
+  "verified_exact": true
+}

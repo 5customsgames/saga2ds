@@ -1,5 +1,18 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 11 (100 % DNGC !) — 2026-12-21
+- Traduction complète des **4 derniers fichiers `DNGC`** :
+  - `data/event/subevent_message.bin` (**810 / 810**, 475 clés uniques).
+  - `data/chara/chara_help.bin` (**903 / 903**, 569 clés uniques, terminologie **`Robot`**).
+  - `data/item/item_chain_word.bin` (**623 / 623**, fragments FR demi-chasse propres).
+  - `data/item/item_help.bin` (**1 484 / 1 484**, 1 170 clés uniques, corrections des glyphes cassés EN : `Lævateinn`, `Mjöllnir`, `Seiryû`, `Tenkûmaru`).
+- **100 % des formats hors `DMST` sont désormais terminés** : `MSB`, `BIN`, `DCPB`, `exec_strings`, **`DNGC` (`6 908` traduits, `696` `skipped`, `0` restant)**.
+- Total actif : **9 288 chaînes françaises** (**`9 236`** structurées = **`37,08 %`** + `46` ARM9 + `6` OV1) sur **443 fichiers** reconstruits.
+- Audit : **`442` fichiers complets**, **`29` fichiers restants** (tous `DMST`), **`0` résidu japonais**.
+- Tests : `10 / 10 OK` (`0,207s`).
+- ROM `work/build/saga2_fr_alpha11.nds` (`126 883 016` B, SHA-256 : `403598397A063B5D72FBE016B9E5FF73AA61835EF6F4BA652BBD62BB365B4FE7`).
+- Patch `patches/saga2_fr_alpha11.xdelta` (`142 362` B, vérifié bit-à-bit).
+
 ## Alpha 10 (NPC_msg, Sraim, world_010 + audit) — 2026-12-21
 - Traduction complète de `data/msg/NPC_msg.mst` (51/51), `data/msg/Sraim.mst` (97/97) et `data/msg/world_010.mst` (39/39).
 - Finalisation de `exec_strings` : `arm9:0x04EC30` (`【%s】`) marqué `skipped` → **`0` entrée restante** dans `arm9.bin` / `overlay_0001.bin`.

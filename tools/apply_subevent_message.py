@@ -1,0 +1,592 @@
+"""Apply French translations for data/event/subevent_message.bin (810 entries / 475 unique JA)."""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+ROOT = Path(r"C:\Users\UniKennY\.gemini\antigravity\scratch\saga2-fr")
+TR_DIR = ROOT / "translations"
+
+# Unique JA -> FR mapping (faithful to JA, EN used only as comprehension aid).
+SUBEVENT_MSG_FR: dict[str, str] = {
+    # --- 0..138: Sub-event titles & summaries ---
+    "新たな出会い": "Nouvelle rencontre",
+    "旅立ちの町の近くでモンスターに\\nおそわれている少女がいた。\\n助けに入った主人公達に\\n少女は、ミューズの一人だと名のる。":
+        "Près de la Ville du Départ, une jeune fille\\nétait attaquée par des monstres.\\nUne fois sauvée par les héros,\\nelle se présenta comme l’une des Muses.",
+    "探し人": "Avis de recherche",
+    "人を探している少女ポリニア。\\n彼女もまたミューズの一人だった。\\nポリニアは、「メル」という少女を\\n探しているという。\\nポリニアはメルを探すため去っていく。":
+        "Polynia est elle aussi l’une des Muses.\\nElle recherche une jeune fille\\ndu nom de « Mel ».\\nPolynia est partie poursuivre sa quête.",
+    "失くしたものは？": "Pièces manquantes ?",
+    "町のかたすみにほうちされたアンドロイド。\\n砂漠の中から見つけだした『思考回路』。\\n『思考回路』をアンドロイドにつないだ時\\n彼女は目ざめた。\\n目ざめた彼女は、\\n失くしたパーツを探してと主人公達に頼む。\\nすべてのパーツがそろった時、\\n彼女はエウテルと名のり、お礼を言うと\\n去っていった。":
+        "Un androïde abandonné dans un coin\\nde la ville du désert.\\nEn lui branchant le Circuit logique\\ntrouvé dans le sable, elle s’éveilla.\\nElle demanda aux héros de retrouver\\nses pièces manquantes.\\nUne fois complète, elle se nomma Eutère,\\nremercia les héros et s’en alla.",
+    "とらわれ人": "La prisonnière",
+    "アシュラの塔にゆうへいされた少女。\\nカギを探して助け出すと、\\n主人公達にお礼を言い\\nうれしそうに去っていった。":
+        "Une jeune fille retenue prisonnière\\ndans la Tour d’Ashura.\\nAprès avoir trouvé la clé et l’avoir libérée,\\nelle remercia joyeusement les héros\\navant de s’en aller.",
+    "あやつられた蝶": "Le papillon manipulé",
+    "町の中をとぶ蝶のあとをついていくと、\\nそこに彼女はいた。\\n昆虫の女王タレイアは、何者かにあやつられ\\n主人公達に秘宝をわたせとせまってくる。\\n主人公達がことわると\\n蝶に姿をかえられた。\\nタレイアのせんのうをとくため、\\nまた、元の姿にもどるため、\\n主人公達は町の中をとび回る。":
+        "En suivant un papillon dans la ville,\\nles héros trouvèrent Thalie, reine des insectes.\\nManipulée par quelqu’un, elle exigea\\nleurs Reliques et les changea en papillons\\nface à leur refus.\\nPour briser son lavage de cerveau et\\nretrouver leur forme, les héros\\nparcoururent la ville en volant.",
+    "美しき戦士": "La belle guerrière",
+    "とつぜんモンスターにおそわれ、\\nげきたいすると、はんしんはんばの女性が\\nエモノをよこどりしたと言って\\nおそいかかってくる。\\n彼女のこうげきに何もせずじっとたえると\\n彼女、レプシラは主人公達を\\nいたく気に入り、次のエモノを探し\\nかけ去っていった。":
+        "Après avoir repoussé une embuscade,\\nune centauresse attaqua les héros,\\nles accusant de lui avoir volé sa proie.\\nEn endurant ses coups sans riposter,\\nles héros impressionnèrent Repsira,\\nqui repartit chasser une autre proie.",
+    "うるわしの人魚": "La belle sirène",
+    "町の道具屋では美しい女性がはたらいていた。\\nしかし、主人公達が何度か買い物に行くと、\\n彼女の姿はなく海に帰った後だった。\\nもう会えないかと思われたが、\\n海底でモンスターにおそわれている\\n彼女と再会する。":
+        "Une belle femme travaillait à la boutique\\nd’objets de la ville.\\nAprès quelques achats, elle avait disparu,\\nretournée dans la mer.\\nAlors qu’ils pensaient ne plus la revoir,\\nles héros la retrouvèrent au fond de l’océan,\\nattaquée par des monstres.",
+    "三味線": "Le shamisen",
+    "町のＰＵＢにいるふしぎな女性。\\nいろんな世界を旅している彼女は、\\nＰＵＢで三味線をひいていた。\\n彼女、アレイトと会うたび、えんそうを\\nきいて、なかよくなっていった主人公。\\nある日、アレイトは主人公に礼を言うと\\n故郷へと帰っていった。":
+        "Une mystérieuse femme au bar de la ville.\\nCette voyageuse des mondes y jouait\\ndu shamisen.\\nEn écoutant sa musique à chaque rencontre,\\nle héros se lia d’amitié avec Erato.\\nUn jour, Erato le remercia\\net rentra dans son pays.",
+    "天使とそうぐう": "Rencontre avec un ange",
+    "ミューズが全員そろったと思ったら\\n一人足りないことに気付く。\\n仲の良いミューズが主人公に\\nウラニアのそうさくを頼んでくる。\\nミューズ達のもくげきじょうほうから\\nウラニアを探しに行く。\\n戦いのさいちゅう、とつぜん現れる天使。\\nミューズからの伝言を伝えると、\\nウラニアはミューズの世界へ帰った。":
+        "Pensant les Muses toutes réunies,\\nils remarquèrent qu’il en manquait une.\\nUne Muse demanda au héros de chercher\\nUranie d’après leurs témoignages.\\nEn plein combat apparut soudain un ange.\\nAprès avoir reçu le message des Muses,\\nUranie regagna le Monde des Muses.",
+    "おひさまのカケラ": "Éclat de soleil",
+    "なかよくなったカリオペが主人公達に\\n助けをもうし出た。\\n彼女の力でいやされる主人公達。":
+        "Calliope, devenue votre amie,\\npropose son aide aux héros.\\nSon pouvoir vous soigne.",
+    "いちごの星": "Étoile fraise",
+    "なかよくなったポリニアが主人公達に\\n助けをもうし出た。\\n彼女の力で敵はけちらされる。":
+        "Polynia, devenue votre amie,\\npropose son aide aux héros.\\nSon pouvoir balaye les ennemis.",
+    "気まぐれな人": "La capricieuse",
+    "なかよくなったエウテルが主人公達に\\n助けをもうし出た。\\n気まぐれな彼女の力は、当たり外れが大きい？":
+        "Eutère, devenue votre amie,\\npropose son aide aux héros.\\nSon pouvoir capricieux est imprévisible !",
+    "守りの月": "Lune protectrice",
+    "なかよくなったメルメネが主人公達に\\n助けをもうし出た。\\n彼女の力で、主人公達は守られる。":
+        "Melmène, devenue votre amie,\\npropose son aide aux héros.\\nSon pouvoir vous protège.",
+    "蝶のひやく": "Élixirs de papillon",
+    "なかよくなったタレイアが主人公達に\\n助けをもうし出た。\\n知性にみちあふれた彼女の力は、\\n敵を虫に変えてしまう。":
+        "Thalie, devenue votre amie,\\npropose son aide aux héros.\\nSon intelligence infinie\\ntransforme les ennemis en insectes.",
+    "強者のあかし": "Preuve des forts",
+    "なかよくなったレプシラが主人公達に\\n助けをもうし出た。\\nあっとうてきな強さを見せ付ける彼女は\\n敵対するものをたたきつぶしていく。":
+        "Repsira, devenue votre amie,\\npropose son aide aux héros.\\nSa force écrasante\\nécrase tous vos adversaires.",
+    "海の結晶": "Cristal des mers",
+    "なかよくなったレイオーが主人公達に\\n助けをもうし出た。\\n心やさしい彼女の力は主人公達を\\n力づける。":
+        "Leïo, devenue votre amie,\\npropose son aide aux héros.\\nSon pouvoir bienveillant\\nredonne courage au groupe.",
+    "魅惑の音色": "Mélodie envoûtante",
+    "なかよくなったアレイトが主人公達に\\n助けをもうし出た。\\n彼女のかなでる三味線の音は\\n敵対するものを倒す。":
+        "Erato, devenue votre amie,\\npropose son aide aux héros.\\nLe son de son shamisen\\nterrasse vos adversaires.",
+    "天のつかい": "Messagère céleste",
+    "なかよくなったウラニアが主人公達に\\n助けをもうし出た。\\n天からまいおりた彼女の力は、\\n敵対するものをようしゃなくいっそうする。":
+        "Uranie, devenue votre amie,\\npropose son aide aux héros.\\nSon pouvoir descendu du ciel\\nannihile sans pitié vos ennemis.",
+    "わり当てる者": "Celle qui répartit",
+    "美しいステンドグラスから女性が\\n主人公の声に応え、姿を現した。\\n運命をつかさどる女神の一人、ラケシス。\\n女神は主人公に運命をかえる糸をわり当てる。":
+        "Une femme émergea d’un magnifique vitrail\\nen réponse à la voix du héros :\\nLachésis, l’une des déesses du destin.\\nElle lui confie les fils capables\\nde changer le cours du destin.",
+    "つむぐ者": "Celle qui file",
+    "ふたたびおとずれた運命の城。\\nラケシスのとなりのステンドグラスが\\nかがやきだす。\\n糸をつむぐ運命の女神クロトが\\n目ざめた。":
+        "De retour au Château du Destin,\\nle vitrail voisin de Lachésis\\nse mit à briller.\\nClotho, la déesse qui file le destin,\\nvient de s’éveiller.",
+    "たち切る者": "Celle qui tranche",
+    "最後のステンドグラスがかがやいた時、\\n運命をつかさどる三女神の最後の一人が目ざめる。\\n彼女は運命の糸を断ち切る女神アトロポス。\\n彼女の力ですべての関係が消える。":
+        "Quand le dernier vitrail s’illumina,\\nla dernière des trois Moires s’éveilla :\\nAtropos, la déesse qui tranche\\nle fil du destin.\\nSon pouvoir efface tous les liens.",
+    "恋人の光玉": "Orbe des Amants",
+    "あわくかがやく石を仲間がひろってくる。\\nふしぎな力にみちた石。\\nその石は、愛の結晶だった。":
+        "Un allié a ramassé une pierre lumineuse\\nchargée d’une force mystérieuse.\\nC’est un cristal d’amour.",
+    "剛毅の光玉": "Orbe de la Force",
+    "あわくかがやく石を仲間がひろってくる。\\nふしぎな力にみちた石。\\nその石は、友情のあかしに主人公にわたされた。":
+        "Un allié a ramassé une pierre lumineuse\\nchargée d’une force mystérieuse.\\nElle a été offerte au héros\\nen gage d’amitié.",
+    "太陽の光玉": "Orbe du Soleil",
+    "あわくかがやく石を仲間がひろってくる。\\nふしぎな力にみちた石。\\nその石は、家族をあたたかくてらす石だった。":
+        "Un allié a ramassé une pierre lumineuse\\nchargée d’une force mystérieuse.\\nElle éclaire la famille de sa chaleur.",
+    "皇帝の光玉": "Orbe de l’Empereur",
+    "あわくかがやく石を仲間がひろってくる。\\nふしぎな力にみちた石。\\nその石は、助け合う姿をうつした石だった。":
+        "Un allié a ramassé une pierre lumineuse\\nchargée d’une force mystérieuse.\\nElle reflète l’entraide du groupe.",
+    "愚者の光玉": "Orbe du Fou",
+    "にぶくかがやく石を仲間がひろってくる。\\nふしぎな力にみちた石。\\nその石は、ぞうおにみちた石だった。":
+        "Un allié a ramassé une pierre sombre\\nchargée d’une force mystérieuse.\\nC’est une pierre emplie de haine.",
+    "悪魔の光玉": "Orbe du Diable",
+    "にぶくかがやく石を仲間がひろってくる。\\nふしぎな力にみちた石。\\nその石は、すべてに反発する石だった。":
+        "Un allié a ramassé une pierre sombre\\nchargée d’une force mystérieuse.\\nC’est une pierre qui rejette tout.",
+    "満月の光玉": "Orbe de la Lune",
+    "にぶくかがやく石を仲間がひろってくる。\\nふしぎな力にみちた石。\\nその石は、やみよでこどくに光る石だった。":
+        "Un allié a ramassé une pierre sombre\\nchargée d’une force mystérieuse.\\nElle brille solitaire dans la nuit noire.",
+    "世界の光玉": "Orbe du Monde",
+    "にぶくかがやく石を仲間がひろってくる。\\nふしぎな力にみちた石。\\nその石は、きそい合う姿をうつした石だった。":
+        "Un allié a ramassé une pierre sombre\\nchargée d’une force mystérieuse.\\nElle reflète la rivalité du groupe.",
+    "あこがれの人": "L’idole",
+    "町の人と話していると\\nチラチラとこちらを見るあやしい人が！\\n勇気をだして話しかけてみると\\nカイのファンだとわかった。\\nファンの人はカイにアイテムをおくると\\nうれしそうに去っていった。":
+        "En discutant en ville, un individu\\nsuspect jetait des coups d’œil par ici !\\nEn lui parlant, ils apprirent\\nque c’était un fan de Kai.\\nIl offrit un objet à Kai et repartit ravi.",
+    "残された言葉": "Derniers mots",
+    "古き神々の遺跡でそうぐうした二人組。\\nしかし、彼らは遺跡の外で\\nアシュラの手下によって倒されてしまう。\\nガーディアンだと名のった男の近くには\\n何かが落ちていた。":
+        "Un duo croisé dans les Ruines des Dieux\\nAnciens fut vaincu à l’extérieur\\npar les sbires d’Ashura.\\nPrès de l’homme qui se disait Gardien,\\nquelque chose était tombé.",
+    "父親の仕事": "Le métier de père",
+    "牢屋にとらえられていた主人公達を\\nすくったのは主人公の父親だった。\\n看守のガーディアンは父親のことを\\n「大佐」と呼んでいた。\\n主人公の父親は、ガーディアンの一員なのか？":
+        "C’est le père du héros qui libéra\\nle groupe de prison.\\nLe geôlier gardien l’appelait « Colonel ».\\nLe père du héros ferait-il partie\\ndes Gardiens ?",
+    "にげおくれた人": "Le retardataire",
+    "敵にしゅうげきされボロボロになった基地。\\n生き残った者はすべて脱出したはずなのに\\n壊れたとびらのおくから聞こえる人の声。\\n主人公達は、\\n中にとじこめられていたガーディアンを\\n無事助け出したのだった。":
+        "La base avait été dévastée par l’assaut\\nennemi. Tout le monde était censé\\navoir fui, mais une voix résonnait\\nderrière une porte brisée.\\nLes héros sauvèrent le Gardien\\nqui y était resté enfermé.",
+    "ゆいごんの行方": "Destinataire du testament",
+    "ローニンがガーディアンだとわかり、\\nまえにひろったもののことを思い出す。\\nローニンならば届け先を知っているかもと\\n主人公達は、ローニンに見せる。\\nそして、届け先の手がかりをえる。":
+        "Apprenant que Rônin est un Gardien,\\nles héros pensèrent à l’objet ramassé plus tôt.\\nIls le lui montrèrent, et Rônin\\nleur donna un indice sur son destinataire.",
+    "届けられた言葉": "Message livré",
+    "最後の町のＰＵＢに一人で\\nぼんやりしているガーディアンがいた。\\nどこかで見たことのあるガーディアンは\\n基地がしゅうげきされた時、にげおくれ\\n主人公達が助けたガーディアンだった。\\nガーディアンは差し出されたものを見て\\n目をみひらいた。":
+        "Au bar de la Ville Finale, un Gardien\\nfixait le vide, seul.\\nC’était celui que les héros avaient sauvé\\nlors de l’attaque de la base.\\nEn voyant ce qu’on lui tendait,\\nses yeux s’écarquillèrent.",
+    "覆面の人": "L’homme masqué",
+    "アシュラを倒すべく仲間になった覆面。\\nしかし、みぐるみをはがされ\\n牢屋にとらえられていた彼に\\n仲間達は不信感をいだく。":
+        "Masqué a rejoint l’équipe pour vaincre\\nAshura. Mais les héros restent méfiants\\nenvers un type dépouillé de tout\\net jeté en prison.",
+    "地震って": "Un séisme ?",
+    "さいきん、たはつする地震。\\n仲間達が話し出した内容とは。":
+        "Les séismes se multiplient ces derniers temps.\\nDe quoi parlent les alliés ?",
+    "困ったカメ": "La tortue embarrassée",
+    "砂浜の人だかりに話を聞いてみると、\\n大きなカメが砂浜にいすわっているらしい。\\nそこで主人公達が話しかけてみると\\nカメはゆっくりとじじょうを話し出した。\\nのんびり日光浴をしていたら、いつのまにか\\n人だかりができていておどろいた、\\nと話すとゆっくり海へともどっていった。":
+        "Une foule s’était attroupée sur la plage\\nautour d’une grande tortue.\\nElle expliqua lentement qu’elle prenait\\nun bain de soleil et qu’elle avait été\\nsurprise par la foule,\\npuis elle regagna tranquillement la mer.",
+    "力を求める者": "En quête de force",
+    "神殿で出会った妖精から、\\n力を失ったカイを元気づけるために、\\n南の森にあるといわれる『ひだまりの結晶』を\\n探してきてほしいと依頼される。\\nかつて一緒に旅をした仲間であるカイのために、\\nさっそく南の森に向かう主人公達。\\n南の森で『ひだまりの結晶』を見つけた主人公達は、\\nカイと妖精に『ひだまりの結晶』をわたした。\\nカイは、うれしそうに感謝の気持ちを伝えた。":
+        "Une fée au temple demanda de trouver\\nle Cristal ensoleillé dans la Forêt du Sud\\npour remonter le moral de Kai,\\nqui a perdu ses pouvoirs.\\nLes héros le rapportèrent à Kai et à la fée,\\net Kai les remercia avec joie.",
+    "知識を求める者": "En quête de savoir",
+    "巨人族の言い伝えが書かれた本があるという話を\\n町で耳にした主人公達は、\\n元巨人族だったジョニーに話を聞きに行った。\\nすると、ジョニーはまさにその本を\\n探していたようで、お礼をするから\\n見つけてきてほしいと主人公達に依頼した。\\nさっそく巨人の遺跡に向かう主人公達。\\n遺跡の中で『０の書』を見つけた主人公達は、\\n巨人の町にもどるとジョニーに『０の書』を\\nわたした。":
+        "Ayant entendu parler d’un livre sur\\nles légendes des géants, les héros\\ninterrogèrent Johnny, un ancien géant.\\nIl le cherchait justement et leur demanda\\nde le trouver contre récompense.\\nIls découvrirent le Livre du 0 dans\\nles Ruines des Géants et le lui remirent.",
+    "肉食い図鑑少年": "Le garçon du Guide des viandes",
+    "北の町にいた少年は生命の秘密を求めていた。\\n少年はモンスターの肉食いこそが、\\nいまだ明かされていない生命のなぞであり、\\nいつかそのなぞを解明してみせるのだと言う。\\n主人公達の肉食いに対する想いを確かめるため、\\n少年は肉食いに関する数々の質問を\\n主人公達に投げかける。\\nやがて主人公のことを肉食いをきわめし者だと\\n認めた少年は、新たな神秘を探すことにした。":
+        "Un garçon de la Ville du Nord cherchait\\nle secret de la vie à travers\\nla consommation de viande de monstre.\\nIl soumit les héros à un quiz pour\\ntester leur passion.\\nLes reconnaissant comme maîtres en la matière,\\nil partit explorer de nouveaux mystères.",
+    "はにわ登場": "Apparition de Haniwa",
+    "はにわが現れた！": "Haniwa est apparu !",
+    "先生の趣味１": "Le passe-temps du Maître 1",
+    "南の森にキラキラ光る物が落ちたという話を\\n耳にした主人公達は、その真相を調べるために\\n先生に話を聞きに行くことにした。\\n何か起こっていたら大変だから調べてきなさい、\\nという先生の言葉通りに南の森へ向かう主人公達。\\nそこで見つけたのは『流れ星のカケラ』だった。\\n先生の元にもどって『流れ星のカケラ』をわたすと、\\n『流れ星のカケラ』には対になるアイテムがあり、\\nそれがあれば役立つアイテムを作れるということが\\nわかった。\\n対になるアイテムとは、どんな物なのだろうか。":
+        "Un objet brillant étant tombé dans la\\nForêt du Sud, les héros allèrent voir\\nle Maître, qui les envoya enquêter.\\nIls trouvèrent un Éclat d’étoile filante.\\nLe Maître leur révéla qu’il existait\\nun objet jumeau permettant de forger\\nquelque chose d’utile.\\nMais quel est donc cet objet ?",
+    "先生の趣味２": "Le passe-temps du Maître 2",
+    "月の女神の伝説にまつわる『月の雫』のことが\\n書かれた紙キレをひろった主人公達は、\\n先生の教え子に話を聞いた。\\n彼女の話によると、『月の雫』は先生が探していた\\nらしく、砂漠の町にいる盗賊が持っているらしい。\\n盗賊から『月の雫』を手に入れた主人公達は、\\n先生の元に向かった。\\n先生に『月の雫』をわたすと、\\n『月の雫』には対になるアイテムがあり、\\nそれがあれば役立つアイテムを作れる\\nということがわかった。\\n対になるアイテムとは、どんな物なのだろうか。":
+        "Un papier mentionnant la Larme de lune\\nména les héros vers l’élève du Maître.\\nCelui-ci la cherchait, mais des voleurs\\nde la ville du désert la détenaient.\\nUne fois remise au Maître, ils apprirent\\nqu’un objet jumeau permettrait de créer\\nun objet très utile.",
+    "竜神伝説": "Légende du Dieu Dragon",
+    "港町のＰＵＢでもめていた学者達に\\n頼まれ竜神を調べることになった主人公達。\\n海底を調べていると大きな竜と出会う。\\n竜神と呼ばれることもあるというその竜は、\\n自分のことはだれにも話さないでくれと\\n頼んでくる。\\nだれにも言わない礼として、\\n１つだけねがいをかなえてくれるのだった。":
+        "À la demande d’érudits qui se disputaient\\nau bar du Port, les héros enquêtèrent\\nsur le Dieu Dragon.\\nAu fond de la mer, ils trouvèrent un grand\\ndragon qui leur demanda de garder le secret\\nsur son existence, et exauça un vœu\\nen récompense.",
+    "粋を求める者": "En quête d’élégance",
+    "お玉に三味線をプレゼントするために、\\n必要な材料を探してきてほしいと\\nおばさんから頼まれた主人公達。\\n江戸城で虎があばれているという話を耳にした\\n主人公達は虎退治を行い『虎革』を手に入れた。\\nこれは三味線の材料になるかもしれないと\\n考えた主人公達が、道具屋で待つおばさんに\\n『虎革』をわたすと、おばさんは『虎革の三味線』を\\n作ってくれた。\\n主人公達はさっそく日本橋に向かうと、\\nおばさんに頼まれた通り『虎革の三味線』を\\nお玉にわたした。":
+        "Une vieille dame demanda les matériaux\\nd’un shamisen pour l’offrir à Otama.\\nAprès avoir vaincu le tigre du château d’Edo\\net récupéré sa Peau de tigre,\\nla dame fabriqua un Shamisen en peau de tigre\\nque les héros remirent à Otama à Nihonbashi.",
+    "宝箱の中身": "Contenu du coffre",
+    "アシュラの塔の近くで見つけた\\n明らかにあやしい宝箱。\\n中身は一体何が入っているのだろう。":
+        "Un coffre manifestement suspect repéré\\nprès de la Tour d’Ashura.\\nQue peut-il bien contenir ?",
+    "砂漠の花": "Fleurs du désert",
+    "ＰＵＢのマスターと話していると\\nＰＵＢの客から砂漠には\\nお宝が眠っていると聞く。\\nお宝の話を聞いた仲間達は\\nがぜんやる気をだす。":
+        "Au bar, des clients racontèrent\\nqu’un trésor dormait dans le désert.\\nLes alliés devinrent aussitôt\\ntrès motivés.",
+    "秘宝を求める者": "En quête de Reliques",
+    "砂漠でおそわれているところを助けた男は、\\n旅立ちの町で出会った、後ろ姿が\\n主人公の父親によく似たおじさんだった。\\nおじさんは、砂漠に眠っているとうわさの\\n黒い箱の秘宝を探しているらしく、\\n主人公達はその手伝いをすることになった。\\nそして主人公達は『ブラックボックス』という\\nとても秘宝には見えないアイテムを手に入れた。\\n主人公達が『ブラックボックス』をわたすと、\\nおじさんは秘宝じゃないと落ち込んでいた。":
+        "L’homme sauvé dans le désert ressemblait\\nde dos au père du héros.\\nIl cherchait une mystérieuse boîte noire,\\nsoi-disant une Relique.\\nLes héros lui apportèrent la Boîte noire,\\nmais il fut déçu de voir que ce n’était\\npas une Relique.",
+    "巨人の宝": "Trésor des géants",
+    "巨人の遺跡であやしい人かげを見たと\\nうわさを聞く。\\nあやしい人かげは一体何をしていたのだろう。":
+        "On raconte qu’une ombre suspecte a été\\naperçue dans les Ruines des Géants.\\nQue pouvait-elle bien y faire ?",
+    "人魚の遺産": "L’héritage de la sirène",
+    "港町で町の人から人魚のうわさを聞く。\\n人魚はどうやら海底のどこかに住んでいるらしい。":
+        "Les habitants du Port parlent d’une sirène\\nqui vivrait quelque part au fond de la mer.",
+    "思い出を求める者": "En quête de souvenirs",
+    "リンが探し物をしているらしいと、町の人から\\n話を聞いた主人公達はリンの家に向かった。\\nリンの母親の話によると、『真珠の香炉』という\\n大切な物を山の洞窟で失くしてしまったらしい。\\n主人公達は山の洞窟へ向かうと、\\nリンが探している『真珠の香炉』を見つけ出した。\\nさっそく『真珠の香炉』をリンにわたしにもどると、\\n父親からの大切なおくり物だったようで、\\nリンはうれしそうに感謝の気持ちを伝えた。":
+        "Lin avait perdu un précieux Encensoir de perle\\ndans la grotte de la montagne.\\nLes héros le retrouvèrent et le lui rendirent.\\nC’était un cadeau précieux de son père,\\net Lin les remercia avec joie.",
+    "あやしい連中": "Individus louches",
+    "町の人からあやしいうさんくさい連中が\\nこっそり町の外に何かをうめたと\\n話を聞いた主人公達。\\nうめたものが何か気になる仲間達が\\n主人公をさそって探しに行く。\\n彼らは一体何をうめたんだろう。":
+        "Des individus louches auraient enterré\\nquelque chose hors de la ville.\\nIntrigués, les alliés entraînèrent le héros\\npour vérifier ce que c’était.",
+    "ふしぎなにおい": "Un parfum mystérieux",
+    "深い森をぬけ、そぼくな村に着いた主人公達。\\n村に着くと、仲間の一人が\\n森でふしぎなにおいをかいだと話す。\\nにおいの元を探しにふたたび主人公達は\\n深い森の中に入っていく。\\n森の中、主人公達は何を見つけるのだろう。":
+        "Après la forêt profonde, un allié dit avoir\\nsenti une odeur étrange parmi les arbres.\\nLe groupe retourna dans la forêt\\npour en trouver la source.",
+    "幸せを求める者": "En quête de bonheur",
+    "アントニーが父親になる、といううわさを\\n耳にした主人公達は、お祝いをするために\\n村の人が森に捨てたというガラガラを\\n探しに行った。\\n主人公達は森で『虹色のガラガラ』を見つけると、\\nアントニーのところにもどって\\n赤ん坊のためにと『虹色のガラガラ』をわたした。\\nしかし、どうやら誰かのかんちがいらしく、\\nアントニーが父親になる予定はなかったらしい。":
+        "Entendant qu’Anthony allait devenir père,\\nles héros récupérèrent le Hochet arc-en-ciel\\njeté en forêt pour le lui offrir.\\nMais ce n’était qu’un malentendu :\\nAnthony n’attendait pas d’enfant.",
+    "お奉行の秘密": "Le secret du magistrat",
+    "お役人が何かを探して町を走り回っている。\\n主人公達も町の近くを探してみることに。\\nそして、あるものを見つける。\\n見つけたものを同心にわたすと、\\n同心はお奉行の元へ\\n届けに走っていったのだった。":
+        "Un officier courait partout en ville\\nà la recherche de quelque chose.\\nLes héros le trouvèrent près de la ville\\net le remirent à l’officier,\\nqui fila le porter au magistrat.",
+    "伝説を求める者": "En quête de légende",
+    "伝説の剣について何か知っていたら教えてほしいと、\\nローニンに頼まれた主人公達は、\\n町の人に話を聞いて回ることにした。\\n伝説の剣に関する情報を集める道中、\\n目薬や羽衣を失くして困っている人達を\\n助けてあげたりして、やがて奉行所の役人から\\n話を聞くことができた。\\n密貿易された剣があると聞いた主人公達は\\n船着場で『不殺の天空丸』という剣を手に入れると、\\n日本橋にもどってローニンに『不殺の天空丸』を\\nわたした。\\nローニンは、美しい剣だと喜んでいた。":
+        "À la demande de Rônin, les héros enquêtèrent\\nsur une épée légendaire.\\nEn aidant des habitants en difficulté,\\nils apprirent d’un officier l’existence\\nd’une épée de contrebande au port.\\nIls remirent Fusatsu-no-Tenkûmaru à Rônin,\\nqui s’émerveilla de sa beauté.",
+    "チームのきずな": "Les liens de l’équipe",
+    "最後の世界のＰＵＢにいる、おじいさんが言った。\\n\\nそのきずな、その目で確かめてみんか？\\n\\nおじいさんが教えてくれる場所で、\\nきずなにふさわしい物が手に入るらしい。\\nきずなにふさわしい物とは、\\nどんな物なのだろうか。":
+        "Au bar du Monde Final, un vieil homme dit :\\n« Ne voulez-vous pas vérifier vos liens ? »\\nÀ l’endroit qu’il indiqua se trouverait\\nun objet digne de ces liens.",
+    "世界の中心": "Le centre des mondes",
+    "とうとう世界の中心までやってきた主人公。\\n最終決戦を目前に、仲間が\\n見つけたものはかがやく光だった。\\n光の中には何があるのだろう。\\n主人公達は、光の正体を明かすため\\n光の元へ向かう。":
+        "Arrivés enfin au centre des mondes\\navant le combat final, un allié repéra\\nune lumière éclatante.\\nLes héros s’en approchèrent\\npour en percer le mystère.",
+    "ゴブ夫との出会い": "Rencontre avec Gobu",
+    "アシュラの塔にいるちょっとかわったゴブリン。\\n彼の名はゴブ夫。\\n彼は、どこへ向かうのだろう。":
+        "Un gobelin un peu étrange rencontré\\ndans la Tour d’Ashura : Gobu.\\nOù peut-il bien aller ?",
+    "ゴブ夫のほうこく１": "Rapport de Gobu 1",
+    "アシュラの塔で知り合った\\nゴブリンのゴブ夫からアシュラの基地のあとに\\n使えそうなものがあったと話を聞く。\\nお宝を探しに主人公達は\\nアシュラの基地があった場所を目指す。":
+        "Gobu révéla qu’il restait quelque chose\\nd’utile dans les ruines de la base d’Ashura.\\nLes héros partirent fouiller les lieux.",
+    "ゴブ夫のほうこく２": "Rapport de Gobu 2",
+    "ビーナスの大都会で再会したゴブ夫から\\n今度は下水道にいいものが落ちていたと\\n話を聞く。\\n下水道にはどんなお宝が\\n眠っているのだろうか。":
+        "Retrouvé dans la Métropole de Vénus,\\nGobu indiqua qu’un trésor traînait\\ndans les égouts.",
+    "ゴブ夫のほうこく３": "Rapport de Gobu 3",
+    "最後の町で再会したゴブ夫は、\\n主人公達に最後のダンジョンで\\n見たものを教えてくれた。\\nゴブ夫が最後のダンジョンで見つけた\\nお宝とは、一体どんなものなのだろうか。":
+        "Retrouvé dans la Ville Finale,\\nGobu parla de ce qu’il avait vu\\ndans le dernier donjon.",
+    "ゴブ夫のガラクタ": "Le bric-à-brac de Gobu",
+    "ゴブ夫に教えてもらったすべての場所から\\nお宝を発掘すると、\\nゴブ夫がお宝を使って\\nすごいアイテムを作ってくれた。":
+        "Une fois tous les trésors de Gobu déterrés,\\nil les assembla pour fabriquer\\nun objet incroyable.",
+    "先生の教え子": "L’élève du Maître",
+    "世界を旅しながら様々なことを\\nみんなに教えている彼女は、先生の教え子だった。\\n愛らしいピンク色の彼女は今日もまた、\\n多くの人に様々なことを教えている。":
+        "Cette voyageuse toute rose qui dispense\\nson savoir partout dans le monde\\nest en réalité l’élève du Maître.",
+    "案内人": "Le guide",
+    "天使のはねを持つスライム。\\n彼に話しかけると、ふしぎな世界へ\\n送ってくれる。\\nいままで見たことのないすばらしい世界。\\n彼の案内なしでは行くことはできない。":
+        "Un gluant doté d’ailes d’ange.\\nParlez-lui pour être envoyé\\ndans un monde merveilleux et secret.",
+    "倉庫番": "Le magasinier",
+    "いろんな町にいるぽっちゃりしたスライム。\\n彼はいろんな町の倉庫番をしているらしい。\\n話しかけると、主人公達のアイテムも\\nこころよくあずかってくれるそうだ。\\nでもイベントアイテムと生ものはあずかって\\nくれない。":
+        "Un gluant dodu présent dans chaque ville.\\nIl garde volontiers vos objets,\\nsauf les objets d’événement et périssables.",
+    "密売人": "Le contrebandier",
+    "町のかたすみに立っている黒いスライム。\\n彼に話しかけるとあやしく笑い、\\n取引を持ちかけてくる。\\nうわさでは、彼はとうひんをあつかっているらしい。":
+        "Un gluant noir posté dans un coin de la ville.\\nIl propose des affaires louches\\net recèlerait des objets volés.",
+    "戦いの場所": "Le lieu des combats",
+    "強さを求め、戦いを求める者に\\nそのとびらは開かれる。\\n眠りについた強き者達が\\nふたたび戦いに目ざめる場所。\\n主人公達は、その場所で何をえるのだろう。":
+        "Une porte s’ouvre à ceux qui cherchent\\nla force et le combat.\\nD’anciens adversaires s’y éveillent à nouveau.",
+    "連携マスター": "Maître des Chaînes",
+}
+
+# --- 139..474: Chain technique invocation messages ---
+CHAIN_NAMES_FR: dict[str, str] = {
+    "フラッシュブロー": "Coup éclair",
+    "螺旋": "Spirale",
+    "金剛神掌": "Paume du Vajra",
+    "羅刹掌": "Paume Rakshasa",
+    "インフィニティロール": "Roulade infinie",
+    "機神黒掌": "Paume noire mécanique",
+    "久遠光": "Lumière éternelle",
+    "流星蹴": "Coup météore",
+    "滝登り": "Ascension de cascade",
+    "パレットキック": "Coup palette",
+    "サイレンス": "Silence",
+    "閃光魔術": "Magie éclair",
+    "タイガーブレイク": "Brise-tigre",
+    "ドラゴンブレイク": "Brise-dragon",
+    "三龍旋": "Valse des trois dragons",
+    "真空落とし": "Chute du vide",
+    "奈落崩し": "Effondrement abyssal",
+    "テンペスト": "Tempête",
+    "スカイタワー": "Tour céleste",
+    "デスドロップ": "Chute mortelle",
+    "黄泉返し": "Retour des Enfers",
+    "かすみ二段": "Double brume",
+    "ゼニスドライヴ": "Assaut zénith",
+    "天地二段": "Ciel et Terre",
+    "ドラゴンダイブ": "Plongeon du dragon",
+    "一刀両断": "Coupe décisive",
+    "建御雷": "Takemikazuchi",
+    "逆風の太刀": "Lame du vent contraire",
+    "剣閃": "Éclair d’épée",
+    "吹雪": "Blizzard",
+    "ディスカッター": "Lame divine",
+    "召竜剣": "Épée du dragon",
+    "不知火": "Feu follet marin",
+    "炎の咆哮": "Hurlement de feu",
+    "氷のくちづけ": "Baiser de glace",
+    "月影の太刀": "Lame lunaire",
+    "風雪の太刀": "Lame de givre",
+    "花陽の太刀": "Lame florale",
+    "乱れ雪月花": "Chaos neige-lune-fleur",
+    "地烈斬": "Entaille tellurique",
+    "天空閃": "Éclair céleste",
+    "瞬煌": "Lame scintillante",
+    "パワーダイブ": "Plongeon puissant",
+    "シンパサイザー": "Sympathiseur",
+    "エッジスマッシュ": "Écrasement tranchant",
+    "スカイドライヴ": "Élan céleste",
+    "デッドリースピン": "Tourbillon mortel",
+    "共振撃": "Frappe résonante",
+    "裁きの雷": "Foudre du jugement",
+    "アースバスター": "Brise-terre",
+    "グランドスラム": "Grand chelem",
+    "双龍破": "Double dragon",
+    "ムーランルージュ": "Moulin rouge",
+    "流星衝": "Charge météore",
+    "無双三段": "Triple sans pair",
+    "影払い": "Balayage d’ombre",
+    "エイミング": "Visée",
+    "神速三段突き": "Triple estoc divin",
+    "ハードヒット": "Coup dur",
+    "ボーンクラッシュ": "Brise-os",
+    "ヘッドストライク": "Frappe crânienne",
+    "サラウンド": "Encerclement",
+    "ショックウェーブ": "Onde de choc",
+    "スパイラル": "Spirale",
+    "スネークダンス": "Danse du serpent",
+    "カットイン": "Incision",
+    "ペネトレイト": "Pénétration",
+    "クラッチ": "Étreinte",
+    "クイックトリック": "Tour rapide",
+    "シンデレラステップ": "Pas de danse",
+    "スラッシャー": "Lacération",
+    "電光石火": "Éclair foudroyant",
+    "変幻自在": "Métamorphose",
+    "ミラージュクロー": "Griffe mirage",
+    "クロスミラージュ": "Mirage croisé",
+    "イリュージョン": "Illusion",
+    "幻影夢爪": "Griffe fantôme",
+    "ファイナルストライク": "Frappe finale",
+    "バーストカノン": "Canon explosif",
+    "カラミティブラスト": "Souffle calamité",
+    "ギャラクシーシフト": "Décalage galactique",
+    "ディメンションノヴァ": "Nova dimensionnelle",
+    "オーヴァードライヴ": "Surcharge",
+    "エターナルライトブレイカー": "Brise-lumière éternel",
+    "波動剣": "Épée d’onde",
+    "集中砲火": "Tir concentré",
+    "マルチアサルト": "Assaut multiple",
+    "魔導剣": "Épée magique",
+    "夢幻の太刀": "Lame onirique",
+    "リミットリリース": "Rupture de limite",
+    "ドレインソード": "Épée drainante",
+    "ヴァンパイア": "Vampire",
+    "ブラッドスパルタン": "Spartiate de sang",
+    "サイコシュート": "Tir psychique",
+    "アクセルシュート": "Tir accéléré",
+    "ブーストドライバー": "Propulseur",
+    "ディヴァインブラスト": "Souffle divin",
+    "イド・ブレイク": "Brise-ego",
+    "マルチショット": "Tir multiple",
+    "アビスショット": "Tir abyssal",
+    "瞬速の矢": "Flèche éclair",
+    "乱れ射ち": "Tir chaotique",
+    "アローレイン": "Pluie de flèches",
+    "ミリオンダラー": "Pluie d’or",
+    "メテオストライク": "Frappe météore",
+    "スプリンクラー": "Arrosage",
+    "ゴールドチェッカー": "Lancer de pièce",
+    "ジャイロショット": "Tir gyroscopique",
+    "クイックドロー": "Dégainage rapide",
+    "スポットショット": "Tir précis",
+    "バレットバースト": "Rafale de balles",
+    "スナイプシュート": "Tir de précision",
+    "チェーンバレット": "Balles en chaîne",
+    "ターボプレッシャー": "Turbo-pression",
+    "アクセルバンカー": "Bunker accéléré",
+    "パワーブースター": "Amplificateur",
+    "クイックチェッカー": "Contrôle rapide",
+    "レゾナンスアロー": "Flèche résonante",
+    "ドリルブレイク": "Foreuse",
+    "精密射撃": "Tir chirurgical",
+    "コンセントレーション": "Concentration",
+    "バラージュ": "Barrage",
+    "ブレイズカノン": "Canon ardent",
+    "イフリート": "Ifrit",
+    "クリメイション": "Crémation",
+    "スタングレネード": "Grenade flash",
+    "フラッシュバン": "Bombe éclair",
+    "マルチプルボム": "Bombes multiples",
+    "ストライカー": "Percuteur",
+    "カルネージ": "Carnage",
+    "アトミックバースト": "Explosion atomique",
+    "ホーミングレーザー": "Laser à tête chercheuse",
+    "カレイドスコープ": "Kaléidoscope",
+    "クラッチシュート": "Tir d’étreinte",
+    "ＸＧバスター": "XG Buster",
+    "カロリックバースト": "Souffle thermique",
+    "ミーティア": "Météore",
+    "ヴァルキリー": "Valkyrie",
+    "ラプラスの悪魔": "Démon de Laplace",
+    "火焔": "Fournaise",
+    "灼熱": "Incandescence",
+    "業火": "Feu infernal",
+    "氷塊": "Bloc de glace",
+    "蒼雹": "Grêle bleue",
+    "絶対零度": "Zéro absolu",
+    "召雷": "Appel de la foudre",
+    "天雷": "Foudre céleste",
+    "神雷": "Foudre divine",
+    "腐霧": "Brume corrosive",
+    "瘴気": "Miasme",
+    "黒霧": "Brume noire",
+    "津波": "Raz-de-marée",
+    "大海嘯": "Rugissement marin",
+    "メイルシュトローム": "Maelström",
+    "ツイスター": "Tornade",
+    "スカイランデヴー": "Rendez-vous céleste",
+    "ファンネルクラウド": "Supercellule",
+    "大地震": "Séisme",
+    "アースシェイカー": "Secousse tellurique",
+    "天変地異": "Cataclysme",
+    "ファイガ": "FeuX",
+    "ヘルファイア": "Feu de l’enfer",
+    "ファイアストーム": "Tempête de feu",
+    "クリムゾンフレア": "Éclat cramoisi",
+    "ブリザガ": "GlaceX",
+    "ヘルブリザード": "Blizzard infernal",
+    "フロストブリザード": "Blizzard glacial",
+    "ダイヤモンドダスト": "Poussière de diamant",
+    "サンガー": "FoudreX",
+    "ヘルサンダー": "Tonnerre infernal",
+    "サンダーボルト": "Éclair foudroyant",
+    "サンダーフォース": "Force de la foudre",
+    "クラウガ": "NuageX",
+    "ヘルクラウド": "Nuage infernal",
+    "アビスミスト": "Brume abyssale",
+    "ダークフィールド": "Champ obscur",
+    "サイコショック": "Choc psychique",
+    "サイコフォース": "Force psychique",
+    "サイコバースト": "Explosion psychique",
+    "サイコフラッシュ": "Flash psychique",
+    "ニューフレア": "Néo-éclat",
+    "メガフレア": "Méga-éclat",
+    "ギガフレア": "Giga-éclat",
+    "アルティメットフレア": "Éclat ultime",
+    "アシッドレイン": "Pluie acide",
+    "死の雨": "Pluie mortelle",
+    "地獄の雨": "Pluie infernale",
+    "ソウルクロー": "Griffe d’âme",
+    "トリップキック": "Croche-pied",
+    "トリックスター": "Farceur",
+    "パワーナックル": "Poing puissant",
+    "ダブルハイト": "Double hauteur",
+    "ローリングアウト": "Roulade",
+    "スマッシュ": "Smash",
+    "スカイフック": "Crochet céleste",
+    "ハイスマッシャー": "Super smash",
+    "スクラッチ": "Griffure",
+    "コンビネーション": "Combinaison",
+    "ロックラッシュ": "Ruée rocheuse",
+    "ヘヴィクロー": "Griffe lourde",
+    "パワーリッパー": "Éventreur",
+    "地獄の爪": "Griffe infernale",
+    "ワイルドアサルト": "Assaut sauvage",
+    "スカイエッジ": "Tranchant céleste",
+    "ヘブンズクロー": "Griffe des cieux",
+    "クラッカー": "Pétard",
+    "クラッシュダスト": "Poussière écrasante",
+    "炸裂撃": "Coup explosif",
+    "真空裂破": "Déchirure du vide",
+    "ヘルティア": "Déchirure infernale",
+    "迅雷風裂": "Coup de tonnerre",
+    "粘液なめ": "Baiser visqueux",
+    "なめまわし": "Léchouille",
+    "百烈なめ": "Baiser mortel",
+    "パワーキック": "Coup de pied fort",
+    "チャージキック": "Coup de pied chargé",
+    "ブラストキック": "Coup de pied explosif",
+    "ハードストライク": "Frappe dure",
+    "ブーストブレイク": "Brise-élan",
+    "イグニションドライヴ": "Assaut igné",
+    "ディープインパクト": "Impact profond",
+    "二重斬り": "Double entaille",
+    "三重斬り": "Triple entaille",
+    "多重斬り": "Multi-entaille",
+    "二刀二重斬り": "Double lame ×2",
+    "二刀三重斬り": "Double lame ×3",
+    "滅多斬り": "Entailles frénétiques",
+    "ニューラッシュ": "Néo-ruée",
+    "クラッチランページ": "Furie d’étreinte",
+    "神威クラッシュ": "Écrasement divin",
+    "トータルイクリプス": "Éclipse totale",
+    "大切断": "Grande coupe",
+    "ラウドスライス": "Tranche sonore",
+    "ストリームエッジ": "Lame du courant",
+    "クロスシザース": "Ciseaux croisés",
+    "ダーククラブ": "Pince obscure",
+    "デスクロス": "Croix mortelle",
+    "疾風怒涛": "Tempête furieuse",
+    "スパイラルチャージ": "Charge spirale",
+    "ブラストチャージ": "Charge explosive",
+    "真竜天舞": "Danse du dragon céleste",
+    "真空牙": "Croc du vide",
+    "ファングクラッシュ": "Croc broyeur",
+    "ダガージョウ": "Mâchoire poignard",
+    "ネックカット": "Décapitation",
+    "ドラゴンファング": "Croc de dragon",
+    "ドレインファング": "Croc drainant",
+    "牙地獄": "Enfer des crocs",
+    "流星牙": "Croc météore",
+    "リーサルドラグーン": "Dragon létal",
+    "ファイバイト": "Morsure vive",
+    "ハードプレス": "Pression dure",
+    "柔殺": "Coupe souple",
+    "コンプレッション": "Compression",
+    "地獄突き": "Estoc infernal",
+    "ライトニング": "Foudre",
+    "エンプティビーク": "Bec vide",
+    "スウィング": "Balancement",
+    "フルスウィング": "Grand coup",
+    "ローテーション": "Rotation",
+    "真空爪破": "Griffe du vide",
+    "ウインドカッター": "Tranche-vent",
+    "虚空爪": "Griffe du néant",
+    "ハリケーンクロー": "Griffe ouragan",
+    "グライダースパイク": "Pointe planante",
+    "サラウンドグライダー": "Planeur tournoyant",
+    "ウィングチャージ": "Charge ailée",
+    "カイザーウィング": "Aile impériale",
+    "ウォーターガン": "Pistolet à eau",
+    "スプラッシュ": "Éclaboussure",
+    "ハイドロプレッシャー": "Hydropression",
+    "圧縮光線": "Rayon compressé",
+    "量子砲": "Canon quantique",
+    "縮退砲": "Canon dégénératif",
+    "スターライトブラスト": "Souffle stellaire",
+    "猛毒胞子": "Spores toxiques",
+    "ブラックパウダー": "Poudre noire",
+    "ダークダスト": "Poussière obscure",
+    "魔眼": "Œil maudit",
+    "超凝視": "Regard perçant",
+    "アビスの眼": "Œil de l’abîme",
+    "スポイル": "Corruption",
+    "スナッチ": "Larcin",
+    "ライフスティール": "Vol de vie",
+    "アシッドタッチ": "Toucher acide",
+    "ゴーストタッチ": "Toucher spectral",
+    "デスタッチ": "Toucher mortel",
+    "アッシュトゥアッシュ": "Cendres aux cendres",
+    "サンシャイン": "Rayon de soleil",
+    "邪剣波": "Onde maléfique",
+    "絶空閃": "Éclair tranchant",
+    "剣の雨": "Pluie d’épées",
+    "クロスブレイク": "Brise-croix",
+    "アクセルバスター": "Accél-buster",
+    "ヴァンダライズ": "Vandalisme",
+    "グランドクロス": "Grande croix",
+    "インフィニティアーク": "Arc infini",
+    "ダンシングブレード": "Lame dansante",
+    "桜花零閃": "Éclair de cerisier",
+    "無限の軌跡": "Trajectoire infinie",
+    "明王不動剣": "Lame immobile",
+    "無拍子": "Sans rythme",
+    "かぶと割り": "Brise-casque",
+    "斬鉄剣": "Coupe-fer",
+    "ブレードロール": "Roulis de lame",
+    "マキ割りユニヴァース": "Fendeur d’univers",
+    "天地崩壊": "Effondrement cosmique",
+    "万物一閃": "Supernova",
+    "無限地獄": "Enfer infini",
+    "ラウンドスライサー": "Trancheur circulaire",
+    "ストームランサー": "Lancier tempête",
+    "ライトニングクイック": "Éclair vif",
+    "デッドスカイ": "Ciel mort",
+    "マッドスパイク": "Pointe folle",
+    "グランビュート": "Grand coup",
+    "百花繚乱": "Cent fleurs écloses",
+    "最後の審判": "Jugement dernier",
+    "ファイナルレター": "Lettre finale",
+    "ストレート": "Lame droite",
+    "サーペンタイン": "Lame serpentine",
+    "サーキュラー": "Lame circulaire",
+    "時雨斬り": "Coupe d’averse",
+    "スターストライク": "Frappe stellaire",
+    "ムーンストライク": "Frappe lunaire",
+    "セレインアロー": "Flèche sereine",
+    "ガンパラレル": "Tir parallèle",
+    "グランノワール": "Grand noir",
+    "シェルランページ": "Furie d’obus",
+    "スピットファイア": "Crache-feu",
+    "アームドブレイカー": "Brise-bras",
+    "エクスプロージョン": "Explosion",
+    "超電磁投射砲": "Canon électromagnétique",
+    "グライダークロー": "Griffe planante",
+    "シャープタックル": "Charge effilée",
+    "スピニングホーン": "Corne tournoyante",
+    "ブレイクチャージ": "Charge brisante",
+}
+
+for jp_name, fr_name in CHAIN_NAMES_FR.items():
+    SUBEVENT_MSG_FR[f"{jp_name}\u3000を発動した"] = f"{fr_name} activé"
+
+
+def main():
+    p = TR_DIR / "dngc.json"
+    d = json.loads(p.read_text(encoding="utf-8"))
+    cnt = 0
+    missing = []
+    for e in d["entries"]:
+        if e["source_file"] != "data/event/subevent_message.bin":
+            continue
+        if e["translation_status"] == "skipped":
+            continue
+        ja = e["ja"]
+        if ja in SUBEVENT_MSG_FR:
+            e["fr"] = SUBEVENT_MSG_FR[ja]
+            e["translation_status"] = "translated"
+            e["validation_status"] = "auto_ok"
+            cnt += 1
+        else:
+            missing.append((e["id"], ja))
+    p.write_text(json.dumps(d, indent=2, ensure_ascii=False), encoding="utf-8")
+    print(f"subevent_message.bin updated: {cnt} entries translated, {len(missing)} missing")
+    for eid, ja in missing[:10]:
+        print("  MISSING:", eid, repr(ja))
+
+
+if __name__ == "__main__":
+    main()
