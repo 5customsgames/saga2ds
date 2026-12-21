@@ -6192,7 +6192,7 @@
       "pointer_address": "0x002D6A",
       "ja": "なんでも悪いやつらに\\n追われているらしくてね。\\pうちで身をかくしながら働いているんだ。",
       "en": "She gets chased by all the bad guys.\\pShe's working while she hides herself in here.",
-      "fr": "Des bandits la poursuivent,\\nalors elle se cache ici\\nen travaillant.",
+      "fr": "Des bandits la poursuivent,\\nalors elle se cache ici\\pen travaillant.",
       "control_codes": [
         "\\n",
         "\\p"
@@ -14566,7 +14566,7 @@
       "pointer_address": "0x000394",
       "ja": "ほほほ、\\n秘宝を渡す気になったら\\pわたくしを呼びなさい。",
       "en": "Ho ho... call me when you decide to \\nhand over the Relics.",
-      "fr": "Ho ho ho…\\nAppelez-moi quand vous serez prêts\\nà me céder vos Reliques.",
+      "fr": "Ho ho ho…\\pAppelez-moi quand vous serez prêts\\nà me céder vos Reliques.",
       "control_codes": [
         "\\n",
         "\\p"
@@ -17157,7 +17157,7 @@
       "pointer_address": "0x00059E",
       "ja": "お金がたまったから贈り物を買って\\n故郷の海に帰るとさ。\\pさみしくなるねぇ…",
       "en": "After saving up enough kero to buy a present,\\nshe went back to her home in the sea.\\pIt's so quiet and boring here now...",
-      "fr": "Elle a économisé pour acheter un cadeau\\net retourner dans son océan natal.\\nElle nous manque déjà…",
+      "fr": "Elle a économisé pour acheter un cadeau\\net retourner dans son océan natal.\\pElle nous manque déjà…",
       "control_codes": [
         "\\n",
         "\\p"
@@ -17637,7 +17637,7 @@
       "pointer_address": "0x000A4C",
       "ja": "ケンカはだめですの！\\pどんな人だって、いなくなると\\n悲しむ人がいるはずですの！",
       "en": "It's not nice to fight!\\pWhat kind of people are you...? \\pYou should be sad for making them disappear!",
-      "fr": "Il ne faut pas se battre !\\nChacun manquerait à quelqu’un\\ns’il disparaissait.",
+      "fr": "Il ne faut pas se battre !\\pChacun manquerait à quelqu’un\\ns’il disparaissait.",
       "control_codes": [
         "\\p",
         "\\n"
@@ -18438,7 +18438,7 @@
       "pointer_address": "0x001666",
       "ja": "感動しやした！\\pあねさんの曲をきいてると、\\n自分のやってることが\\pはずかしくなりやした。\\pもう、こんなバカなことはやめにしやす。\\nありがとうございやした。",
       "en": "It was so moving! \\pAfter listening to the lady's song, \\nwe feel so ashamed of what we were doing. \\pWe'll give up our bad ways. \\pThank you for helping us realise our mistakes!",
-      "fr": "C’était bouleversant !\\nOn a honte de nos bêtises…\\nOn raccroche ! Merci !",
+      "fr": "C’était bouleversant !\\pOn a honte de nos bêtises…\\nOn raccroche ! Merci !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -21294,7 +21294,7 @@
       "pointer_address": "0x0034E0",
       "ja": "運命を司る者、とでも言っておこうかね。\\n運命とは人と人とのからみ合い。\\pそれは時に力にもなる。\\nわざわいにもなる。",
       "en": "A ruler of fate, some would say...\\pPeople are intertwined with each \\nother when it comes to fate.\\pSometimes it's helpful...\\pSometimes it's catastropic!",
-      "fr": "Disons… une gardienne du destin.\\nLe destin unit les êtres, pour le meilleur\\ncomme pour le pire.",
+      "fr": "Disons… une gardienne du destin.\\pLe destin unit les êtres, pour le meilleur\\ncomme pour le pire.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -21426,7 +21426,7 @@
       "pointer_address": "0x0036A0",
       "ja": "光玉があれば、運命の糸を\\n強くしてあげましょう。\\p運命の糸を強くすれば、\\n連携による攻撃が強くなります。\\p運命の糸を強くしたければ、\\nいつでも声をかけてください。",
       "en": "I shall strengthen the Threads of Fate for you,\\nshould you have a Shining Jewel.\\pIf you strengthen  your Threads of Fate, \\nyour 'Link' attack will become more powerful.\\pPlease speak with me should you desire your\\nThreads of Fate to be strengthened.",
-      "fr": "Apportez-moi un Orbe lumineux et\\nje renforcerai vos Fils du Destin\\npour rendre vos Chaînes plus puissantes !",
+      "fr": "Apportez-moi un Orbe lumineux et\\nje renforcerai vos Fils du Destin\\ppour rendre vos Chaînes plus puissantes !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -21550,7 +21550,7 @@
       "pointer_address": "0x003866",
       "ja": "仲間との関係をたち切って、\\nチーム称号をリセットしたい時や、\\pミューズの助けを\\nまとめて断りたい時は、\\pいつでも呼びなさい。",
       "en": "When you wish to sever the connections with\\nyour partners and reset your team name...\\pOr wish to no longer receive the Muses' help...\\pCall on me!",
-      "fr": "Appelle-moi pour réinitialiser vos liens\\net votre titre d’équipe, ou pour refuser\\nl’aide des Muses.",
+      "fr": "Appelle-moi pour réinitialiser vos liens\\net votre titre d’équipe, ou pour refuser\\pl’aide des Muses.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -24007,7 +24007,7 @@
       "pointer_address": "0x0010A6",
       "ja": "イイ話があるんだ。\\nわしにアイテムを売ってみないか？\\pアンタから買い取った商品は、\\nわしがずっと預かっといてやるよ。\\pその商品がまた欲しくなったら、\\nわしに声をかけたらいい。\\p普通のお店よりは高値になるが、\\nアンタに売ってやろう。",
       "en": "I have some good news for you! \\pWhy don't you sell me some items? \\pI'll hang onto the goods I buy from you. \\pIf you want them again, you should see me. \\pIt'll cost more than in other shops, \\nbut I'll sell it to you, pal.",
-      "fr": "Vends-moi tes objets !\\pJe les garde bien au chaud\\net te les revends plus tard\\n(un peu plus cher, bien sûr).",
+      "fr": "Vends-moi tes objets !\\pJe les garde bien au chaud\\net te les revends plus tard\\p(un peu plus cher, bien sûr).",
       "control_codes": [
         "\\n",
         "\\p",
@@ -24237,7 +24237,7 @@
       "pointer_address": "0x0014E2",
       "ja": "お前たち、なかなか強そうだな。\\pここは、命を失っても戦いを求める者の\\n魂が集う『亡者の闘技場』だ。\\p昔、お前たちが倒したやつらと\\n再び戦うことができるぜ。\\p自分の強さを確かめたければ、\\n腕試しに挑んでみるといいだろう。\\pちなみに、ここは特別な場所でな、\\nいつものバトルと２つのちがいがある。\\p１つは「ＤＳワイヤレス通信」を使って、\\n友達と協力して、同じパーティーで\\p一緒に戦えることだ。\\p最大４人で協力できるからな、\\n友達と挑戦してみるのもいいだろう。\\pあともう１つは、ここでバトルをしても、\\n使ったアイテムがなくならない、\\pパラメータや能力が成長することはない、\\n全回復している状態で戦えるってことだ。\\pなに？\\nそれじゃ、戦っても意味がないだと？\\pならば、バトル後のチーム称号によって\\nオレが何かプレゼントをしてやろう。\\pだから、バトル中はどんどん\\n連携を使っていくといいぜ。\\pただし、今お前たちが持っている\\nチーム称号は何の役にも立たないぜ。\\pバトル中は、お前たちの関係が\\n一時的にリセットされるからな。\\pもちろん、無事に帰ってこれたら、\\nチーム称号は今のものに戻るさ。\\p説明は以上だ。\\p強さを求めるやつは嫌いじゃねぇ。\\nがんばれよ。",
       "en": "You seem fairly strong! \\pThis is the \"Arena of the Dead\", where the souls \\n who lost their lives in battle, congregate. \\pYou can battle again with the foes \\nyou've already defeated. \\pIf you wish to test your strength, this \\nchallenge will best test your abilities. \\pBy the way, this is a special place with \\ntwo differences from normal battles. \\pFirst, you can use the \"DS WirelessTransmission\" \\nto battle together with friends. \\pA maximum of four people can cooperate, so it's \\na good chance to challenge it with your friends. \\pThe other difference is that you can battle \\nwithout affecting your item usage... \\p... without parameters and abilities growing, \\nand with your status fully recovered. \\pWhat's that? \\pYou're thinking what's the point of fighting?\\pWell, you'll get something nice as a prize, \\ndepending on your team title after battle. \\pSo, I recommend you use Links \\nas much as possible. \\pThe team title you possess now \\nwon't be of any use. \\pThat's because your relationships will be \\ntemporarily reset during your battles. \\pIf you're still in one piece at the end of the \\nbattle, your team name will go back to what it was. \\pPhew, I think that's all of it. \\pDo your best and good luck!",
-      "fr": "Bienvenue à l’Arène des Morts !\\pAffronte les âmes d’anciens boss\\nen solo ou jusqu’à 4 en sans-fil DS.\\pAucun objet consommé, aucun gain\\nde stats, mais des prix selon ton titre\\nd’équipe ! Bonne chance !",
+      "fr": "Bienvenue à l’Arène des Morts !\\pAffronte les âmes d’anciens boss\\nen solo ou jusqu’à 4 en sans-fil DS.\\pAucun objet consommé, aucun gain\\nde stats, mais des prix selon ton titre\\pd’équipe ! Bonne chance !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -24555,7 +24555,7 @@
       "pointer_address": "0x001ED0",
       "ja": "お前たち、なかなか強そうだな。\\pここは、命を失っても戦いを求める者の\\n魂が集う『亡者の闘技場』だ。\\p昔、お前たちが倒したやつらと\\n再び戦うことができるぜ。\\p自分の強さを確かめたければ、\\n腕試しに挑んでみるといいだろう。\\pちなみに、ここは特別な場所でな、\\nいつものバトルと２つのちがいがある。\\p１つは「ＤＳワイヤレス通信」を使って、\\n友達と協力して、同じパーティーで\\p一緒に戦えることだ。\\p最大４人で協力できるからな、\\n友達と挑戦してみるのもいいだろう。\\pあともう１つは、ここでバトルをしても、\\n使ったアイテムがなくならない、\\pパラメータや能力が成長することはない、\\n全回復している状態で戦えるってことだ。\\pなに？\\nそれじゃ、戦っても意味がないだと？\\pならば、バトル後のチーム称号によって\\nオレが何かプレゼントをしてやろう。\\pだから、バトル中はどんどん\\n連携を使っていくといいぜ。\\pただし、今お前たちが持っている\\nチーム称号は何の役にも立たないぜ。\\pバトル中は、お前たちの関係が\\n一時的にリセットされるからな。\\pもちろん、無事に帰ってこれたら、\\nチーム称号は今のものに戻るさ。\\p説明は以上だ。\\p強さを求めるやつは嫌いじゃねぇ。\\nがんばれよ。",
       "en": "You seem fairly strong! \\pThis is the \"Arena of the Dead\", where the souls \\n who lost their lives in battle, congregate. \\pYou can battle again with the foes \\nyou've already defeated. \\pIf you wish to test your strength, this \\nchallenge will best test your abilities. \\pBy the way, this is a special place with \\ntwo differences from normal battles. \\pFirst, you can use the \"DS WirelessTransmission\" \\nto battle together with friends. \\pA maximum of four people can cooperate, so it's \\na good chance to challenge it with your friends. \\pThe other difference is that you can battle \\nwithout affecting your item usage... \\p... without parameters and abilities growing, \\nand with your status fully recovered. \\pWhat's that? \\pYou're thinking what's the point of fighting?\\pWell, you'll get something nice as a prize, \\ndepending on your team title after battle. \\pSo, I recommend you use Links \\nas much as possible. \\pThe team title you possess now \\nwon't be of any use. \\pThat's because your relationships will be \\ntemporarily reset during your battles. \\pIf you're still in one piece at the end of the \\nbattle, your team name will go back to what it was. \\pPhew, I think that's all of it. \\pDo your best and good luck!",
-      "fr": "Bienvenue à l’Arène des Morts !\\pAffronte les âmes d’anciens boss\\nen solo ou jusqu’à 4 en sans-fil DS.\\pAucun objet consommé, aucun gain\\nde stats, mais des prix selon ton titre\\nd’équipe ! Bonne chance !",
+      "fr": "Bienvenue à l’Arène des Morts !\\pAffronte les âmes d’anciens boss\\nen solo ou jusqu’à 4 en sans-fil DS.\\pAucun objet consommé, aucun gain\\nde stats, mais des prix selon ton titre\\pd’équipe ! Bonne chance !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -34701,7 +34701,7 @@
       "pointer_address": "0x0001D4",
       "ja": "つかぬことを聞くが…\\p『伝説の剣』とやらの\\nうわさ話を知っておらぬか？",
       "en": "Forgive my sudden question, but... \\pHave you heard any rumors about a...\\nlegendary sword?",
-      "fr": "Pardonnez ma question…\\nAvez-vous entendu parler d’une\\n« épée légendaire » ?",
+      "fr": "Pardonnez ma question…\\pAvez-vous entendu parler d’une\\n« épée légendaire » ?",
       "control_codes": [
         "\\p",
         "\\n"
@@ -34820,7 +34820,7 @@
       "pointer_address": "0x000324",
       "ja": "剣の道を行く者として、\\n一度は目にしてみたいもの。\\pもし、何かわかったら教えてくだされ。",
       "en": "I would like to set eyes on it, just once, \\nsince I follow the path of the sword. \\pCould you kindly please let me \\nknow if you learn anything?",
-      "fr": "En tant que sabreur, j’aimerais\\nla voir une fois. Prévenez-moi si\\nvous apprenez quelque chose.",
+      "fr": "En tant que sabreur, j’aimerais\\nla voir une fois. Prévenez-moi si\\pvous apprenez quelque chose.",
       "control_codes": [
         "\\n",
         "\\p"
@@ -35245,7 +35245,7 @@
       "pointer_address": "0x0009DA",
       "ja": "剣の道を行く者として、\\n一度は目にしてみたいもの。\\pもし、何かわかったら教えてくだされ。",
       "en": "I would like to set eyes on it, just once, \\nsince I follow the path of the sword. \\pCould you kindly please let me \\nknow if you learn anything?",
-      "fr": "En tant que sabreur, j’aimerais\\nla voir une fois. Prévenez-moi si\\nvous apprenez quelque chose.",
+      "fr": "En tant que sabreur, j’aimerais\\nla voir une fois. Prévenez-moi si\\pvous apprenez quelque chose.",
       "control_codes": [
         "\\n",
         "\\p"
@@ -35364,7 +35364,7 @@
       "pointer_address": "0x000BD8",
       "ja": "なんでオレに聞くんだよ！\\n町の人に聞かないとわからないだろ！\\pただ、もし知ってたとしても\\nお前には教えないぞ！",
       "en": "Why are you asking me for?!\\pDon't you know how to investigate on your \\nown by asking the townspeople?\\p...besides, I wouldn't tell you even if I knew!",
-      "fr": "Pourquoi tu ME demandes ?\\nDemande aux habitants ! Et même si\\nje savais, je te le dirais pas !",
+      "fr": "Pourquoi tu ME demandes ?\\pDemande aux habitants ! Et même si\\nje savais, je te le dirais pas !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -35568,7 +35568,7 @@
       "pointer_address": "0x000FAA",
       "ja": "つかぬことを聞くが…\\p『伝説の剣』とやらの\\nうわさ話を知っておらぬか？",
       "en": "Forgive my sudden question, but... \\pHave you heard any rumors about a...\\nlegendary sword?",
-      "fr": "Pardonnez ma question…\\nAvez-vous entendu parler d’une\\n« épée légendaire » ?",
+      "fr": "Pardonnez ma question…\\pAvez-vous entendu parler d’une\\n« épée légendaire » ?",
       "control_codes": [
         "\\p",
         "\\n"
@@ -35603,7 +35603,7 @@
       "pointer_address": "0x001072",
       "ja": "剣の道を行く者として、\\n一度は目にしてみたいもの。\\pもし、何かわかったら教えてくだされ。",
       "en": "I would like to set eyes on it, just once, \\nsince I follow the path of the sword. \\pCould you kindly please let me \\nknow if you learn anything?",
-      "fr": "En tant que sabreur, j’aimerais\\nla voir une fois. Prévenez-moi si\\nvous apprenez quelque chose.",
+      "fr": "En tant que sabreur, j’aimerais\\nla voir une fois. Prévenez-moi si\\pvous apprenez quelque chose.",
       "control_codes": [
         "\\n",
         "\\p"
@@ -35920,7 +35920,7 @@
       "pointer_address": "0x00156A",
       "ja": "つかぬことを聞くが…\\p『伝説の剣』とやらの\\nうわさ話を知っておらぬか？",
       "en": "Forgive my sudden question, but... \\pHave you heard any rumors about a...\\nlegendary sword?",
-      "fr": "Pardonnez ma question…\\nAvez-vous entendu parler d’une\\n« épée légendaire » ?",
+      "fr": "Pardonnez ma question…\\pAvez-vous entendu parler d’une\\n« épée légendaire » ?",
       "control_codes": [
         "\\p",
         "\\n"
@@ -36039,7 +36039,7 @@
       "pointer_address": "0x0016BA",
       "ja": "剣の道を行く者として、\\n一度は目にしてみたいもの。\\pもし、何かわかったら教えてくだされ。",
       "en": "I would like to set eyes on it, just once, \\nsince I follow the path of the sword. \\pCould you kindly please let me \\nknow if you learn anything?",
-      "fr": "En tant que sabreur, j’aimerais\\nla voir une fois. Prévenez-moi si\\nvous apprenez quelque chose.",
+      "fr": "En tant que sabreur, j’aimerais\\nla voir une fois. Prévenez-moi si\\pvous apprenez quelque chose.",
       "control_codes": [
         "\\n",
         "\\p"
@@ -36360,7 +36360,7 @@
       "pointer_address": "0x001B64",
       "ja": "あ、おとっつあんなら、\\n何か知ってるかもしれない！\\pでも…おとっつあん、\\nお医者からもらった大事な目薬を\\p町の外でなくしちゃったんだ…",
       "en": "My father is a very smart man, \\nso that's something he should know about! \\p...but, he accidentally dropped some very \\nimportant eyedrops just outside of town...",
-      "fr": "Mon père sait peut-être !\\nMais il a perdu son précieux collyre\\nen dehors de la ville…",
+      "fr": "Mon père sait peut-être !\\pMais il a perdu son précieux collyre\\nen dehors de la ville…",
       "control_codes": [
         "\\n",
         "\\p",
@@ -36593,7 +36593,7 @@
       "pointer_address": "0x001E9A",
       "ja": "あ、おとっつあんなら、\\n何か知ってるかもしれない！\\pでも…おとっつあん、\\nお医者からもらった大事な目薬を\\p町の外でなくしちゃったんだ…",
       "en": "My father is a very smart man, \\nso that's something he should know about! \\p...but, he accidentally dropped some very \\nimportant eyedrops just outside of town...",
-      "fr": "Mon père sait peut-être !\\nMais il a perdu son précieux collyre\\nen dehors de la ville…",
+      "fr": "Mon père sait peut-être !\\pMais il a perdu son précieux collyre\\nen dehors de la ville…",
       "control_codes": [
         "\\n",
         "\\p",
@@ -36934,7 +36934,7 @@
       "pointer_address": "0x0023DE",
       "ja": "あ、おとっつあんなら、\\n何か知ってるかもしれない！\\pでも…おとっつあん、\\nお医者からもらった大事な目薬を\\p町の外でなくしちゃったんだ…",
       "en": "My father is a very smart man, \\nso that's something he should know about! \\p...but, he accidentally dropped some very \\nimportant eyedrops just outside of town...",
-      "fr": "Mon père sait peut-être !\\nMais il a perdu son précieux collyre\\nen dehors de la ville…",
+      "fr": "Mon père sait peut-être !\\pMais il a perdu son précieux collyre\\nen dehors de la ville…",
       "control_codes": [
         "\\n",
         "\\p",
@@ -37275,7 +37275,7 @@
       "pointer_address": "0x0028AE",
       "ja": "あ、おとっつあんなら、\\n何か知ってるかもしれない！\\pでも…おとっつあん、\\nお医者からもらった大事な目薬を\\p町の外でなくしちゃったんだ…",
       "en": "My father is a very smart man, \\nso that's something he should know about! \\p...but, he accidentally dropped some very \\nimportant eyedrops just outside of town...",
-      "fr": "Mon père sait peut-être !\\nMais il a perdu son précieux collyre\\nen dehors de la ville…",
+      "fr": "Mon père sait peut-être !\\pMais il a perdu son précieux collyre\\nen dehors de la ville…",
       "control_codes": [
         "\\n",
         "\\p",
@@ -63080,7 +63080,7 @@
       "pointer_address": "0x005244",
       "ja": "あなたたち、これを書いた人は…\\p……いえ、聞くのはやめておくわ。\\p男まさりな性格をなおして、\\nたまには女らしい服を着なさいだなんて。\\pわたしは、この服が気に入ってるのに…",
       "en": "The person who wrote this, how did you... \\pNo, I won't ask you any more questions... \\pEvery now and then, she'd set aside her pride, \\nand wear ladylike clothes. \\pShe wore them just to make me happy...",
-      "fr": "La personne qui a écrit ça…\\nnon, ne me dites rien. J’aime mes habits\\ntels qu’ils sont…",
+      "fr": "La personne qui a écrit ça…\\pnon, ne me dites rien. J’aime mes habits\\ntels qu’ils sont…",
       "control_codes": [
         "\\p",
         "\\p",
@@ -110753,7 +110753,7 @@
       "pointer_address": "0x0002BC",
       "ja": "町の外の砂漠で、おもしろい顔の男が、\\nモンスターにおそわれていたんだよ。",
       "en": "A man with a funny face was attacked by \\nmonsters outside of desert town.",
-      "fr": "Dans le désert dehors,\\nun homme au drôle de visage\\nse fait attaquer par des monstres.",
+      "fr": "Dans le désert dehors,\\nun homme au drôle de visage\\pse fait attaquer par des monstres.",
       "control_codes": [
         "\\n"
       ],
@@ -113110,7 +113110,7 @@
       "pointer_address": "0x002624",
       "ja": "おおっ、助かったよ。\\pところで、この砂漠のどこかに\\n秘宝があると言われとるが、\\pどこだか知らないか？\\pまっくろな箱らしいのだ。",
       "en": "Oh, you saved me! \\pI've heard there's a Relic in this \\ndesert somewhere...\\pHave you heard anything about it?\\p I heard it's in a pitch black box.",
-      "fr": "Merci !\\pUne Relique serait dans le désert.\\nUne boîte noire, paraît-il.\\nVous l’avez vue ?",
+      "fr": "Merci !\\pUne Relique serait dans le désert.\\pUne boîte noire, paraît-il.\\nVous l’avez vue ?",
       "control_codes": [
         "\\p",
         "\\n",
@@ -131463,7 +131463,7 @@
       "pointer_address": "0x0016AC",
       "ja": "エスパーは４つまで「特殊能力」を\\n身につけることができるわ。\\pもし、能力に空きがなくなったら、\\n一番下にセットしている能力を忘れて、\\p新しい特殊能力をおぼえるわよ。\\pだから、忘れたくない特殊能力は\\n能力リストの上側に移動させることね。\\pちなみに、アイテムとちがって、\\n宿屋に泊まると特殊能力は回復するわ。\\pあと、エスパーには、攻撃系、防御系、\\n補助系と３種類のクラスが存在するの。\\pクラスはバトルの行動内容で変化して、\\n例えば、攻撃ばかりしていると攻撃系の\\pクラスになりやすかったりするわ。\\pクラスごとに、特殊能力を使った時の\\n効果がちがったり、\\pおぼえやすい特殊能力があるから、\\n自分のプレイスタイルに合った\\pクラスを目指すのがおすすめよ。",
       "en": "Espers can learn up to four \"special abilities.\" \\pThe bottom most ability is usually forgotten \\nin order to learn a new ability.\\pIt's advisable to move special abilities you \\nwould like to keep up in your list. \\pUnlike weapons and items, special abilities are \\nrestored when you stay at an inn.  \\pThere are Esper Classes corresponding to \\nattack, defense, and support abilities. \\pClass changes are based on actions in battle. \\pFor example, by only attacking... \\nit's easy to become an attack class. \\pFor each class, special ability effectiveness \\nand ease of learning differ. \\pIt is suggested to aim for a \\nclass suited to your playing style.",
-      "fr": "Un Esper peut garder 4 capacités spéciales.\\pS’il n’a plus de place, la dernière de\\nla liste est oubliée pour la nouvelle.\\pPlace donc en haut celles que tu veux\\nabsolument conserver !\\pLeurs charges reviennent à l’auberge.\\pLes Espers ont aussi 3 classes :\\nAttaque, Défense et Soutien,\\nqui changent selon tes actions en combat.",
+      "fr": "Un Esper peut garder 4 capacités spéciales.\\pS’il n’a plus de place, la dernière de\\nla liste est oubliée pour la nouvelle.\\pPlace donc en haut celles que tu veux\\nabsolument conserver !\\pLeurs charges reviennent à l’auberge.\\pLes Espers ont aussi 3 classes :\\nAttaque, Défense et Soutien,\\pqui changent selon tes actions en combat.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -131565,7 +131565,7 @@
       "pointer_address": "0x001C84",
       "ja": "メカは、人間やエスパーとちがって、\\n同じ種類のアイテムを\\p装備することができるの。\\pそれに、アイテムの使用回数が\\n０回になっても、\\p宿屋に泊まることで\\n回復することができるわ。\\pただ、注意してほしいことがあるの。\\pメカが、アイテムを装備したり、\\n装備しているアイテムを外すと、\\pアイテムの使用回数が半分になるわ。\\pこれはとても大事なことだから、\\nよくおぼえておいてね。\\pちなみに、「技」は装備しても\\n使用回数が半分にならないわよ。\\p最後に１つ。\\nメカは銃のあつかいが得意みたい。",
       "en": "Mechas are different from Humans and Espers, but can still equip the same kinds of things. \\pWhen a Mecha's weapons' availability reaches \\nzero, staying at an inn will replenish it. \\pHowever, when a Mecha equips or removes a \\nweapon or item, the availability is cut in half. \\pThis does not affect \"techniques\". \\pOne final thing... \\pMechas have a very proficiency with guns.",
-      "fr": "Contrairement aux autres, un Robot peut\\néquiper plusieurs objets du même type.\\pUne nuit à l’auberge restaure ses charges\\nmême tombées à zéro.\\pAttention : équiper ou retirer un objet\\ndivise ses charges par deux (sauf les\\ntechniques) !\\pEnfin, les Robots excellent avec les armes\\nà feu.",
+      "fr": "Contrairement aux autres, un Robot peut\\néquiper plusieurs objets du même type.\\pUne nuit à l’auberge restaure ses charges\\nmême tombées à zéro.\\pAttention : équiper ou retirer un objet\\ndivise ses charges par deux (sauf les\\ptechniques) !\\pEnfin, les Robots excellent avec les armes\\nà feu.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -131596,7 +131596,7 @@
       "pointer_address": "0x001E6E",
       "ja": "運命の女神とは、\\n運命を司る三姉妹の神様のことよ。\\pモイライ三姉妹と呼ばれる彼女たちは、\\n糸をわり当てたり、強化したり、\\p関係をたち切ったりと、\\nそれぞれで役割がちがうみたい。",
       "en": "The Goddesses of Destiny are the\\nthree sister gods who rule Fate.\\pAlso known as the Moirae sisters, \\nthey differ in their respective duties.\\pThese include allocating string,\\nreinforcing it, or even cutting it apart.",
-      "fr": "Les Déesses du Destin, ou Moires,\\nsont trois sœurs aux rôles distincts :\\nattribuer, renforcer ou trancher\\nles Fils du Destin.",
+      "fr": "Les Déesses du Destin, ou Moires,\\nsont trois sœurs aux rôles distincts :\\pattribuer, renforcer ou trancher\\nles Fils du Destin.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -131697,7 +131697,7 @@
       "pointer_address": "0x00221C",
       "ja": "運命の糸は大事よ、\\nよーく聞いてね。\\p運命の糸は全部で８種類あるの。\\pその中の１つでも、運命の糸を持っていると、\\nバトルで連携ができるようになるわ。\\pその連携で使われた糸の種類によって、\\nあなたたちの関係が、\\p仲よくなったり、仲が悪くなったりするのよ。\\p関係は使う糸の種類によって、\\n色々と変化するから、\\p自分好みの関係をめざしてね。\\pそうそう。\\pあなたたちの関係を一言でまとめたものが、\\nチーム称号になるのよ。",
       "en": "The Threads of Fate are very important, \\nso listen well. \\pThere are eight varities of Threads of Fates. \\pHaving one of those varieties allows you \\nto be able to link in battle. \\pYour connection to your allies become better \\nor worse, depending on what string is used.\\pAim for your own preferred connection. \\pYour team name will be based on what \\nconnection you have developed.",
-      "fr": "Il existe 8 sortes de Fils du Destin.\\nEn posséder un seul permet de déclencher\\ndes Chaînes en combat.\\pSelon le fil utilisé, vos liens s’améliorent\\nou se dégradent, ce qui détermine\\nvotre titre d’équipe !",
+      "fr": "Il existe 8 sortes de Fils du Destin.\\pEn posséder un seul permet de déclencher\\ndes Chaînes en combat.\\pSelon le fil utilisé, vos liens s’améliorent\\nou se dégradent, ce qui détermine\\pvotre titre d’équipe !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -131911,7 +131911,7 @@
       "pointer_address": "0x002866",
       "ja": "運命の糸を手に入れたようね。\\p糸を持っている時は、バトルの画面を\\n注意して見ていてごらんなさい。\\p「連携」ができるタイミングで\\nパネルやボタンが表示されるから、\\pその時に「連携ボタン」を押すと、\\n「連携」を行うことができるわ。\\p武器で攻撃するはんいが広がったり、\\nダメージが上がったりするのよ。\\pピンチの時に使わない手はないわね！",
       "en": "So, you've obtained the Threads of Fate. \\pWhen you have threads, \\npay close attention to the battle screen.\\pWhen a \"link\" can be done, \\na panel and a Button are displayed. \\pBy pressing the \"link Button\" at that time, \\nyou can perform a \"link\". \\pThis increases weapon attack \\nrange and damage. \\pWhat away to get out of a pinch!",
-      "fr": "Tu as obtenu un Fil du Destin !\\pEn combat, surveille le bouton Chaîne :\\nappuie dessus quand il s’affiche pour\\naugmenter portée et dégâts !",
+      "fr": "Tu as obtenu un Fil du Destin !\\pEn combat, surveille le bouton Chaîne :\\nappuie dessus quand il s’affiche pour\\paugmenter portée et dégâts !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -131935,7 +131935,7 @@
       "pointer_address": "0x0029BC",
       "ja": "もう、外の世界を歩いてきたんだから\\nわかっているかもしれないけれど、\\p敵がたくさんいるところで、\\nバトルをする時は気をつけてね。\\p近くにいる敵もいっしょの\\nバトルに参加してくることがあるわ。",
       "en": "You may have already experienced \\nchain encounters out in the world.\\pBe careful when there are many enemies around, \\nthose nearby might join in the battle.",
-      "fr": "Fais attention en engageant un ennemi\\nproche d’autres monstres : ils peuvent\\nrejoindre le combat en chaîne !",
+      "fr": "Fais attention en engageant un ennemi\\nproche d’autres monstres : ils peuvent\\prejoindre le combat en chaîne !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -131955,7 +131955,7 @@
       "pointer_address": "0x002A86",
       "ja": "あなたたちの戦いっぷりを、\\nミューズたちはそっと見守っているのよ。\\pそれぞれのミューズの好みの戦い方をすると\\nバトルが終わった時に\\p「ＭＰ」をくれることがあるわ。",
       "en": "The Muses are secretly watching \\nover your battle style. \\p\"MP\" is awarded after battle when you perform \\na Muses' favored battle style correctly.",
-      "fr": "Les Muses observent vos combats.\\nAdopte leur style favori pour gagner\\ndes PM en fin de combat !",
+      "fr": "Les Muses observent vos combats.\\pAdopte leur style favori pour gagner\\ndes PM en fin de combat !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -131974,7 +131974,7 @@
       "pointer_address": "0x002B34",
       "ja": "秘宝？\\p世界をつくった古き神々が\\n残した遺産よ。\\p手にするだけで「アビリティ」を\\n使えるようになったり\\p「ミニマップ拡張機能」が\\n追加されたりするわ。\\pそうそう、装備することでさまざまな力を\\n上げることもできるわよ。",
       "en": "Relics? \\pThey're gifts left behind by the old gods \\nwho created the world. \\pJust holding one instills you with \"Map Abilities\". \\pOh, and all sorts of increases in ability.",
-      "fr": "Les Reliques ?\\pDes vestiges des anciens dieux !\\nElles débloquent des aptitudes de carte,\\naméliorent la mini-carte et augmentent\\nvos stats une fois équipées.",
+      "fr": "Les Reliques ?\\pDes vestiges des anciens dieux !\\nElles débloquent des aptitudes de carte,\\paméliorent la mini-carte et augmentent\\nvos stats une fois équipées.",
       "control_codes": [
         "\\p",
         "\\n",
@@ -131997,7 +131997,7 @@
       "pointer_address": "0x002C18",
       "ja": "秘宝を手に入れると\\n使えるようになるふしぎなパワーよ。\\p秘宝を手に入れたらメニューの\\n「マップアビリティ」を確認して\\p何が使えるようになったか、\\n調べることをおすすめするわ。\\pちなみに「マップアビリティ」には、\\n自分で装備して移動中に使えるものと\\p持っているだけで自動的に効果が\\n発生するものの２種類があるの。\\pだから「アビリティ」はわすれずに\\nちゃんと装備しておくようにね。\\p移動中、上画面に「Ａｂｉｌｉｔｙ」って\\nパネルが表示されている時が、\\pアビリティを使えるタイミングよ。",
       "en": "Relics will grant you all sorts of \\nmysterious powers. \\pYou should check \"Map Ability\" in the menu \\nwhen you find a Relic.\\pThere are two kinds of map abilities that exist. \\pThere are those you have to equip \\nin order to activate its abilities. \\pThe others are passive effects \\nthat occur automatically. \\pYou can use a map ability when the \\n\"Ability\" panel is displayed in the top screen.",
-      "fr": "Les aptitudes de carte viennent des Reliques.\\pCertaines s’équipent et s’utilisent via\\nle panneau Aptitude ; d’autres agissent\\nautomatiquement tant qu’elles sont\\nen votre possession.",
+      "fr": "Les aptitudes de carte viennent des Reliques.\\pCertaines s’équipent et s’utilisent via\\nle panneau Aptitude ; d’autres agissent\\pautomatiquement tant qu’elles sont\\nen votre possession.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -132026,7 +132026,7 @@
       "pointer_address": "0x002E04",
       "ja": "トレジャーについてたずねてくるってことは\\n「発掘」できるようになったのね！\\p何かあやしいなって思った場所は、\\n「発掘」をセットして近くによって\\p調べることをおすすめするわ。\\p上画面の右上の方にパネルが表示されたら\\n近くに何かうまっているにちがいないから、\\p発掘してみてね。\\p中には、ミューズが大好きな物が\\n手に入ることもあるみたい。",
       "en": "When looking for treasure, \\nyou can use \"Excavate\"! \\pIf a panel is displayed on your  upper screen, \\ntry using the \"Excavate\" ability. \\pYou can obtain all sorts of wonderful items \\nsuch as beloved gifts for Muses.",
-      "fr": "Tu peux maintenant « Excaver » !\\pÉquipe l’aptitude et approche des lieux\\nsuspects : si le panneau s’affiche,\\ncreuse pour déterrer des trésors\\nou des cadeaux pour les Muses !",
+      "fr": "Tu peux maintenant « Excaver » !\\pÉquipe l’aptitude et approche des lieux\\nsuspects : si le panneau s’affiche,\\pcreuse pour déterrer des trésors\\nou des cadeaux pour les Muses !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -132050,7 +132050,7 @@
       "pointer_address": "0x002F5C",
       "ja": "世界の各地にうまっているわ。\\p便利な「ミニマップ拡張機能」が\\n手に入ったら、気付かずに\\p通りすぎている場所がないか\\n前の世界ものぞいてみることを\\pおすすめするわ。",
       "en": "Treasure is buried all over. \\pYou can see treasure locations \\nif you find a certain useful \"Minimap Extension\".\\pI suggest you double-check all the \\nplaces you've already been to.",
-      "fr": "Les trésors sont enfouis partout.\\nAvec la mini-carte améliorée, retourne\\nvérifier les mondes déjà visités !",
+      "fr": "Les trésors sont enfouis partout.\\pAvec la mini-carte améliorée, retourne\\nvérifier les mondes déjà visités !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -132070,7 +132070,7 @@
       "pointer_address": "0x00300A",
       "ja": "とっても食いしんぼうで、\\nぽっちゃりした子を\\p宿屋で見かけない？\\p今は使わないけど、捨てたくない\\nってものを預かってくれるわ。",
       "en": "Did you notice a chubby slime child in the inn? \\pHe'll take care of what you can't use now, \\nand don't want to throw away.",
-      "fr": "Tu as vu ce gluant dodu à l’auberge ?\\nIl garde gratuitement les objets\\nque tu ne veux pas jeter !",
+      "fr": "Tu as vu ce gluant dodu à l’auberge ?\\pIl garde gratuitement les objets\\nque tu ne veux pas jeter !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -132110,7 +132110,7 @@
       "pointer_address": "0x003174",
       "ja": "魂の暗域？\\pついに行く資格を手に入れたのね、\\nすごいわ。\\p私がアドバイスできることはないわ。\\pどんな敵が待ちかまえているのかは、\\nあなたたち自身でたしかめてきて。",
       "en": "The Area Opaca of Souls? \\pYou're finally ready! \\pI can't help you... go... \\nfind out on your own.",
-      "fr": "La Zone Obscure des Âmes ?\\pTu as enfin gagné le droit d’y entrer !\\nVa découvrir par toi-même les épreuves\\nqui t’y attendent.",
+      "fr": "La Zone Obscure des Âmes ?\\pTu as enfin gagné le droit d’y entrer !\\pVa découvrir par toi-même les épreuves\\nqui t’y attendent.",
       "control_codes": [
         "\\p",
         "\\n",
@@ -135148,7 +135148,7 @@
       "pointer_address": "0x00040A",
       "ja": "お前が幼いころ父上から預かった物。\\nそれも秘宝の一つなのだ。\\p７７個集めると女神の像になるらしい。",
       "en": "That thing your father entrusted to you when \\nyou were little is one of those Relics.\\pLegend says when all 77 Relics are assembled, \\na statue of a goddess is formed.",
-      "fr": "L’objet confié par ton père est l’une\\nd’elles. Réunir les 77 Reliques\\nreforme la statue de la Déesse.",
+      "fr": "L’objet confié par ton père est l’une\\nd’elles. Réunir les 77 Reliques\\preforme la statue de la Déesse.",
       "control_codes": [
         "\\n",
         "\\p"
@@ -135305,7 +135305,7 @@
       "pointer_address": "0x000508",
       "ja": "秘宝は、それぞれパワーを持っている。\\pその力を使って、自ら新しい神と\\n名乗っている者さえいる。",
       "en": "Each Relic has its own power.\\pThere are corrupt people that have used \\nthose powers to become new gods.",
-      "fr": "Chaque Relique détient un pouvoir.\\nCertains s’en servent pour se proclamer\\nnouveaux dieux.",
+      "fr": "Chaque Relique détient un pouvoir.\\pCertains s’en servent pour se proclamer\\nnouveaux dieux.",
       "control_codes": [
         "\\p",
         "\\n"
@@ -137052,7 +137052,7 @@
       "pointer_address": "0x0012D7",
       "ja": "わたしは村を守らねばならない。\\pこれから先、わからないことがあったら、\\nわたしの教え子をたずねなさい。\\pきっとお前たちの助けになるだろう。\\p最後にもう一つだけ、教えておこう。\\pここから少し歩いた所に\\n旅立ちの町がある。\\pこの町の近くに「！」マークがあるから、\\nひまがあったら立ち寄ってみなさい。\\pきっと何か新しい出来事が\\n起こるだろう。\\p(主人公名)よ、\\nがんばるのだぞ。",
       "en": "As our town's guardian, I must not travel any\\nfurther away.\\pLook for my student in town \\nif you need guidance.\\pFinally, examine the \"!\" on your way to Outset \\nTown and surely something good will happen.\\pThere is a long road ahead of you\\n(主人公名), so good luck!",
-      "fr": "Je dois veiller sur le village.\\pSi tu as des questions, consulte mon élève\\ndans les villes. Va aussi voir le « ! »\\nprès de la Ville du Départ.\\pBonne chance, (主人公名) !",
+      "fr": "Je dois veiller sur le village.\\pSi tu as des questions, consulte mon élève\\ndans les villes. Va aussi voir le « ! »\\pprès de la Ville du Départ.\\pBonne chance, (主人公名) !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -138332,7 +138332,7 @@
       "pointer_address": "0x00200F",
       "ja": "この世界の他にも、\\n数多くの世界がある。\\pこの世界のとなりは、\\nアシュラの治める砂漠の世界だし、\\p砂漠の世界のとなりは巨人族の世界だよ。",
       "en": "There are many more worlds in existance \\nnext to this one.\\pNext to this world lies the Desert World\\nruled by Ashura.\\pBeyond that lies the world of the Giants.",
-      "fr": "Il existe bien d’autres mondes :\\ncelui du désert d’Ashura, puis celui\\ndes géants.",
+      "fr": "Il existe bien d’autres mondes :\\ncelui du désert d’Ashura, puis celui\\pdes géants.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -139237,7 +139237,7 @@
       "pointer_address": "0x0027BB",
       "ja": "古き神々の遺跡に秘宝があると\\n言われています。\\p神殿から西へ進むと岩場があり、\\nさらに南へ行くと森があります。\\p森にこの秘宝を持っていけば\\n遺跡の場所がわかるはずです。",
       "en": "It's said that there are Relics hidden within the\\nRuins of the Ancient Gods. \\pTo the west of this temple are rocky  cliffs,\\nand to the south of that, lies a forest.\\pIf you bring this Relic to this forest, the\\nentrance to the ruins will surely be revealed.",
-      "fr": "On parle de Reliques dans les Ruines\\ndes Anciens Dieux, dans la forêt au\\nsud-ouest. Cette Relique vous guidera !",
+      "fr": "On parle de Reliques dans les Ruines\\ndes Anciens Dieux, dans la forêt au\\psud-ouest. Cette Relique vous guidera !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -139780,7 +139780,7 @@
       "pointer_address": "0x002D22",
       "ja": "我々は…ガーディアン。\\pアシュラの野望を阻止するため、\\n秘宝を守りに来たのだが……\\p逆にアシュラの手下に\\n秘宝をうばわれてしまった…\\pぐふっ",
       "en": "We are Guardians...\\pWe came to protect the Relics from the\\ndangerous ambitions of Ashura...\\pbut his minions came and stole the \\nRelics away from us...\\pUnghh...",
-      "fr": "Nous sommes les Gardiens…\\nNous protégions les Reliques d’Ashura,\\nmais ses sbires les ont volées… gah…",
+      "fr": "Nous sommes les Gardiens…\\pNous protégions les Reliques d’Ashura,\\nmais ses sbires les ont volées… gah…",
       "control_codes": [
         "\\p",
         "\\n",
@@ -142543,7 +142543,7 @@
       "pointer_address": "0x0043DC",
       "ja": "敵の数が多いと大変になるから\\n周りをよく見るようにしなさい。\\pＬボタンで左に、Ｒボタンで右に\\nカメラを回すことができるぞ。\\pちなみに、バトルで使う武器や能力は\\n使用回数がかぎられている。\\pだから、ちゃんと考えて使わないと\\n何もできなくなってしまうから\\p注意しなさい。\\nアイテム名の右側にある数字が\\p残りの使用回数を表しているぞ。",
       "en": "Be sure to always keep an eye on your \\nsurroundings since it can be difficult to \\pdeal with a large number of enemies at once.\\pYou can rotate the camera by pushing the \\nL Button to view your left side, \\pand the R Button to view your right side.\\pBy the way, there is a limit to the number of times\\nyou can use weapons or abilities while in battle.\\pTherefore, always choose your actions wisely\\nand don't get stuck being unable to act.\\pThe number of remaining uses of each item is\\nshown to the right of each item name.",
-      "fr": "L et R font tourner la caméra.\\pLes armes et aptitudes ont des charges\\nlimitées, indiquées à droite du nom.\\nUtilise-les avec discernement !",
+      "fr": "L et R font tourner la caméra.\\pLes armes et aptitudes ont des charges\\nlimitées, indiquées à droite du nom.\\pUtilise-les avec discernement !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -143474,7 +143474,7 @@
       "pointer_address": "0x0001F4",
       "ja": "アシュラ様は\\n最強の秘宝を手に入れ、\\p他の世界を征服して\\n唯一の神になろうとしている。",
       "en": "Lord Ashura wants the strongest Relics, \\nwhich he'll use to conquer other worlds \\pand become a god.",
-      "fr": "Ashura veut les Reliques ultimes pour\\nconquérir les autres mondes et devenir\\nle dieu unique.",
+      "fr": "Ashura veut les Reliques ultimes pour\\nconquérir les autres mondes et devenir\\ple dieu unique.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -144392,7 +144392,7 @@
       "pointer_address": "0x000B1F",
       "ja": "秘宝をうばい、弱ったカイも死ぬ。\\nまさに一石二鳥。\\pいや、お前たちの秘宝も\\n手に入るから一石三鳥か。",
       "en": "If I steal those Relics from her, \\nshe will weaken and die.\\pTwo birds with one stone.\\pNay, after I take your Relics, it'll be three!",
-      "fr": "En les volant, Kai mourra.\\nD’une pierre deux coups… non, trois,\\navec les vôtres !",
+      "fr": "En les volant, Kai mourra.\\pD’une pierre deux coups… non, trois,\\navec les vôtres !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -145361,7 +145361,7 @@
       "pointer_address": "0x001393",
       "ja": "リミットドライブとは、\\nバトルでピンチになると\\p発動することがある力のことだ。\\nたくさんの敵に囲まれた時ほど\\p発動しやすいぞ！",
       "en": "Limit Drive is a power that is invoked when you \\nget into a pinch in battle. \\pIt's easy to invoke when surrounded \\nby a lot of enemies!",
-      "fr": "Elle s’active parfois quand vous êtes\\nen danger en combat, surtout face\\nà de nombreux ennemis !",
+      "fr": "Elle s’active parfois quand vous êtes\\nen danger en combat, surtout face\\pà de nombreux ennemis !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -147154,7 +147154,7 @@
       "pointer_address": "0x000D96",
       "ja": "秘宝を追っていくかぎり、\\nまたきっと会うことがある。\\pその時は一緒に帰ろう。",
       "en": "As long as we both seek the Relics, we're \\nsure to meet again.\\pThen, we can go home together.",
-      "fr": "Tant que nous suivrons les Reliques,\\nnous nous reverrons. Et alors,\\nnous rentrerons ensemble.",
+      "fr": "Tant que nous suivrons les Reliques,\\nnous nous reverrons. Et alors,\\pnous rentrerons ensemble.",
       "control_codes": [
         "\\n",
         "\\p"
@@ -148155,7 +148155,7 @@
       "pointer_address": "0x00160C",
       "ja": "おれには必要ねぇし\\nあんたらにやるよ。\\pいちおう、使い方を教えてやるよ。\\nメニューボタンで\\pメニュー画面を開いて、\\nマップアビリティを選択しな。\\pそこに「破壊」があるから、\\nそれを装備するんだ。\\pその状態で、\\n破壊できる岩の近くに行くと\\p上画面の右上に「Ａｂｉｌｉｔｙ」って\\nパネルが表示されるから\\pアビリティボタンを押してみな。\\n岩や壁なんかを壊せるぜ！\\pそうそう、\\n破壊ポイントは下画面のマップに\\p太陽みたいなマークで\\n表示されるから注意して\\p見てみるといいぜ！",
       "en": "I'm sure you don't need my help,\\nbut I'll tell you how to use it, just in case.\\pOpen the menu screen and select Map Ability.\\n\"Demolish\" will be there, so equip it.\\pThen, when you're near a rock you can demolish,\\ntry pressing the ability Button after the\\p\"Ability\" panel shows up in the top right of the\\ntop screen.\\pYou can break things like rocks and walls!\\pDemolition spots are displayed as a sun-shaped \\nmark on the field map, so pay attention!",
-      "fr": "Équipe « Démolition » dans les Aptitudes\\nde carte ! Près d’un rocher fissuré,\\nle panneau Ability s’affiche en haut :\\nappuie dessus pour le briser !",
+      "fr": "Équipe « Démolition » dans les Aptitudes\\nde carte ! Près d’un rocher fissuré,\\ple panneau Ability s’affiche en haut :\\nappuie dessus pour le briser !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -149977,7 +149977,7 @@
       "pointer_address": "0x000670",
       "ja": "この町には\\nリンっていうかわいい娘がいてさ、\\p病気のおっかさんの世話をしてるんだ、\\n一人で。\\pリンの親父さんは行方不明だし、\\n力になってやりたいなあ。",
       "en": "There's a cute girl called Lin in this town.\\pSince Lin's father is missing, she has to look \\nafter her sick mother all by herself.",
-      "fr": "Une jeune fille, Lin, s’occupe seule\\nde sa mère malade depuis la disparition\\nde son père…",
+      "fr": "Une jeune fille, Lin, s’occupe seule\\nde sa mère malade depuis la disparition\\pde son père…",
       "control_codes": [
         "\\n",
         "\\p",
@@ -150729,7 +150729,7 @@
       "pointer_address": "0x000E3F",
       "ja": "今日は大切な人が\\n来る大事な日だから、\\pどうしてもお薬が欲しかったの。\\nそれなのに、もうだめかと思っちゃったわ。\\pほんとにありがとう！",
       "en": "Today's a special day because an important\\nperson is coming to see my mother and I. \\pI wanted to get the medicine no matter what, \\nbut I'd lost all hope till you showed up.\\pThank you so much, I truly apperciate it!",
-      "fr": "Quelqu’un d’important vient nous voir\\naujourd’hui… il me fallait ce remède !\\nMerci infiniment !",
+      "fr": "Quelqu’un d’important vient nous voir\\naujourd’hui… il me fallait ce remède !\\pMerci infiniment !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -151471,7 +151471,7 @@
       "pointer_address": "0x0016B4",
       "ja": "いや、何年も帰って\\nこなかったのも説明がつく。\\pくそ、あいつめ。\\p口ではうまいこと言っておいて、\\nきたないぜ！\\p母さんをうらぎって…\\nもう親とは思わないぞ！",
       "en": "No, this answers why he didn't come home for so\\nmany years.\\pTo hell with that jerk.\\nHe makes such wonderful promises,\\pand he never comes!\\pHe betrayed Mother...\\nhe's no father to me anymore!",
-      "fr": "Non, ça explique pourquoi il n’est jamais\\nrevenu ! Il a trahi maman…\\nJe ne le considère plus comme mon père !",
+      "fr": "Non, ça explique pourquoi il n’est jamais\\nrevenu ! Il a trahi maman…\\pJe ne le considère plus comme mon père !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -151492,7 +151492,7 @@
       "pointer_address": "0x0016BC",
       "ja": "でも、何年も帰って\\nこなかったのも説明がつくわ。\\pくそ、あいつめ。\\p口ではうまいこと言っておいて、\\nきたないわ！\\p母さんをうらぎって…\\nもう親とは思わない！",
       "en": "No, this answers why he didn't come home for so\\nmany years.\\pTo hell with that jerk.\\nHe makes such wonderful promises,\\pand he never comes!\\pHe betrayed Mother...\\nhe's no father to me anymore!",
-      "fr": "Mais ça explique tout !\\nIl a trahi maman… je ne le considère\\nplus comme mon père !",
+      "fr": "Mais ça explique tout !\\pIl a trahi maman… je ne le considère\\nplus comme mon père !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -151534,7 +151534,7 @@
       "pointer_address": "0x0016CC",
       "ja": "いや、何年も帰って\\nこなかったのも説明がつく。\\pくそ、あいつめ。\\p口ではうまいこと言っておいて、\\nきたないぜ！\\p母さんをうらぎって…\\nもう親とは思わないぞ！",
       "en": "No, this answers why he didn't come home for so\\nmany years.\\pTo hell with that jerk.\\nHe makes such wonderful promises,\\pand he never comes!\\pHe betrayed Mother...\\nhe's no father to me anymore!",
-      "fr": "Non, ça explique pourquoi il n’est jamais\\nrevenu ! Il a trahi maman…\\nJe ne le considère plus comme mon père !",
+      "fr": "Non, ça explique pourquoi il n’est jamais\\nrevenu ! Il a trahi maman…\\pJe ne le considère plus comme mon père !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -152801,7 +152801,7 @@
       "pointer_address": "0x002676",
       "ja": "明るすぎて何も見えない\\n光の洞窟がある。\\pすべてのものの真の姿が\\n見える目が必要だ。",
       "en": "There's a cave with light so bright that you can't\\nsee anything.\\pYou need an eye that can see the true shape of\\nall things.",
-      "fr": "La grotte lumineuse est aveuglante.\\nIl faut un œil capable de percer\\ntoute illusion.",
+      "fr": "La grotte lumineuse est aveuglante.\\pIl faut un œil capable de percer\\ntoute illusion.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -153530,7 +153530,7 @@
       "pointer_address": "0x0001BA",
       "ja": "この町じゃ、急に人がいなくなったり\\nあらわれたりするんだ。\\pその時かならず酒場からは、\\n勇者のテーマが流れてくる…",
       "en": "People appear and disappear \\nsuddenly in this town.\\pEvery time that happens, I can hear the \\nHeroes' Theme streaming out from the bar...",
-      "fr": "Des gens disparaissent et apparaissent\\nsoudain ici… et à chaque fois,\\nle bar joue le Thème des héros.",
+      "fr": "Des gens disparaissent et apparaissent\\nsoudain ici… et à chaque fois,\\ple bar joue le Thème des héros.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -154868,7 +154868,7 @@
       "pointer_address": "0x000C8B",
       "ja": "古き神々というのは、古代の\\n超文明をつくった種族だろう。\\pしかし彼らは自らの力を\\nコントロールできずに\\pほろんでしまったらしい。",
       "en": "The Ancient Gods were a race of people\\nwho built a super-civilization long ago.\\pThey couldn't control their own \\npower and perished.",
-      "fr": "Les anciens dieux ont bâti une grande\\ncivilisation, puis ont péri faute de\\nmaîtriser leur propre pouvoir.",
+      "fr": "Les anciens dieux ont bâti une grande\\ncivilisation, puis ont péri faute de\\pmaîtriser leur propre pouvoir.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -154915,7 +154915,7 @@
       "pointer_address": "0x000D34",
       "ja": "大佐はガーディアンの幹部で\\n秘宝集めのプロなんだ。\\p今までも聖杯や聖ひつ、\\n４つのクリスタルなんかを\\p守ってきたんだよ。",
       "en": "The Colonel is our leader and expert \\nat finding hidden treasures.\\pSo far, he's recovered stuff like the Holy Grail,\\nthe Ark of the Covenant, and the Four Crystals.",
-      "fr": "Le Colonel est un chef des Gardiens.\\nIl a déjà protégé le Graal, l’Arche\\net les Quatre Cristaux.",
+      "fr": "Le Colonel est un chef des Gardiens.\\pIl a déjà protégé le Graal, l’Arche\\net les Quatre Cristaux.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -155596,7 +155596,7 @@
       "pointer_address": "0x0011FA",
       "ja": "何年も何年も、\\nあんたが帰ってくるのを待ってたんだ。\\p母さんは一人で働いて苦労して、\\nここまで育ててくれて。\\pその間にあんたは何してた！\\n母さんをうらぎって……",
       "en": "Year after year, I waited for your return.\\pMother toiled and faced a lot of hardship \\nwhile bringing me up all by herself.\\pAnd what were you doing in the meantime?!\\pBetraying Mother...",
-      "fr": "Pendant des années j’ai attendu ton retour !\\nMaman s’est épuisée seule pour m’élever,\\net toi tu l’as trahie… !",
+      "fr": "Pendant des années j’ai attendu ton retour !\\pMaman s’est épuisée seule pour m’élever,\\net toi tu l’as trahie… !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -155616,7 +155616,7 @@
       "pointer_address": "0x001202",
       "ja": "何年も何年も、\\nあんたが帰ってくるのを待ってたのよ。\\p母さんは一人で働いて苦労して、\\nここまで育ててくれて。\\pその間にあんたは何してたの！\\n母さんをうらぎって……",
       "en": "Year after year, I waited for your return.\\pMother toiled and faced a lot of hardship \\nwhile bringing me up all by herself.\\pAnd what were you doing in the meantime?!\\pBetraying Mother...",
-      "fr": "Pendant des années j’ai attendu ton retour !\\nMaman s’est épuisée seule pour m’élever,\\net toi tu l’as trahie… !",
+      "fr": "Pendant des années j’ai attendu ton retour !\\pMaman s’est épuisée seule pour m’élever,\\net toi tu l’as trahie… !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -155656,7 +155656,7 @@
       "pointer_address": "0x001212",
       "ja": "何年も何年も、\\nあんたが帰ってくるのを待ってたんだ。\\p母さんは一人で働いて苦労して、\\nここまで育ててくれて。\\pその間にあんたは何してた！\\n母さんをうらぎって……",
       "en": "Year after year, I waited for your return.\\pMother toiled and faced a lot of hardship \\nwhile bringing me up all by herself.\\pAnd what were you doing in the meantime?!\\pBetraying Mother...",
-      "fr": "Pendant des années j’ai attendu ton retour !\\nMaman s’est épuisée seule pour m’élever,\\net toi tu l’as trahie… !",
+      "fr": "Pendant des années j’ai attendu ton retour !\\pMaman s’est épuisée seule pour m’élever,\\net toi tu l’as trahie… !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -155676,7 +155676,7 @@
       "pointer_address": "0x00121A",
       "ja": "何年も何年も、\\nあんたが帰ってくるのを待ってたんだ。\\p母さんは一人で働いて苦労して、\\nここまで育ててくれて。\\pその間にあんたは何してた！\\n母さんをうらぎって……",
       "en": "Year after year, me wait for your return.\\pMom toil, Mom trouble, Mom bring me up all by\\nMom-self.\\pAnd what you do in meantime?!\\pYou betray Mom...",
-      "fr": "Pendant des années j’ai attendu ton retour !\\nMaman s’est épuisée seule pour m’élever,\\net toi tu l’as trahie… !",
+      "fr": "Pendant des années j’ai attendu ton retour !\\pMaman s’est épuisée seule pour m’élever,\\net toi tu l’as trahie… !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -156090,7 +156090,7 @@
       "pointer_address": "0x0019CD",
       "ja": "大佐！\\pお前の娘リンは、\\n我々の仲間が預かっている。\\p返してほしくば\\n次の世界に来い！",
       "en": "Colonel!\\pOur leader has your daughter Lin.\\pIf you want her back, \\nyou'll come to the next world!",
-      "fr": "Colonel ! Nous tenons ta fille Lin !\\nViens dans le prochain monde\\nsi tu veux la revoir !",
+      "fr": "Colonel ! Nous tenons ta fille Lin !\\pViens dans le prochain monde\\nsi tu veux la revoir !",
       "control_codes": [
         "\\p",
         "\\n",
@@ -160273,7 +160273,7 @@
       "pointer_address": "0x0005FD",
       "ja": "この街はすべてが\\n美しいでしょう？\\pこの世にみにくい物など\\n必要ありませんからね。",
       "en": "Everything in this city is beautiful, \\nis it not? \\pIt is because there is no need for \\nugly things in this world.",
-      "fr": "Tout est si beau dans cette ville,\\nn’est-ce pas ? La laideur n’y a\\npas sa place.",
+      "fr": "Tout est si beau dans cette ville,\\nn’est-ce pas ? La laideur n’y a\\ppas sa place.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -160943,7 +160943,7 @@
       "pointer_address": "0x000C41",
       "ja": "足が不自由になって、\\n壁の中から追放されたんです。\\pでも、壁の中の見せかけだけの世界より\\nここの方がすばらしい！",
       "en": "I crippled my leg in an accident and \\nwas banished from inside the walls. \\pThis place is more wonderful than the \\nworld of mere pretense inside the walls!",
-      "fr": "J’ai été banni à cause de ma jambe,\\nmais vivre ici est bien mieux que\\ndans cette ville artificielle !",
+      "fr": "J’ai été banni à cause de ma jambe,\\nmais vivre ici est bien mieux que\\pdans cette ville artificielle !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -163045,7 +163045,7 @@
       "pointer_address": "0x001F11",
       "ja": "…………いやです！\\n今はっきりわかりました。\\pわたし、アントニーを愛しています。\\nもう何もこわくありません！！\\pここを出て壁の外へ行きます。",
       "en": "............No! \\pNow I understand clearly. \\pI... I'm in love with Antony. \\pNo more illusions!! \\pI'll leave here and go outside the walls.",
-      "fr": "… Non ! Je comprends enfin !\\nJ’aime Anthony, je n’ai plus peur !\\nJe pars vivre hors des murs !",
+      "fr": "… Non ! Je comprends enfin !\\pJ’aime Anthony, je n’ai plus peur !\\nJe pars vivre hors des murs !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -166605,7 +166605,7 @@
       "pointer_address": "0x000832",
       "ja": "ドラゴンからおりて進むとしっかくになります！\\nしきゅう、ドラゴンの所にもどってください。",
       "en": "You'll be disqualified if you go \\nahead without your dragon! \\pIt's important that you \\nreturn to your dragon.",
-      "fr": "Avancer sans votre dragon entraîne\\nla disqualification ! Retournez vite\\nvers votre monture.",
+      "fr": "Avancer sans votre dragon entraîne\\nla disqualification ! Retournez vite\\pvers votre monture.",
       "control_codes": [
         "\\n"
       ],
@@ -168236,7 +168236,7 @@
       "pointer_address": "0x001D18",
       "ja": "いらっしゃいませ。\\pまたドラゴンの貸しだしをはじめました。\\n今はタイムアタックを楽しめます。\\p目標タイムをクリアすると、\\n素敵なアイテムがもらえますよ。\\p目標タイムは、\\n１番のドラゴンは１0分以内、\\p２番のドラゴンは１３分以内、\\n３番のドラゴンは１８分以内、\\p４番のドラゴンは２２分以内となります。",
       "en": "Welcome, we are still renting out dragons.\\pYou can now enjoy time attacks.\\pIf you clear the target time,\\nyou'll receive a wonderful item.\\pWith the #1 dragon,\\nthe target time is under 10 minutes,\\pwith #2, under 13 minutes,\\nwith #3, under 18 minutes,\\pand with #4, the target time\\nis under 22 minutes.",
-      "fr": "Bienvenue au contre-la-montre !\\pBattez le chrono pour gagner un cadeau :\\nDragon n°1 : moins de 10 min\\nDragon n°2 : moins de 13 min\\nDragon n°3 : moins de 18 min\\nDragon n°4 : moins de 22 min.",
+      "fr": "Bienvenue au contre-la-montre !\\pBattez le chrono pour gagner un cadeau :\\nDragon n°1 : moins de 10 min\\pDragon n°2 : moins de 13 min\\nDragon n°3 : moins de 18 min\\pDragon n°4 : moins de 22 min.",
       "control_codes": [
         "\\p",
         "\\n",
@@ -168598,7 +168598,7 @@
       "pointer_address": "0x002209",
       "ja": "君たちもぜひ、出場してください！\\p途中の難関をクリアすれば、\\nなんと秘宝が手に入るのです！",
       "en": "You'll participate, won't you?\\pIf you clear the obstacles along the way, \\nyou'll obtain Relics!",
-      "fr": "Participez donc !\\nEn franchissant les épreuves,\\nvous gagnerez des Reliques !",
+      "fr": "Participez donc !\\pEn franchissant les épreuves,\\nvous gagnerez des Reliques !",
       "control_codes": [
         "\\p",
         "\\n"
@@ -169078,7 +169078,7 @@
       "pointer_address": "0x000611",
       "ja": "天誅組のだんな方！\\n将軍様のおひざもとでよその客人に\\p無理難題をふっかけたとあっちゃ、\\n武士の名折れってもんじゃねえのかい？",
       "en": "Honored Tenchヴ-Gumi! \\pIs it not dishonorable for warriors to charge \\noutside visitors with unreasonable demands?\\pShould I let Shンgun's court know about this?",
-      "fr": "Messieurs les Tenchû-Gumi !\\nMalmener des voyageurs devant le Shogun,\\nquelle honte pour des samouraïs !",
+      "fr": "Messieurs les Tenchû-Gumi !\\pMalmener des voyageurs devant le Shogun,\\nquelle honte pour des samouraïs !",
       "control_codes": [
         "\\n",
         "\\p",
@@ -169860,7 +169860,7 @@
       "pointer_address": "0x000E7B",
       "ja": "おや、さっきの人たちだね。\\p天誅組のやつらには、\\nあたしらも迷惑してるんだが、\\p侍には手が出せないんでね。",
       "en": "Ah, you are the people from earlier. \\pThe guys in the Tenchヴ-gumi \\ngive us trouble as well, \\pbut we cannot raise our hands against the\\nsamurai.",
-      "fr": "Oh, c’est vous ! Les Tenchû-Gumi\\nnous posent problème, mais on ne peut\\npas toucher aux samouraïs.",
+      "fr": "Oh, c’est vous ! Les Tenchû-Gumi\\nnous posent problème, mais on ne peut\\ppas toucher aux samouraïs.",
       "control_codes": [
         "\\p",
         "\\n",
@@ -175604,7 +175604,7 @@
       "pointer_address": "0x0003AB",
       "ja": "ふっ、強いな。\\nおまえたちの強さは本物みたいだな。\\pその強さをみとめよう。\\p巨人の町にいる\\nオレの仲間に会いに行きな。\\pもっと強くなれる場所へ\\n案内してくれるぜ。",
       "en": "Hmm, you're quite strong... \\pStrong enough for me to \\nrecognize that strength.\\pGo to meet with my partner in Giants' Town.\\pHe'll show you to a place where \\nyou can become even stronger.",
-      "fr": "Impressionnant… ta force est réelle.\\pVa voir mon compagnon dans la\\nVille des Géants : il te guidera\\nvers un lieu encore plus intense.",
+      "fr": "Impressionnant… ta force est réelle.\\pVa voir mon compagnon dans la\\nVille des Géants : il te guidera\\pvers un lieu encore plus intense.",
       "control_codes": [
         "\\n",
         "\\p",
@@ -180679,7 +180679,7 @@
       "pointer_address": "0x0013E9",
       "ja": "気付いていたかもしれないが、\\nこの世界にはアポロンの秘宝の他にも、\\pもう一つ、秘宝があるのだ。",
       "en": "Maybe you've noticed, but aside from \\nApollo's Relics, one more is hidden in this world.",
-      "fr": "Tu l’as peut-être remarqué :\\noutre celles d’Apollon, il existe\\nune autre Relique dans ce monde.",
+      "fr": "Tu l’as peut-être remarqué :\\noutre celles d’Apollon, il existe\\pune autre Relique dans ce monde.",
       "control_codes": [
         "\\n",
         "\\p"

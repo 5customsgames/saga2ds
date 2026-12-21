@@ -46,8 +46,9 @@ def build_case_insensitive_index(rom: ndspy.rom.NintendoDSRom) -> dict[str, int]
 
 
 def main() -> None:
+    tag = sys.argv[1] if len(sys.argv) > 1 else "beta05"
     de = json.loads((TR_DIR / "exec_strings.json").read_text(encoding="utf-8"))
-    out_rom = ROOT / "work/build/saga2_fr_beta05.nds"
+    out_rom = ROOT / f"work/build/saga2_fr_{tag}.nds"
     rep = rebuild_rom.build_rom(
         tr_dir=TR_DIR, out_rom=out_rom, inject_fonts=True, update_banner=True, verify_reopen=True
     )
@@ -113,15 +114,15 @@ def main() -> None:
     rep["menu_bg1_gfx_replaced"] = len(menu_replaced)
     rep["output_size"] = out_rom.stat().st_size
     rep["output_sha256"] = rebuild_rom.sha256_file(out_rom)
-    (ROOT / "reports/build_beta05.json").write_text(json.dumps(rep, indent=2, ensure_ascii=False), encoding="utf-8")
+    (ROOT / f"reports/build_{tag}.json").write_text(json.dumps(rep, indent=2, ensure_ascii=False), encoding="utf-8")
 
     patch_rep = make_patch.make_and_verify_patch(
         ROOT / "work/roms/saga2_jp.nds",
         out_rom,
-        ROOT / "patches/saga2_fr_beta05.xdelta",
+        ROOT / f"patches/saga2_fr_{tag}.xdelta",
         make_patch.find_xdelta(),
     )
-    (ROOT / "reports/patch_saga2_fr_beta05.json").write_text(
+    (ROOT / f"reports/patch_saga2_fr_{tag}.json").write_text(
         json.dumps(patch_rep, indent=2, ensure_ascii=False), encoding="utf-8"
     )
     print(f"ROM: {out_rom} ({rep['output_size']}B, SHA256={rep['output_sha256']})")
