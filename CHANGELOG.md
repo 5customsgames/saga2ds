@@ -1,5 +1,16 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 05 (lot 2) — 2026-12-21
+- Traduction complète de **100 % des fichiers `MSB` (`477 / 477`)** :
+  - `data/msg/chara_type_name.msb` (76/76 — corrections des glyphes cassés du patch EN comme `Rônin` / `Ôgosho`)
+  - `data/msg/warning_static_msg.msb` (58/58)
+  - `data/msg/camp_static_msg.msb` (153/153)
+  - `data/msg/btl_static_msg.msb` (150/150)
+- Traduction et réinsertion sécurisée de **46 chaînes UI/combat dans `arm9.bin`** (états, buffs/debuffs, joueurs 1–4, combats finaux, commandes).
+- Total actif : **599 chaînes françaises** (`547` structurées + `46` ARM9 + `6` Overlay 1).
+- ROM `work/build/saga2_fr_alpha05_lot2.nds` (`126 877 384` B, SHA-256 : `654DCF90913AB7F4FBECE640C4D2D7A18AE8B7CC926A7643E2F33704C9F75C62`).
+- Patch `patches/saga2_fr_alpha05_lot2.xdelta` (`34 577` B, vérifié bit-à-bit).
+
 ## Alpha 05 (lot 1) — 2026-12-21
 - Cartographie exacte des `58` pointeurs de chaînes repointés dans `arm9.bin`, des `24` chaînes d'`overlay_0001.bin` et de la grille clavier d'`overlay_0004.bin` (`tools/inspect_exec_strings.py`, `reports/exec_strings_map.json`).
 - Création de `tools/exec_strings.py` (extraction + réinsertion sécurisée par pool de chaînes réutilisable, sans dépassement mémoire).

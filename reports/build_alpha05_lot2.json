@@ -1,0 +1,32 @@
+{
+  "base_rom": "C:\\Users\\UniKennY\\.gemini\\antigravity\\scratch\\saga2-fr\\work\\roms\\saga2_jp.nds",
+  "base_sha256": "A896E7596B0B5CC4EB3740DD566D32B75C0FF943129F55B67885DD95B9F703C3",
+  "output_rom": "C:\\Users\\UniKennY\\.gemini\\antigravity\\scratch\\saga2-fr\\work\\build\\saga2_fr_alpha05_lot2.nds",
+  "output_size": 126877384,
+  "output_sha256": "654DCF90913AB7F4FBECE640C4D2D7A18AE8B7CC926A7643E2F33704C9F75C62",
+  "replaced_files_count": 13,
+  "replaced_files": [
+    "data/event/mainevent_title.bin",
+    "data/font/btl88.NFTR",
+    "data/font/iwa_min.NFTR",
+    "data/font/system.NFTR",
+    "data/item/legend_name.bin",
+    "data/msg/btl_static_msg.msb",
+    "data/msg/camp_static_msg.msb",
+    "data/msg/chara_race_name.msb",
+    "data/msg/chara_type_name.msb",
+    "data/msg/fld_static_msg.msb",
+    "data/msg/warning_static_msg.msb",
+    "data/msg/world_000.mst",
+    "data/sound/sound_musicbox.bin"
+  ],
+  "replaced_strings_count": 547,
+  "fonts_injected": [
+    "data/font/btl88.NFTR",
+    "data/font/iwa_min.NFTR",
+    "data/font/system.NFTR"
+  ],
+  "reopen_verified": true,
+  "ov1_patched_strings": 6,
+  "arm9_patched_strings": 46
+}

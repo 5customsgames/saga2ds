@@ -9,12 +9,12 @@
       "pointer_address": "0x0350F8",
       "ja": "プレイヤー１",
       "en": "Player 1",
-      "fr": "",
+      "fr": "Joueur 1",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x035100",
@@ -23,12 +23,12 @@
       "pointer_address": "0x035100",
       "ja": "プレイヤー２",
       "en": "Player 2",
-      "fr": "",
+      "fr": "Joueur 2",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x035104",
@@ -37,12 +37,12 @@
       "pointer_address": "0x035104",
       "ja": "プレイヤー３",
       "en": "Player 3",
-      "fr": "",
+      "fr": "Joueur 3",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x035108",
@@ -51,12 +51,12 @@
       "pointer_address": "0x035108",
       "ja": "プレイヤー４",
       "en": "Player 4",
-      "fr": "",
+      "fr": "Joueur 4",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x0382B8",
@@ -163,14 +163,14 @@
       "pointer_address": "0x03DCAC",
       "ja": "『%s』を手に入れた！",
       "en": "\"%s\" obtained!",
-      "fr": "",
+      "fr": "« %s » obtenu !",
       "control_codes": [
         "%s"
       ],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x03DCB0",
@@ -179,12 +179,12 @@
       "pointer_address": "0x03DCB0",
       "ja": "からっぽだ",
       "en": "It's empty",
-      "fr": "",
+      "fr": "C’est vide",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x040C34",
@@ -193,12 +193,12 @@
       "pointer_address": "0x040C34",
       "ja": "まずは第１戦目。",
       "en": "First off, fight number 1.",
-      "fr": "",
+      "fr": "Combat n°1 !",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x040C3C",
@@ -207,14 +207,14 @@
       "pointer_address": "0x040C3C",
       "ja": "まだ終わりじゃないぜ。\\n次は、第３戦目だ！",
       "en": "It's not over yet.\\nNext up: fight 3!",
-      "fr": "",
+      "fr": "Ce n’est pas fini !\\nCombat n°3 !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x040C40",
@@ -223,14 +223,14 @@
       "pointer_address": "0x040C40",
       "ja": "まだ戦う力は残っているだろうな。\\n次は、第４戦目だ！",
       "en": "I wonder if you have any fighting\\nstrength left. Next is fight number 4!",
-      "fr": "",
+      "fr": "Encore en forme ?\\nCombat n°4 !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x040C44",
@@ -239,14 +239,14 @@
       "pointer_address": "0x040C44",
       "ja": "最後の力をふりしぼる時だぜ。\\n次が、最終戦だ！",
       "en": "This is the last strain on your\\nstrength. The final fight is next!",
-      "fr": "",
+      "fr": "Dernier effort !\\nCombat final !",
       "control_codes": [
         "\\n"
       ],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA38",
@@ -255,12 +255,12 @@
       "pointer_address": "0x04EA38",
       "ja": "○ダメージ",
       "en": "○Ｄａｍａｇｅ",
-      "fr": "",
+      "fr": "○Dégâts",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA3C",
@@ -269,12 +269,12 @@
       "pointer_address": "0x04EA3C",
       "ja": "○すべて",
       "en": "○Ａｌｌ",
-      "fr": "",
+      "fr": "○Tout",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA40",
@@ -283,12 +283,12 @@
       "pointer_address": "0x04EA40",
       "ja": "○ほのお",
       "en": "○Ｆｌａｍｅ",
-      "fr": "",
+      "fr": "○Feu",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA44",
@@ -297,12 +297,12 @@
       "pointer_address": "0x04EA44",
       "ja": "○れいき",
       "en": "○Ｃｏｌｄ",
-      "fr": "",
+      "fr": "○Glace",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA48",
@@ -311,12 +311,12 @@
       "pointer_address": "0x04EA48",
       "ja": "○でんき",
       "en": "○Ｅｌｅｃｔｒｉｃｉｔｙ",
-      "fr": "",
+      "fr": "○Foudre",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA4C",
@@ -325,12 +325,12 @@
       "pointer_address": "0x04EA4C",
       "ja": "○どく",
       "en": "○Ｐｏｉｓｏｎ",
-      "fr": "",
+      "fr": "○Poison",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA50",
@@ -339,12 +339,12 @@
       "pointer_address": "0x04EA50",
       "ja": "○マヒ",
       "en": "○Ｐａｒａｌｙｓｉｓ",
-      "fr": "",
+      "fr": "○Paral.",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA54",
@@ -353,12 +353,12 @@
       "pointer_address": "0x04EA54",
       "ja": "○せきか",
       "en": "○Ｓｔｏｎｅ",
-      "fr": "",
+      "fr": "○Pierre",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA58",
@@ -367,12 +367,12 @@
       "pointer_address": "0x04EA58",
       "ja": "○ダウン",
       "en": "○Ｄｏｗｎ",
-      "fr": "",
+      "fr": "○Chute",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA5C",
@@ -381,12 +381,12 @@
       "pointer_address": "0x04EA5C",
       "ja": "ぞくせいガード",
       "en": "Ｉｍｍｕｎｅ",
-      "fr": "",
+      "fr": "Immunité",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA60",
@@ -395,12 +395,12 @@
       "pointer_address": "0x04EA60",
       "ja": "そくし",
       "en": "Ｄｅａｔｈ",
-      "fr": "",
+      "fr": "Mort",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA64",
@@ -409,12 +409,12 @@
       "pointer_address": "0x04EA64",
       "ja": "しらはどり",
       "en": "Ｃａｔｃｈ",
-      "fr": "",
+      "fr": "Parade",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA68",
@@ -423,12 +423,12 @@
       "pointer_address": "0x04EA68",
       "ja": "クリティカル！",
       "en": "Ｃｒｉｔｉｃａｌ！",
-      "fr": "",
+      "fr": "Critique !",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA6C",
@@ -437,12 +437,12 @@
       "pointer_address": "0x04EA6C",
       "ja": "すいみん",
       "en": "Ｓｌｅｅｐ",
-      "fr": "",
+      "fr": "Sommeil",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA70",
@@ -451,12 +451,12 @@
       "pointer_address": "0x04EA70",
       "ja": "どく",
       "en": "Ｐｏｉｓｏｎ",
-      "fr": "",
+      "fr": "Poison",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA74",
@@ -465,12 +465,12 @@
       "pointer_address": "0x04EA74",
       "ja": "こんらん",
       "en": "Ｃｈａｒｍ",
-      "fr": "",
+      "fr": "Confus.",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA78",
@@ -479,12 +479,12 @@
       "pointer_address": "0x04EA78",
       "ja": "くらやみ",
       "en": "Ｂｌｉｎｄ",
-      "fr": "",
+      "fr": "Cécité",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA7C",
@@ -493,12 +493,12 @@
       "pointer_address": "0x04EA7C",
       "ja": "のろい",
       "en": "Ｃｕｒｓｅ",
-      "fr": "",
+      "fr": "Maléd.",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA80",
@@ -507,12 +507,12 @@
       "pointer_address": "0x04EA80",
       "ja": "せきか",
       "en": "Ｓｔｏｎｅ",
-      "fr": "",
+      "fr": "Pierre",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA84",
@@ -521,12 +521,12 @@
       "pointer_address": "0x04EA84",
       "ja": "スタン",
       "en": "Ｓｔｕｎ",
-      "fr": "",
+      "fr": "Étourdi",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA88",
@@ -535,12 +535,12 @@
       "pointer_address": "0x04EA88",
       "ja": "マヒ",
       "en": "Ｐａｒａｌｙｓｉｓ",
-      "fr": "",
+      "fr": "Paral.",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EA8C",
@@ -549,12 +549,12 @@
       "pointer_address": "0x04EA8C",
       "ja": "ちからアップ",
       "en": "ＳＴＲ　ＵＰ",
-      "fr": "",
+      "fr": "FOR +",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EC08",
@@ -563,12 +563,12 @@
       "pointer_address": "0x04EC08",
       "ja": "ちからダウン",
       "en": "ＳＴＲ　ＤＮ",
-      "fr": "",
+      "fr": "FOR -",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EC0C",
@@ -577,12 +577,12 @@
       "pointer_address": "0x04EC0C",
       "ja": "すばやさアップ",
       "en": "ＡＧＬ　ＵＰ",
-      "fr": "",
+      "fr": "AGI +",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EC10",
@@ -591,12 +591,12 @@
       "pointer_address": "0x04EC10",
       "ja": "すばやさダウン",
       "en": "ＡＧＬ　ＤＮ",
-      "fr": "",
+      "fr": "AGI -",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EC14",
@@ -605,12 +605,12 @@
       "pointer_address": "0x04EC14",
       "ja": "まりょくアップ",
       "en": "ＳＰＲＴ　ＵＰ",
-      "fr": "",
+      "fr": "MAG +",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EC18",
@@ -619,12 +619,12 @@
       "pointer_address": "0x04EC18",
       "ja": "まりょくダウン",
       "en": "ＳＰＲＴ　ＤＮ",
-      "fr": "",
+      "fr": "MAG -",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EC1C",
@@ -633,12 +633,12 @@
       "pointer_address": "0x04EC1C",
       "ja": "ぼうぎょアップ",
       "en": "ＤＥＦ　ＵＰ",
-      "fr": "",
+      "fr": "DÉF +",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EC20",
@@ -647,12 +647,12 @@
       "pointer_address": "0x04EC20",
       "ja": "ぼうぎょダウン",
       "en": "ＤＥＦ　ＤＮ",
-      "fr": "",
+      "fr": "DÉF -",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EC24",
@@ -661,12 +661,12 @@
       "pointer_address": "0x04EC24",
       "ja": "ガード",
       "en": "Ｇｕａｒｄ",
-      "fr": "",
+      "fr": "Garde",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EC28",
@@ -675,12 +675,12 @@
       "pointer_address": "0x04EC28",
       "ja": "ミス",
       "en": "Ｍｉｓｓ",
-      "fr": "",
+      "fr": "Raté",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x04EC30",
@@ -705,12 +705,12 @@
       "pointer_address": "0x04EDD4",
       "ja": "回",
       "en": "×",
-      "fr": "",
+      "fr": "×",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x051EBC",
@@ -719,12 +719,12 @@
       "pointer_address": "0x051EBC",
       "ja": "にげる",
       "en": "Ｒｕｎ　ａｗａｙ",
-      "fr": "",
+      "fr": "Fuir",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x0A0D58",
@@ -733,12 +733,12 @@
       "pointer_address": "0x0A0D58",
       "ja": "無し",
       "en": "Ｎｏｔｈｉｎｇ",
-      "fr": "",
+      "fr": "Aucun",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x0B1310",
@@ -747,12 +747,12 @@
       "pointer_address": "0x0B1310",
       "ja": "最大ＨＰ",
       "en": "Max HP",
-      "fr": "",
+      "fr": "PV max",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x0B57DC",
@@ -778,12 +778,12 @@
       "pointer_address": "0x0B57F4",
       "ja": "キャンセル",
       "en": "Cancel",
-      "fr": "",
+      "fr": "Annuler",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
-      "translation_status": "untranslated",
-      "validation_status": "untested"
+      "translation_status": "translated",
+      "validation_status": "auto_ok"
     },
     {
       "id": "arm9:0x0B5C80",
