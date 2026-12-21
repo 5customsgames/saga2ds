@@ -675,7 +675,7 @@
       "pointer_address": "0x04EC28",
       "ja": "ミス",
       "en": "Ｍｉｓｓ",
-      "fr": "Raté",
+      "fr": "Ｒａｔé",
       "control_codes": [],
       "display_limit": {},
       "context": "arm9:ui_battle",
@@ -1118,7 +1118,7 @@
       "pointer_address": "0x02F3C0",
       "ja": "かわりに「%s」をわすれた！",
       "en": "",
-      "fr": "Oublie « %s » en échange !",
+      "fr": "Oubli de « %s » !",
       "control_codes": [
         "%s"
       ],
@@ -1134,7 +1134,7 @@
       "pointer_address": "0x02F4F4",
       "ja": "%dケロ入手！",
       "en": "",
-      "fr": "%d Kero obtenus !",
+      "fr": "+%d Kero !",
       "control_codes": [
         "%d"
       ],
@@ -1167,7 +1167,7 @@
       "pointer_address": "0x02F630",
       "ja": "%dＭＰも入手！！",
       "en": "",
-      "fr": "%d PM aussi obtenus !!",
+      "fr": "+%d PM aussi !",
       "control_codes": [
         "%d"
       ],
@@ -1183,7 +1183,7 @@
       "pointer_address": "0x02F634",
       "ja": "%dＭＰ入手",
       "en": "",
-      "fr": "%d PM obtenus",
+      "fr": "+%d PM !",
       "control_codes": [
         "%d"
       ],
@@ -1199,7 +1199,7 @@
       "pointer_address": "0x02F638",
       "ja": "%dＭＰ入手……",
       "en": "",
-      "fr": "%d PM obtenus…",
+      "fr": "+%d PM…",
       "control_codes": [
         "%d"
       ],

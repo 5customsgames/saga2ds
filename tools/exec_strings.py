@@ -73,20 +73,68 @@ def extract_exec_json():
     print(f"Extracted {len(entries)} ARM9/OV1 entries -> extracted/exec_strings.json")
 
 
-def patch_binary_strings(buf: bytearray, base_ram: int, replacements: list[dict], pool_regions: list[tuple[int, int]]) -> int:
-    """Safely write translated strings into reclaimed pool_regions and repoint 32-bit RAM pointers.
+def _subtract_ranges(
+    regions: list[tuple[int, int]], used: list[tuple[int, int]]
+) -> list[list[int]]:
+    """Return disjoint free intervals [start, end) = regions \\ used."""
+    free = [[s, e] for s, e in regions if s < e]
+    for us, ue in used:
+        nxt: list[list[int]] = []
+        for s, e in free:
+            if ue <= s or us >= e:
+                nxt.append([s, e])
+            else:
+                if s < us:
+                    nxt.append([s, us])
+                if ue < e:
+                    nxt.append([ue, e])
+        free = nxt
+    return free
 
-    Raises RuntimeError if total translated bytes exceed available pool space (never overflows!).
+
+def patch_binary_strings(
+    buf: bytearray,
+    base_ram: int,
+    replacements: list[dict],
+    pool_regions: list[tuple[int, int]],
+) -> int:
+    """Two-pass safe pool-repacking reinserter with post-write self-verification.
+
+    Pass 1 writes strings that fit in-place and reserves their byte ranges so Pass 2
+    NEVER allocates over a live in-place string. Pass 3 verifies EVERY pointer reads
+    back the exact expected byte sequence.
     """
-    # Deduplicate identical encoded byte strings to save space
+    used_ranges: list[tuple[int, int]] = []
+    deferred: list[tuple[dict, bytes]] = []
+    patched_count = 0
+
+    # Pass 1: fit-in-place strings (reserve exact [orig_off, end+1) so pool cannot clobber them)
+    for r in replacements:
+        fr = r.get("fr", "")
+        if not fr:
+            continue
+        encoded = codec.encode_text(fr)
+        orig_off = int(r["offset"], 16)
+        end = buf.find(b"\x00", orig_off)
+        # Preserve trailing NUL padding up to next non-zero byte / 4-byte boundary
+        if end != -1 and len(encoded) <= (end - orig_off):
+            buf[orig_off : orig_off + len(encoded)] = encoded
+            buf[orig_off + len(encoded)] = 0
+            for k in range(orig_off + len(encoded) + 1, end):
+                buf[k] = 0
+            used_ranges.append((orig_off, orig_off + len(encoded) + 1))
+            patched_count += 1
+        else:
+            deferred.append((r, encoded))
+
+    # Subtract all live in-place strings from allocatable pool regions!
+    free_cursors = _subtract_ranges(pool_regions, used_ranges)
     placed: dict[bytes, int] = {}
-    free_cursors = [[s, e] for s, e in pool_regions]
 
     def alloc(raw: bytes) -> int:
         if raw in placed:
             return placed[raw]
-        need = len(raw) + 1  # NUL terminator
-        # 4-byte align
+        need = len(raw) + 1
         for cur in free_cursors:
             aligned = (cur[0] + 3) & ~3
             if aligned + need <= cur[1]:
@@ -97,24 +145,8 @@ def patch_binary_strings(buf: bytearray, base_ram: int, replacements: list[dict]
                 return base_ram + aligned
         raise RuntimeError(f"Insufficient free space in executable pool for {raw!r} ({need}B)")
 
-    patched_count = 0
-    for r in replacements:
-        fr = r.get("fr", "")
-        if not fr:
-            continue
-        encoded = codec.encode_text(fr)
-        orig_off = int(r["offset"], 16)
-        # Prefer fitting in-place if shorter or equal (zero pointer change needed!)
-        end = buf.find(b"\x00", orig_off)
-        if end != -1 and len(encoded) <= (end - orig_off):
-            buf[orig_off : orig_off + len(encoded)] = encoded
-            buf[orig_off + len(encoded)] = 0
-            # Clear remaining bytes cleanly
-            for k in range(orig_off + len(encoded) + 1, end):
-                buf[k] = 0
-            patched_count += 1
-            continue
-
+    # Pass 2: allocate deferred strings strictly in remaining free space & repoint all refs
+    for r, encoded in deferred:
         new_ram = alloc(encoded)
         for ptr_hex in r["pointer_address"].split(","):
             ptr_hex = ptr_hex.strip()
@@ -123,6 +155,28 @@ def patch_binary_strings(buf: bytearray, base_ram: int, replacements: list[dict]
             p_off = int(ptr_hex, 16)
             struct.pack_into("<I", buf, p_off, new_ram)
         patched_count += 1
+
+    # Pass 3: self-verify every single patched pointer reads back the exact expected bytes!
+    for r in replacements:
+        fr = r.get("fr", "")
+        if not fr:
+            continue
+        expected = codec.encode_text(fr)
+        for ptr_hex in r["pointer_address"].split(","):
+            ptr_hex = ptr_hex.strip()
+            if not ptr_hex:
+                continue
+            p_off = int(ptr_hex, 16)
+            ram = struct.unpack_from("<I", buf, p_off)[0]
+            off = ram - base_ram
+            end = buf.find(b"\x00", off)
+            got = bytes(buf[off:end])
+            if got != expected:
+                raise RuntimeError(
+                    f"Self-verify FAILED for {r['id']} at ptr 0x{p_off:06x} -> 0x{off:06x}: "
+                    f"got={got!r} expected={expected!r}"
+                )
+
     return patched_count
 
 
