@@ -1,5 +1,13 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 19 (SUBEVENT9, SUBEVENT2) — 2026-12-21
+- Traduction complète de `data/msg/SUBEVENT9.mst` (**504 / 504** — Livre de 0 / Encensoir perle de Lin) et `data/msg/SUBEVENT2.mst` (**524 / 524** — séismes & note des Gardiens / Rônin ; correction EN `肉が落ちた` ≠ *"dropped some weight"*).
+- Total actif : **16 058 chaînes françaises** (**`16 006`** structurées = **`64,26 %`** + `46` ARM9 + `6` OV1) sur **465 fichiers** reconstruits.
+- Audit : **`464` fichiers complets**, **`7` fichiers optionnels restants** (`MUESE1`, `SUBEVENT1`, `SUBEVENT4..8`).
+- Tests : `10 / 10 OK` (`0,204s`).
+- ROM `work/build/saga2_fr_alpha19.nds` (`126 843 080` B, SHA-256 : `6B755C610E46B326760FB7C7AF9656D6A7C4E2ACE7CFB7A68BF4EDC21C39FAFF`).
+- Patch `patches/saga2_fr_alpha19.xdelta` (`228 962` B, vérifié bit-à-bit).
+
 ## Alpha 18 (SUBEVENT11, SUBEVENT3) — 2026-12-21
 - Traduction complète de `data/msg/SUBEVENT11.mst` (**452 / 452**) et `data/msg/SUBEVENT3.mst` (**557 / 557**).
 - Total actif : **15 030 chaînes françaises** (**`14 978`** structurées = **`60,13 %`** + `46` ARM9 + `6` OV1) sur **463 fichiers** reconstruits.

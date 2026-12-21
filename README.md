@@ -7,12 +7,12 @@ Projet de localisation française professionnelle, outillée et reproductible de
 
 ## État actuel
 
-- **Version courante** : `Alpha 18` — **15 030 chaînes françaises actives** (`14 978` structurées = **`60,13 %`** + `46` ARM9 + `6` OV1) sur **463 fichiers** + clavier latin `overlay_0004.bin` + 3 polices françaises `NFTR`.
-- **Formats à 100 %** : `MSB` (`477/477`), `BIN` (`69/69`), `DCPB` joueur visibles (`1 202/1 202`), `exec_strings` (`52` traduits, `30` ignorés), `DNGC` (`6 908/6 908`, `696` ignorés), **`100 %` scénario principal (`world_000..014.mst`)**, **`29 / 38` `DMST`**.
-- **Audit** : **`462` fichiers complets**, **`9` fichiers optionnels restants** (`MUESE1`, `SUBEVENT1`, `SUBEVENT2`, `SUBEVENT4..9`).
+- **Version courante** : `Alpha 19` — **16 058 chaînes françaises actives** (`16 006` structurées = **`64,26 %`** + `46` ARM9 + `6` OV1) sur **465 fichiers** + clavier latin `overlay_0004.bin` + 3 polices françaises `NFTR`.
+- **Formats à 100 %** : `MSB` (`477/477`), `BIN` (`69/69`), `DCPB` joueur visibles (`1 202/1 202`), `exec_strings` (`52` traduits, `30` ignorés), `DNGC` (`6 908/6 908`, `696` ignorés), **`100 %` scénario principal (`world_000..014.mst`)**, **`31 / 38` `DMST`**.
+- **Audit** : **`464` fichiers complets**, **`7` fichiers optionnels restants** (`MUESE1`, `SUBEVENT1`, `SUBEVENT4..8`).
 - **Tests automatisés** : `10 / 10 OK` (`tests/test_roundtrip.py`).
 - **Test en émulateur** : **validé** sur le dialogue d'ouverture (`iwa_min.NFTR`). Reste à valider `system.NFTR`, `btl88.NFTR` et le clavier `overlay_0004.bin`.
-- **Patch `xdelta3`** : `patches/saga2_fr_alpha18.xdelta` (`209 171` B, vérifié bit-à-bit).
+- **Patch `xdelta3`** : `patches/saga2_fr_alpha19.xdelta` (`228 962` B, vérifié bit-à-bit).
 
 ## Arborescence
 
