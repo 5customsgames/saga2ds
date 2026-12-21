@@ -1,5 +1,15 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 15 (world_007, world_013 — Vénus & fin du jeu) — 2026-12-21
+- Traduction complète de 2 fichiers `DMST` majeurs (**+824 entrées**) :
+  - `data/msg/world_007.mst` (**411 / 411** — Monde de Vénus, Olivia, Anthony & Julius),
+  - `data/msg/world_013.mst` (**413 / 413** — Final d’Apollon, Déesse, Système de défense final & fin du jeu).
+- Total actif : **12 259 chaînes françaises** (**`12 207`** structurées = **`49,00 %`** + `46` ARM9 + `6` OV1) sur **457 fichiers** reconstruits.
+- Audit : **`456` fichiers complets**, **`15` fichiers `DMST` restants**, **`0` résidu japonais**.
+- Tests : `10 / 10 OK` (`0,202s`).
+- ROM `work/build/saga2_fr_alpha15.nds` (`126 875 848` B, SHA-256 : `CD19B4A9BC9C231891AF3C676134DBB8DA625132C03261DFE313A45930A554AB`).
+- Patch `patches/saga2_fr_alpha15.xdelta` (`180 452` B, vérifié bit-à-bit).
+
 ## Alpha 14 (world_012, world_005, world_003, world_004) — 2026-12-21
 - Traduction complète de 4 fichiers `DMST` majeurs (**+960 entrées**) :
   - `data/msg/world_012.mst` (**223 / 223** — Apollon & révélation de la 78e Relique),

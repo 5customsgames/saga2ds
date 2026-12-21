@@ -7,12 +7,12 @@ Projet de localisation française professionnelle, outillée et reproductible de
 
 ## État actuel
 
-- **Version courante** : `Alpha 14` — **11 435 chaînes françaises actives** (`11 383` structurées = **`45,70 %`** + `46` ARM9 + `6` OV1) sur **455 fichiers** + clavier latin `overlay_0004.bin` + 3 polices françaises `NFTR`.
-- **Formats à 100 %** : `MSB` (`477/477`), `BIN` (`69/69`), `DCPB` joueur visibles (`1 202/1 202`), `exec_strings` (`52` traduits, `30` ignorés), `DNGC` (`6 908/6 908`, `696` ignorés), **`21 / 38` `DMST`**.
-- **Audit** : **`454` fichiers complets**, **`17` restants** (tous `DMST`), **`0` résidu japonais** dans les traductions FR.
+- **Version courante** : `Alpha 15` — **12 259 chaînes françaises actives** (`12 207` structurées = **`49,00 %`** + `46` ARM9 + `6` OV1) sur **457 fichiers** + clavier latin `overlay_0004.bin` + 3 polices françaises `NFTR`.
+- **Formats à 100 %** : `MSB` (`477/477`), `BIN` (`69/69`), `DCPB` joueur visibles (`1 202/1 202`), `exec_strings` (`52` traduits, `30` ignorés), `DNGC` (`6 908/6 908`, `696` ignorés), **`23 / 38` `DMST`**.
+- **Audit** : **`456` fichiers complets**, **`15` restants** (tous `DMST`), **`0` résidu japonais** dans les traductions FR.
 - **Tests automatisés** : `10 / 10 OK` (`tests/test_roundtrip.py`).
 - **Test en émulateur** : **validé** sur le dialogue d'ouverture (`iwa_min.NFTR`). Reste à valider `system.NFTR`, `btl88.NFTR` et le clavier `overlay_0004.bin`.
-- **Patch `xdelta3`** : `patches/saga2_fr_alpha14.xdelta` (`172 257` B, vérifié bit-à-bit).
+- **Patch `xdelta3`** : `patches/saga2_fr_alpha15.xdelta` (`180 452` B, vérifié bit-à-bit).
 
 ## Arborescence
 
