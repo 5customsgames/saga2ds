@@ -1,5 +1,17 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 12 (SUBEVENT12, world_014, tutorial, world_002) — 2026-12-21
+- Traduction complète de 4 fichiers `DMST` (**+442 entrées**) :
+  - `data/msg/SUBEVENT12.mst` (**58 / 58**),
+  - `data/msg/world_014.mst` (**88 / 88**),
+  - `data/msg/tutorial.mst` (**132 / 132**, terminologie **`Robot`**),
+  - `data/msg/world_002.mst` (**164 / 164**, correction du bug EN `氷のマギ` traduit « Flame Magi » → **`Magi Glace`**).
+- Total actif : **9 730 chaînes françaises** (**`9 678`** structurées = **`38,85 %`** + `46` ARM9 + `6` OV1) sur **447 fichiers** reconstruits.
+- Audit : **`446` fichiers complets**, **`25` fichiers `DMST` restants**, **`0` résidu japonais**.
+- Tests : `10 / 10 OK` (`0,205s`).
+- ROM `work/build/saga2_fr_alpha12.nds` (`126 880 968` B, SHA-256 : `EECE7D6BA89EC921F944EB7E704CE117357C504AC9947A6AE91EF06A63D6915F`).
+- Patch `patches/saga2_fr_alpha12.xdelta` (`151 253` B, vérifié bit-à-bit).
+
 ## Alpha 11 (100 % DNGC !) — 2026-12-21
 - Traduction complète des **4 derniers fichiers `DNGC`** :
   - `data/event/subevent_message.bin` (**810 / 810**, 475 clés uniques).
