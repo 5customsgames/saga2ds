@@ -1,5 +1,11 @@
 # Journal des modifications — SaGa 2 FR
 
+## Alpha 07 (100 % DCPB) — 2026-12-21
+- Traduction par clé japonaise unique de **100 % des chaînes joueur visibles dans `DCPB` (`.scripb`)** : **+1 202 entrées** traduites (`3 893` chemins/signaux moteur protégés en `skipped`), avec correction des décalages d'index et dates Excel présents dans le patch EN (`4-1` → `1-Apr`, `魂の暗域` ≠ `Castle of Fate`, `Fusatsu-no-Tenkûmaru`, `Ryûjin`).
+- Total actif : **3 741 chaînes françaises** (**`3 689`** structurées = **`14,81 %`** + `46` ARM9 + `6` OV1) sur **434 fichiers** reconstruits.
+- ROM `work/build/saga2_fr_alpha07_dcpb.nds` (`126 881 992` B, SHA-256 : `F618ACEEEFF36AF049A8527A182FBD50171ABF47CCB8B9DECCFF30ABF1E3E7A7`).
+- Patch `patches/saga2_fr_alpha07_dcpb.xdelta` (`92 895` B, vérifié bit-à-bit).
+
 ## Alpha 06 (lot 2) — 2026-12-21
 - Traduction complète de `data/event/memo_message.bin` (294/294).
 - Total actif : **2 467 chaînes françaises** (`2 415` structurées + `46` ARM9 + `6` OV1) sur **36 fichiers** (`9,69 %` des textes structurés).
