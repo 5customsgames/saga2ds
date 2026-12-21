@@ -121,6 +121,13 @@ def main() -> None:
         fid = ci["data/menu/cel/t_name_m.ncgr"]
         rom.files[fid] = (cel_dir / "t_name_m.NCGR").read_bytes()
 
+    # Inject French credit line above copyright (data/op/op_logo_down)
+    op_dir = ROOT / "fonts/op_fr"
+    for name in ("op_logo_down.NCGR", "op_logo_down.NSCR"):
+        if (op_dir / name).exists():
+            fid = ci[f"data/op/{name.lower()}"]
+            rom.files[fid] = (op_dir / name).read_bytes()
+
     rom.saveToFile(str(out_rom))
 
     rep["ov1_patched_strings"] = n_ov1
