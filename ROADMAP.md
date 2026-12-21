@@ -29,7 +29,8 @@
 - [x] **Alpha 20 (`SUBEVENT7`, `SUBEVENT1`)** : **+1 217 entrées**. **466 fichiers complets**, **5 fichiers optionnels restants**, **`17 275` chaînes actives** (**`69,14 %`** structuré), patch `patches/saga2_fr_alpha20.xdelta` (`246 408` B, vérifié bit-à-bit).
 - [x] **Alpha 21 (`SUBEVENT4`, `SUBEVENT8`)** : **+1 293 entrées**. **468 fichiers complets**, **3 fichiers optionnels restants**, **`18 568` chaînes actives** (**`74,33 %`** structuré), patch `patches/saga2_fr_alpha21.xdelta` (`264 365` B, vérifié bit-à-bit).
 - [x] **Alpha 22 (`SUBEVENT5`)** : **+688 entrées**. **469 fichiers complets**, **2 fichiers optionnels restants**, **`19 256` chaînes actives** (**`77,09 %`** structuré), patch `patches/saga2_fr_alpha22.xdelta` (`272 842` B, vérifié bit-à-bit).
-- [ ] **Beta 01** : 2 derniers fichiers `DMST` (`MUESE1`, `SUBEVENT6` = `1 813` entrées) → **100 % de tous les textes structurés identifiés !**
+- [x] **Alpha 23 (`MUESE1`)** : **+786 entrées**. **470 fichiers complets**, **1 fichier optionnel restant**, **`20 042` chaînes actives** (**`80,25 %`** structuré), patch `patches/saga2_fr_alpha23.xdelta` (`283 335` B, vérifié bit-à-bit).
+- [x] **Beta 01 (`SUBEVENT6` — 100 % des textes structurés !)** : **+1 027 entrées**. **`471 / 471` fichiers complets (`0` restant)**, **`21 069` chaînes actives** (`100 %` des textes joueur visibles), patch `patches/saga2_fr_beta01.xdelta` (`292 442` B, vérifié bit-à-bit).
 - [ ] **Alpha 06+** : Traduction des 37 ressources graphiques (`NCGR`/`NCLR`/`NSCR`), quêtes secondaires, musées et scripts `DCPB`.
 - [ ] **Beta 01** : Totalité des textes identifiés traduite et réinsérée.
 - [ ] **Beta 02** : Audit exhaustif des textes manquants (chaînes JP/EN résiduelles, routines d'affichage, `team_name_table.bin`, textures 3D éventuelles).

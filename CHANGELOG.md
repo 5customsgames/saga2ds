@@ -1,5 +1,19 @@
 # Journal des modifications — SaGa 2 FR
 
+## Beta 01 (100 % des textes structurés identifiés !) — 2026-12-21
+- Traduction complète de `data/msg/MUESE1.mst` (**786 / 786** — Alpha 23 : Calliope, Polynia, Eutère, Melmene ; correction EN `今、開けるよ！` ≠ *"hear"*, `緑色のこおに` = petit oni vert, terminologie **`Robot`**) et `data/msg/SUBEVENT6.mst` (**1 027 / 1 027** — Beta 01 : Bugyô / correction `Bugyン`, Donjon final, gobelin, 9 Joyaux).
+- **100 % des 471 fichiers textuels structurés et exécutables sont désormais traduits** (`0` fichier restant) :
+  - `DMST` : **`12 361 / 12 361`**
+  - `MSB` : **`477 / 477`**
+  - `DNGC` : **`6 908 / 6 908`** (`696` `skipped`)
+  - `DCPB` : **`1 202 / 1 202`** (`3 893` clés moteur `skipped`)
+  - `BIN` : **`69 / 69`**
+  - `exec_strings` : **`52` traduits**, **`30` `skipped`**
+- Total actif : **21 069 chaînes françaises** (**`21 017`** structurées = `84,37 %` du total brut incluant les 3 893 clés moteur `DCPB` protégées, soit **100 % des chaînes joueur visibles**).
+- Tests : `10 / 10 OK`.
+- ROM `work/build/saga2_fr_beta01.nds` (`126 780 104` B, SHA-256 : `7F4FBBB4F66A6D9C2E90121FAD9FD5D1635194A7FABA12CDD9ACF512465FD2B7`).
+- Patch `patches/saga2_fr_beta01.xdelta` (`292 442` B, vérifié bit-à-bit).
+
 ## Alpha 22 (SUBEVENT5) — 2026-12-21
 - Traduction complète de `data/msg/SUBEVENT5.mst` (**688 / 688** — tempête du désert, Ruines des Géants, Base d’Ashura, sirène, égouts ; correction EN `まさか、そうそうお宝が見つかるかよ！`).
 - Total actif : **19 256 chaînes françaises** (**`19 204`** structurées = **`77,09 %`** + `46` ARM9 + `6` OV1) sur **470 fichiers** reconstruits.

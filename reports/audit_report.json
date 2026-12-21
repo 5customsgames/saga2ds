@@ -1,8 +1,7 @@
 {
   "buckets": {
     "dmst": {
-      "translated": 10548,
-      "untranslated": 1813
+      "translated": 12361
     },
     "msb": {
       "translated": 477
@@ -24,6 +23,10 @@
     }
   },
   "residual_jp_in_fr": [
+    {
+      "id": "dmst:data/msg/MUESE1.mst:0217:00",
+      "fr": "Uranie est revenue !\\pMerci (主人公名） !"
+    },
     {
       "id": "dmst:data/msg/SUBEVENT7.mst:0047:00",
       "fr": "(仲間名３) et les autres ont trouvé\\nceci pour vous, Kai."
@@ -53,20 +56,7 @@
       "fr": "(仲間名３) ! Rentre avant le dîner !"
     }
   ],
-  "untranslated_files": [
-    {
-      "bucket": "dmst",
-      "file": "data/msg/MUESE1.mst",
-      "translated": 0,
-      "remaining": 786
-    },
-    {
-      "bucket": "dmst",
-      "file": "data/msg/SUBEVENT6.mst",
-      "translated": 0,
-      "remaining": 1027
-    }
-  ],
+  "untranslated_files": [],
   "completed_files": [
     {
       "bucket": "dmst",
@@ -82,6 +72,11 @@
       "bucket": "dmst",
       "file": "data/msg/LDS_msg.mst",
       "translated": 34
+    },
+    {
+      "bucket": "dmst",
+      "file": "data/msg/MUESE1.mst",
+      "translated": 786
     },
     {
       "bucket": "dmst",
@@ -142,6 +137,11 @@
       "bucket": "dmst",
       "file": "data/msg/SUBEVENT5.mst",
       "translated": 688
+    },
+    {
+      "bucket": "dmst",
+      "file": "data/msg/SUBEVENT6.mst",
+      "translated": 1027
     },
     {
       "bucket": "dmst",
@@ -2414,7 +2414,7 @@
       "translated": 6
     }
   ],
-  "completed_files_count": 469,
-  "untranslated_files_count": 2,
-  "residual_jp_in_fr_count": 7
+  "completed_files_count": 471,
+  "untranslated_files_count": 0,
+  "residual_jp_in_fr_count": 8
 }
