@@ -45,8 +45,20 @@ def make_and_verify_patch(jp_rom: Path, target_rom: Path, patch_out: Path, xdelt
     if patch_out.exists():
         patch_out.unlink()
 
-    # Create patch: xdelta -e -f -s <source> <target> <patch>
-    cmd_enc = [xdelta_bin, "-e", "-f", "-s", str(jp_rom), str(target_rom), str(patch_out)]
+    # Create universally compatible patch: no LZMA secondary compression (-S none)
+    # and empty app header (-A=) so no local absolute paths are embedded.
+    cmd_enc = [
+        xdelta_bin,
+        "-e",
+        "-f",
+        "-S",
+        "none",
+        "-A=",
+        "-s",
+        str(jp_rom),
+        str(target_rom),
+        str(patch_out),
+    ]
     res_enc = subprocess.run(cmd_enc, capture_output=True, text=True, check=False)
     if res_enc.returncode != 0:
         raise RuntimeError(f"xdelta encode failed ({res_enc.returncode}): {res_enc.stderr or res_enc.stdout}")
